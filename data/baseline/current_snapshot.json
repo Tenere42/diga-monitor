@@ -1,13 +1,13 @@
 {
-  "created_at": "2026-12-06T23:01:49.123156+00:00",
+  "created_at": "2026-12-07T13:47:36.921634+00:00",
   "directory_metrics": {
-    "active_count": 63,
-    "calculated_at": "2026-12-06T23:01:49.123156+00:00",
+    "active_count": 62,
+    "calculated_at": "2026-12-07T13:47:36.921634+00:00",
     "source": "snapshot_entries.status",
     "status_counts": {
-      "permanent": 51,
+      "permanent": 50,
       "provisional": 12,
-      "removed": 19,
+      "removed": 20,
       "unknown": 0
     },
     "total_count": 82
@@ -150361,6 +150361,14 @@
       "bfarm_directory_url": "https://diga.bfarm.de/de/verzeichnis/01786",
       "change_history": [
         {
+          "date": "2026-12-07",
+          "remark": "Die DiGA wurde auf Antrag des Herstellers aus dem Verzeichnis gemäß § 139e Absatz 6 Satz 9 des Fünften Buches Sozialgesetzbuch (SGB V) i. V. m. § 19 der Digitale Gesundheitsanwendungen-Verordnung (DiGAV) gestrichen.",
+          "text": "2026-12-07 Status der Listung ist „Gestrichen“ Die DiGA wurde auf Antrag des Herstellers aus dem Verzeichnis gemäß § 139e Absatz 6 Satz 9 des Fünften Buches Sozialgesetzbuch (SGB V) i. V. m. § 19 der Digitale Gesundheitsanwendungen-Verordnung (DiGAV) gestrichen.",
+          "title": "Status der Listung ist „Gestrichen“",
+          "type": "status-retired",
+          "type_display": "Status der Listung ist „Gestrichen“"
+        },
+        {
           "date": "2025-11-17",
           "remark": "Der Preis der Verordnungseinheit My7steps App ErstVO 001 hat sich rückwirkend zum 15.11.2025 von 199,00 € auf 207,00 € geändert. Die Verordnungseinheit My7steps App FolgeVO 002 wurde zum 15.11.2025 mit einem Preis von 0,00 € hinzugefügt.",
           "text": "2025-11-17 Preisänderung Der Preis der Verordnungseinheit My7steps App ErstVO 001 hat sich rückwirkend zum 15.11.2025 von 199,00 € auf 207,00 € geändert. Die Verordnungseinheit My7steps App FolgeVO 002 wurde zum 15.11.2025 mit einem Preis von 0,00 € hinzugefügt.",
@@ -150408,7 +150416,7 @@
         "questionnaire.Baut die digitale Gesundheitsanwendung auf gesichertem medizinischen Wissen auf und macht dieses transparent? (3/4)": "Zutreffend",
         "questionnaire.Beschreibung des medizinischen Nutzens": "Der medizinische Nutzen von My7steps App besteht vor allem in einer Verbesserung des Gesundheitszustands, die sich in einer Reduktion der depressiven Symptomatik widerspiegelt. Der Schweregrad der depressiven Symptomatik wird im Rahmen der Auswertung eigener Daten mit dem weltweit eingesetzten und gut etablierten Patient Health Questionnaire (PHQ-9) erfasst.",
         "questionnaire.Beschreibung des medizinischen Nutzens (Patienteninformation)": "Der medizinische Nutzen von My7steps App besteht vor allem in einer Verbesserung des Gesundheitszustands und der Reduzierung von psychischen Beschwerden.",
-        "questionnaire.Bewertungsentscheidung des BfArM": "Auf Basis der vom Hersteller im Antragsverfahren vorgelegten Angaben und Nachweise bewertet das Bundesinstitut für Arzneimittel und Medizinprodukte (BfArM) die Anforderungen an • Sicherheit und Funktionstauglichkeit des Medizinproduktes, • Datenschutz und Datensicherheit nach dem Stand der Technik und • die Qualität des Medizinproduktes, einschließlich Interoperabilität entsprechend den Vorgaben der Digitale Gesundheitsanwendungen-Verordnung (DiGAV) als erfüllt. Die Datenverarbeitung findet laut Hersteller ausschließlich in der Europäischen Union statt. Das BfArM bewertet dieses Vorgehen als konform im Sinne der DiGAV. Als Erprobungsstudie mit dem Titel „My7steps App Erprobungsstudie“ wurde eine randomisierte kontrollierte Studie (RCT) mit einem 12-wöchigen Beobachtungszeitraum durchgeführt. Dabei wurden 253 Patientinnen und Patienten im Verhältnis 1 : 1 in 2 Gruppen randomisiert. Die Patientinnen und Patienten der Interventionsgruppe (IG) erhielten die übliche Regelversorgung und Zugang zur DiGA. Die Patientinnen und Patienten der Kontrollgruppe (KG) erhielten die Regelversorgung. Als primärer Endpunkt galt der Patient Health Questionnaire-9 (PHQ-9). Zu den sekundären Endpunkten zählten die Connor-Davidson Resilience Scale (CD-Risc-10) und die Sense of Coherence Scale Leipziger Kurzform (SOC-L9). Von den 253 in die Studie eingeschlossenen Teilnehmenden wurden 8 im Verlauf der Studie als Drop-out klassifiziert (3,16 %). Fehlende Werte wurden mittels eines multiplen Imputationsverfahrens ersetzt. Die depressive Symptomatik mittels PHQ-9 reduzierte sich in der Intention-To-Treat-Population (ITT-Population) von Baseline zur Post-Messung (nach 12 Wochen, 4 Wochen nach dem Programmende) statistisch signifikant in der IG (-2,76) im Vergleich zu KG (-0,94) [Adjustierte Mittelwertsdifferenz: -1,88 (95-%-Konfidenzintervall (KI): [-2,38; -1,39]); p < 0,001; Cohen‘s d: -0,51 (95-%-KI: [0,26; 0,76]). Gemessen am PHQ-9 in der ITT-Population und nach Ersetzen fehlender Werte durch die Baseline-Observation-Carried-Forward-Imputation (BOCF-Imputation, die in der Regel einer Non-Responder-Imputation entspricht) erfüllten in der IG 49 (38,6 %) der Patientinnen und Patienten mindestens die MCID (definiert als RCI größer 1,96, was einem Cut-Off Wert von 3,23, basierend auf der Standardabweichung der vorliegenden Studie, entspricht), 37 (29,1 %) verbesserten sich um mindestens 5 Punkte, 30 (23,6 %) erreichten einen PHQ-9 Wert von ≤ 9 (partielle Remission) und 9 (7,1 %) einen PHQ-9 Wert von ≤ 4 samt einer 5-Punkte-Reduktion (vollständige Remission). Dem gegenüber erfüllten diese Kriterien in der KG 31 (24,6 %, MCID), 23 (18,3 %, 5-Punkte-Veränderung), 17 (13,5 %, partielle Remission) und 5 (4,0 %, vollständige Remission). In den Subgruppenergebnissen des PHQ-9 gab es deskriptive Unterschiede in Bezug auf das Geschlecht und die verschiedenen Schweregrade. Insbesondere in der Subgruppe männlicher Studienteilnehmer mit mittelgradigen Depressionen (n = 21 Patienten IG, n = 12 Patienten in der KG) zeigte sich in der KG eine größere Verbesserung (-4,42) im PHQ-9 als in der IG (-2,64). Die beobachteten Unterschiede erscheinen in diesen Subgruppen jedoch klinisch nicht plausibel. Therapieeffekte in der IG zeigten sich unabhängig davon, ob eine begleitende Therapie durchgeführt wurde. Die explorativen sekundären Endpunkte (Resilienz und Kohärenzgefühl) zeigten ebenfalls relevante Verbesserungen innerhalb der Patientenpopulation. Entsprechend bewertet das BfArM die in § 139e des Fünften Buches Sozialgesetzbuch (SGB V) sowie in der DiGAV festgelegten Voraussetzungen zur endgültigen Aufnahme in das Verzeichnis nach § 139e Absatz 1 SGB V als erfüllt.",
+        "questionnaire.Bewertungsentscheidung des BfArM": "Die DiGA wurde auf Antrag des Herstellers aus dem Verzeichnis gemäß § 139e Absatz 6 Satz 9 des Fünften Buches Sozialgesetzbuch (SGB V) i. V. m. § 19 der Digitale Gesundheitsanwendungen-Verordnung (DiGAV) gestrichen. ******************************************************************************************************************** Auf Basis der vom Hersteller im Antragsverfahren vorgelegten Angaben und Nachweise bewertet das Bundesinstitut für Arzneimittel und Medizinprodukte (BfArM) die Anforderungen an • Sicherheit und Funktionstauglichkeit des Medizinproduktes, • Datenschutz und Datensicherheit nach dem Stand der Technik und • die Qualität des Medizinproduktes, einschließlich Interoperabilität entsprechend den Vorgaben der Digitale Gesundheitsanwendungen-Verordnung (DiGAV) als erfüllt. Die Datenverarbeitung findet laut Hersteller ausschließlich in der Europäischen Union statt. Das BfArM bewertet dieses Vorgehen als konform im Sinne der DiGAV. Als Erprobungsstudie mit dem Titel „My7steps App Erprobungsstudie“ wurde eine randomisierte kontrollierte Studie (RCT) mit einem 12-wöchigen Beobachtungszeitraum durchgeführt. Dabei wurden 253 Patientinnen und Patienten im Verhältnis 1 : 1 in 2 Gruppen randomisiert. Die Patientinnen und Patienten der Interventionsgruppe (IG) erhielten die übliche Regelversorgung und Zugang zur DiGA. Die Patientinnen und Patienten der Kontrollgruppe (KG) erhielten die Regelversorgung. Als primärer Endpunkt galt der Patient Health Questionnaire-9 (PHQ-9). Zu den sekundären Endpunkten zählten die Connor-Davidson Resilience Scale (CD-Risc-10) und die Sense of Coherence Scale Leipziger Kurzform (SOC-L9). Von den 253 in die Studie eingeschlossenen Teilnehmenden wurden 8 im Verlauf der Studie als Drop-out klassifiziert (3,16 %). Fehlende Werte wurden mittels eines multiplen Imputationsverfahrens ersetzt. Die depressive Symptomatik mittels PHQ-9 reduzierte sich in der Intention-To-Treat-Population (ITT-Population) von Baseline zur Post-Messung (nach 12 Wochen, 4 Wochen nach dem Programmende) statistisch signifikant in der IG (-2,76) im Vergleich zu KG (-0,94) [Adjustierte Mittelwertsdifferenz: -1,88 (95-%-Konfidenzintervall (KI): [-2,38; -1,39]); p < 0,001; Cohen‘s d: -0,51 (95-%-KI: [0,26; 0,76]). Gemessen am PHQ-9 in der ITT-Population und nach Ersetzen fehlender Werte durch die Baseline-Observation-Carried-Forward-Imputation (BOCF-Imputation, die in der Regel einer Non-Responder-Imputation entspricht) erfüllten in der IG 49 (38,6 %) der Patientinnen und Patienten mindestens die MCID (definiert als RCI größer 1,96, was einem Cut-Off Wert von 3,23, basierend auf der Standardabweichung der vorliegenden Studie, entspricht), 37 (29,1 %) verbesserten sich um mindestens 5 Punkte, 30 (23,6 %) erreichten einen PHQ-9 Wert von ≤ 9 (partielle Remission) und 9 (7,1 %) einen PHQ-9 Wert von ≤ 4 samt einer 5-Punkte-Reduktion (vollständige Remission). Dem gegenüber erfüllten diese Kriterien in der KG 31 (24,6 %, MCID), 23 (18,3 %, 5-Punkte-Veränderung), 17 (13,5 %, partielle Remission) und 5 (4,0 %, vollständige Remission). In den Subgruppenergebnissen des PHQ-9 gab es deskriptive Unterschiede in Bezug auf das Geschlecht und die verschiedenen Schweregrade. Insbesondere in der Subgruppe männlicher Studienteilnehmer mit mittelgradigen Depressionen (n = 21 Patienten IG, n = 12 Patienten in der KG) zeigte sich in der KG eine größere Verbesserung (-4,42) im PHQ-9 als in der IG (-2,64). Die beobachteten Unterschiede erscheinen in diesen Subgruppen jedoch klinisch nicht plausibel. Therapieeffekte in der IG zeigten sich unabhängig davon, ob eine begleitende Therapie durchgeführt wurde. Die explorativen sekundären Endpunkte (Resilienz und Kohärenzgefühl) zeigten ebenfalls relevante Verbesserungen innerhalb der Patientenpopulation. Entsprechend bewertet das BfArM die in § 139e des Fünften Buches Sozialgesetzbuch (SGB V) sowie in der DiGAV festgelegten Voraussetzungen zur endgültigen Aufnahme in das Verzeichnis nach § 139e Absatz 1 SGB V als erfüllt.",
         "questionnaire.Bietet die digitale Gesundheitsanwendung dem Versicherten geeignete Möglichkeiten für die Datenübertragung in die elektronische Patientenakte?": "Zutreffend",
         "questionnaire.Bitte beschreiben Sie die Nutzerrolle \"Psychotherapeutinnen / Psychotherapeuten\" für Anwendung und Nutzung": "- Stellung der Diagnose - Information und Aufklärung zu My7steps App - Verschreibung von My7steps App - Verlaufskontrolle zur Intervention - Motivation zur weiteren Interventionsnutzung",
         "questionnaire.Bitte beschreiben Sie die Nutzerrolle \"Psychotherapeutinnen / Psychotherapeuten\" für Anwendung und Nutzung (Patienteninformation)": "- Stellung der Diagnose - Information und Aufklärung zu My7steps App - Verschreibung von My7steps App - Verlaufskontrolle zur Intervention - Motivation zur weiteren Interventionsnutzung",
@@ -150416,6 +150424,7 @@
         "questionnaire.Bitte beschreiben Sie die Nutzerrolle \"Ärztinnen / Ärzte\" für Anwendung und Nutzung (Patienteninformation)": "- Stellung der Diagnose - Information und Aufklärung zu My7steps App - Verschreibung von My7steps App - Verlaufskontrolle zur Intervention - Motivation zur weiteren Interventionsnutzung",
         "questionnaire.Bitte geben Sie die Website-URL der browserbasierten Webanwendung an": "https://diga.my7steps.org/",
         "questionnaire.Bitte geben Sie hier einen Steckbrief zu Ihrer DiGA ein:": "Das Medizinprodukt My7steps App ist eine webbasierte Intervention zur Reduzierung psychischer Beschwerden. Es ist ein niedrigschwelliges Angebot für Menschen, die psychosoziale Schwierigkeiten und Probleme mit der Bewältigung ihres Alltags haben.",
+        "questionnaire.Datum der Streichung aus dem Verzeichnis": "2026-12-07",
         "questionnaire.Datum des Beginns der Listung im Verzeichnis": "2023-02-17",
         "questionnaire.Datum des Beginns des Erprobungszeitraumes": "2023-02-17",
         "questionnaire.Datum des Endes des Erprobungszeitraumes": "2025-02-16",
@@ -150676,6 +150685,7 @@
         },
         {
           "effective_period": {
+            "end": "2026-12-07",
             "start": "2025-11-15"
           },
           "price_components": [
@@ -150736,6 +150746,7 @@
         },
         {
           "effective_period": {
+            "end": "2026-12-07",
             "start": "2025-11-15"
           },
           "price_components": [
@@ -150811,16 +150822,24 @@
       "source_update_notice": {
         "checked_sources": [
           {
-            "last_updated": "2026-10-19T11:39:40.083+02:00",
+            "last_updated": "2026-12-07T09:28:32.626+01:00",
             "source": "questionnaire_response.306"
           },
           {
-            "last_updated": "2026-10-19T11:39:38.477+02:00",
+            "last_updated": "2026-12-07T09:28:31.111+01:00",
+            "source": "catalog_entry"
+          },
+          {
+            "last_updated": "2026-12-07T09:28:31.089+01:00",
             "source": "prescription_unit.557"
           },
           {
-            "last_updated": "2026-10-19T11:39:38.465+02:00",
+            "last_updated": "2026-12-07T09:28:31.056+01:00",
             "source": "prescription_unit.556"
+          },
+          {
+            "last_updated": "2026-12-07T09:28:28.980+01:00",
+            "source": "health_app"
           },
           {
             "last_updated": "2026-10-19T11:39:38.452+02:00",
@@ -150829,14 +150848,6 @@
           {
             "last_updated": "2026-10-19T11:39:38.438+02:00",
             "source": "prescription_unit.304"
-          },
-          {
-            "last_updated": "2026-01-20T12:30:17.156+01:00",
-            "source": "health_app"
-          },
-          {
-            "last_updated": "2025-11-17T11:44:32.536+01:00",
-            "source": "catalog_entry"
           },
           {
             "last_updated": "2025-10-06T23:45:37.663+02:00",
@@ -150848,12 +150859,12 @@
           }
         ],
         "data_notice": "Wiedergabe der vom Hersteller übermittelten Angaben",
-        "last_updated_at": "2026-10-19T11:39:40.083+02:00",
-        "notice_text": "Zuletzt aktualisiert am 19.10.2026 um 09:39"
+        "last_updated_at": "2026-12-07T09:28:32.626+01:00",
+        "notice_text": "Zuletzt aktualisiert am 07.12.2026 um 08:28"
       },
-      "status": "permanent",
+      "status": "removed",
       "status_confidence": "high",
-      "status_raw": "active",
+      "status_raw": "retired",
       "status_source": "catalog_entry.status",
       "structured_text_sections": [
         {
@@ -151088,13 +151099,13 @@
           "localization_confidence": "high",
           "main_section": "Beschreibung der DiGA",
           "question_label": "Bewertungsentscheidung des BfArM",
-          "raw_text": "Auf Basis der vom Hersteller im Antragsverfahren vorgelegten Angaben und Nachweise bewertet das Bundesinstitut für Arzneimittel und Medizinprodukte (BfArM) die Anforderungen an • Sicherheit und Funktionstauglichkeit des Medizinproduktes, • Datenschutz und Datensicherheit nach dem Stand der Technik und • die Qualität des Medizinproduktes, einschließlich Interoperabilität entsprechend den Vorgaben der Digitale Gesundheitsanwendungen-Verordnung (DiGAV) als erfüllt. Die Datenverarbeitung findet laut Hersteller ausschließlich in der Europäischen Union statt. Das BfArM bewertet dieses Vorgehen als konform im Sinne der DiGAV. Als Erprobungsstudie mit dem Titel „My7steps App Erprobungsstudie“ wurde eine randomisierte kontrollierte Studie (RCT) mit einem 12-wöchigen Beobachtungszeitraum durchgeführt. Dabei wurden 253 Patientinnen und Patienten im Verhältnis 1 : 1 in 2 Gruppen randomisiert. Die Patientinnen und Patienten der Interventionsgruppe (IG) erhielten die übliche Regelversorgung und Zugang zur DiGA. Die Patientinnen und Patienten der Kontrollgruppe (KG) erhielten die Regelversorgung. Als primärer Endpunkt galt der Patient Health Questionnaire-9 (PHQ-9). Zu den sekundären Endpunkten zählten die Connor-Davidson Resilience Scale (CD-Risc-10) und die Sense of Coherence Scale Leipziger Kurzform (SOC-L9). Von den 253 in die Studie eingeschlossenen Teilnehmenden wurden 8 im Verlauf der Studie als Drop-out klassifiziert (3,16 %). Fehlende Werte wurden mittels eines multiplen Imputationsverfahrens ersetzt. Die depressive Symptomatik mittels PHQ-9 reduzierte sich in der Intention-To-Treat-Population (ITT-Population) von Baseline zur Post-Messung (nach 12 Wochen, 4 Wochen nach dem Programmende) statistisch signifikant in der IG (-2,76) im Vergleich zu KG (-0,94) [Adjustierte Mittelwertsdifferenz: -1,88 (95-%-Konfidenzintervall (KI): [-2,38; -1,39]); p < 0,001; Cohen‘s d: -0,51 (95-%-KI: [0,26; 0,76]). Gemessen am PHQ-9 in der ITT-Population und nach Ersetzen fehlender Werte durch die Baseline-Observation-Carried-Forward-Imputation (BOCF-Imputation, die in der Regel einer Non-Responder-Imputation entspricht) erfüllten in der IG 49 (38,6 %) der Patientinnen und Patienten mindestens die MCID (definiert als RCI größer 1,96, was einem Cut-Off Wert von 3,23, basierend auf der Standardabweichung der vorliegenden Studie, entspricht), 37 (29,1 %) verbesserten sich um mindestens 5 Punkte, 30 (23,6 %) erreichten einen PHQ-9 Wert von ≤ 9 (partielle Remission) und 9 (7,1 %) einen PHQ-9 Wert von ≤ 4 samt einer 5-Punkte-Reduktion (vollständige Remission). Dem gegenüber erfüllten diese Kriterien in der KG 31 (24,6 %, MCID), 23 (18,3 %, 5-Punkte-Veränderung), 17 (13,5 %, partielle Remission) und 5 (4,0 %, vollständige Remission). In den Subgruppenergebnissen des PHQ-9 gab es deskriptive Unterschiede in Bezug auf das Geschlecht und die verschiedenen Schweregrade. Insbesondere in der Subgruppe männlicher Studienteilnehmer mit mittelgradigen Depressionen (n = 21 Patienten IG, n = 12 Patienten in der KG) zeigte sich in der KG eine größere Verbesserung (-4,42) im PHQ-9 als in der IG (-2,64). Die beobachteten Unterschiede erscheinen in diesen Subgruppen jedoch klinisch nicht plausibel. Therapieeffekte in der IG zeigten sich unabhängig davon, ob eine begleitende Therapie durchgeführt wurde. Die explorativen sekundären Endpunkte (Resilienz und Kohärenzgefühl) zeigten ebenfalls relevante Verbesserungen innerhalb der Patientenpopulation. Entsprechend bewertet das BfArM die in § 139e des Fünften Buches Sozialgesetzbuch (SGB V) sowie in der DiGAV festgelegten Voraussetzungen zur endgültigen Aufnahme in das Verzeichnis nach § 139e Absatz 1 SGB V als erfüllt.",
+          "raw_text": "Die DiGA wurde auf Antrag des Herstellers aus dem Verzeichnis gemäß § 139e Absatz 6 Satz 9 des Fünften Buches Sozialgesetzbuch (SGB V) i. V. m. § 19 der Digitale Gesundheitsanwendungen-Verordnung (DiGAV) gestrichen. ******************************************************************************************************************** Auf Basis der vom Hersteller im Antragsverfahren vorgelegten Angaben und Nachweise bewertet das Bundesinstitut für Arzneimittel und Medizinprodukte (BfArM) die Anforderungen an • Sicherheit und Funktionstauglichkeit des Medizinproduktes, • Datenschutz und Datensicherheit nach dem Stand der Technik und • die Qualität des Medizinproduktes, einschließlich Interoperabilität entsprechend den Vorgaben der Digitale Gesundheitsanwendungen-Verordnung (DiGAV) als erfüllt. Die Datenverarbeitung findet laut Hersteller ausschließlich in der Europäischen Union statt. Das BfArM bewertet dieses Vorgehen als konform im Sinne der DiGAV. Als Erprobungsstudie mit dem Titel „My7steps App Erprobungsstudie“ wurde eine randomisierte kontrollierte Studie (RCT) mit einem 12-wöchigen Beobachtungszeitraum durchgeführt. Dabei wurden 253 Patientinnen und Patienten im Verhältnis 1 : 1 in 2 Gruppen randomisiert. Die Patientinnen und Patienten der Interventionsgruppe (IG) erhielten die übliche Regelversorgung und Zugang zur DiGA. Die Patientinnen und Patienten der Kontrollgruppe (KG) erhielten die Regelversorgung. Als primärer Endpunkt galt der Patient Health Questionnaire-9 (PHQ-9). Zu den sekundären Endpunkten zählten die Connor-Davidson Resilience Scale (CD-Risc-10) und die Sense of Coherence Scale Leipziger Kurzform (SOC-L9). Von den 253 in die Studie eingeschlossenen Teilnehmenden wurden 8 im Verlauf der Studie als Drop-out klassifiziert (3,16 %). Fehlende Werte wurden mittels eines multiplen Imputationsverfahrens ersetzt. Die depressive Symptomatik mittels PHQ-9 reduzierte sich in der Intention-To-Treat-Population (ITT-Population) von Baseline zur Post-Messung (nach 12 Wochen, 4 Wochen nach dem Programmende) statistisch signifikant in der IG (-2,76) im Vergleich zu KG (-0,94) [Adjustierte Mittelwertsdifferenz: -1,88 (95-%-Konfidenzintervall (KI): [-2,38; -1,39]); p < 0,001; Cohen‘s d: -0,51 (95-%-KI: [0,26; 0,76]). Gemessen am PHQ-9 in der ITT-Population und nach Ersetzen fehlender Werte durch die Baseline-Observation-Carried-Forward-Imputation (BOCF-Imputation, die in der Regel einer Non-Responder-Imputation entspricht) erfüllten in der IG 49 (38,6 %) der Patientinnen und Patienten mindestens die MCID (definiert als RCI größer 1,96, was einem Cut-Off Wert von 3,23, basierend auf der Standardabweichung der vorliegenden Studie, entspricht), 37 (29,1 %) verbesserten sich um mindestens 5 Punkte, 30 (23,6 %) erreichten einen PHQ-9 Wert von ≤ 9 (partielle Remission) und 9 (7,1 %) einen PHQ-9 Wert von ≤ 4 samt einer 5-Punkte-Reduktion (vollständige Remission). Dem gegenüber erfüllten diese Kriterien in der KG 31 (24,6 %, MCID), 23 (18,3 %, 5-Punkte-Veränderung), 17 (13,5 %, partielle Remission) und 5 (4,0 %, vollständige Remission). In den Subgruppenergebnissen des PHQ-9 gab es deskriptive Unterschiede in Bezug auf das Geschlecht und die verschiedenen Schweregrade. Insbesondere in der Subgruppe männlicher Studienteilnehmer mit mittelgradigen Depressionen (n = 21 Patienten IG, n = 12 Patienten in der KG) zeigte sich in der KG eine größere Verbesserung (-4,42) im PHQ-9 als in der IG (-2,64). Die beobachteten Unterschiede erscheinen in diesen Subgruppen jedoch klinisch nicht plausibel. Therapieeffekte in der IG zeigten sich unabhängig davon, ob eine begleitende Therapie durchgeführt wurde. Die explorativen sekundären Endpunkte (Resilienz und Kohärenzgefühl) zeigten ebenfalls relevante Verbesserungen innerhalb der Patientenpopulation. Entsprechend bewertet das BfArM die in § 139e des Fünften Buches Sozialgesetzbuch (SGB V) sowie in der DiGAV festgelegten Voraussetzungen zur endgültigen Aufnahme in das Verzeichnis nach § 139e Absatz 1 SGB V als erfüllt.",
           "section_title": "Beschreibung der DiGA",
           "source_area_label": "Beschreibung der DiGA",
           "stable_key": "descriptive-texts|beschreibung-der-diga|beschreibung-der-diga|bewertungsentscheidung-des-bfarm|questionnaire-bewertungsentscheidung-des-bfarm",
           "subsection_title": "Bewertungsentscheidung des BfArM",
           "tab_label": "Beschreibung der DiGA",
-          "text": "Auf Basis der vom Hersteller im Antragsverfahren vorgelegten Angaben und Nachweise bewertet das Bundesinstitut für Arzneimittel und Medizinprodukte (BfArM) die Anforderungen an • Sicherheit und Funktionstauglichkeit des Medizinproduktes, • Datenschutz und Datensicherheit nach dem Stand der Technik und • die Qualität des Medizinproduktes, einschließlich Interoperabilität entsprechend den Vorgaben der Digitale Gesundheitsanwendungen-Verordnung (DiGAV) als erfüllt. Die Datenverarbeitung findet laut Hersteller ausschließlich in der Europäischen Union statt. Das BfArM bewertet dieses Vorgehen als konform im Sinne der DiGAV. Als Erprobungsstudie mit dem Titel „My7steps App Erprobungsstudie“ wurde eine randomisierte kontrollierte Studie (RCT) mit einem 12-wöchigen Beobachtungszeitraum durchgeführt. Dabei wurden 253 Patientinnen und Patienten im Verhältnis 1 : 1 in 2 Gruppen randomisiert. Die Patientinnen und Patienten der Interventionsgruppe (IG) erhielten die übliche Regelversorgung und Zugang zur DiGA. Die Patientinnen und Patienten der Kontrollgruppe (KG) erhielten die Regelversorgung. Als primärer Endpunkt galt der Patient Health Questionnaire-9 (PHQ-9). Zu den sekundären Endpunkten zählten die Connor-Davidson Resilience Scale (CD-Risc-10) und die Sense of Coherence Scale Leipziger Kurzform (SOC-L9). Von den 253 in die Studie eingeschlossenen Teilnehmenden wurden 8 im Verlauf der Studie als Drop-out klassifiziert (3,16 %). Fehlende Werte wurden mittels eines multiplen Imputationsverfahrens ersetzt. Die depressive Symptomatik mittels PHQ-9 reduzierte sich in der Intention-To-Treat-Population (ITT-Population) von Baseline zur Post-Messung (nach 12 Wochen, 4 Wochen nach dem Programmende) statistisch signifikant in der IG (-2,76) im Vergleich zu KG (-0,94) [Adjustierte Mittelwertsdifferenz: -1,88 (95-%-Konfidenzintervall (KI): [-2,38; -1,39]); p < 0,001; Cohen‘s d: -0,51 (95-%-KI: [0,26; 0,76]). Gemessen am PHQ-9 in der ITT-Population und nach Ersetzen fehlender Werte durch die Baseline-Observation-Carried-Forward-Imputation (BOCF-Imputation, die in der Regel einer Non-Responder-Imputation entspricht) erfüllten in der IG 49 (38,6 %) der Patientinnen und Patienten mindestens die MCID (definiert als RCI größer 1,96, was einem Cut-Off Wert von 3,23, basierend auf der Standardabweichung der vorliegenden Studie, entspricht), 37 (29,1 %) verbesserten sich um mindestens 5 Punkte, 30 (23,6 %) erreichten einen PHQ-9 Wert von ≤ 9 (partielle Remission) und 9 (7,1 %) einen PHQ-9 Wert von ≤ 4 samt einer 5-Punkte-Reduktion (vollständige Remission). Dem gegenüber erfüllten diese Kriterien in der KG 31 (24,6 %, MCID), 23 (18,3 %, 5-Punkte-Veränderung), 17 (13,5 %, partielle Remission) und 5 (4,0 %, vollständige Remission). In den Subgruppenergebnissen des PHQ-9 gab es deskriptive Unterschiede in Bezug auf das Geschlecht und die verschiedenen Schweregrade. Insbesondere in der Subgruppe männlicher Studienteilnehmer mit mittelgradigen Depressionen (n = 21 Patienten IG, n = 12 Patienten in der KG) zeigte sich in der KG eine größere Verbesserung (-4,42) im PHQ-9 als in der IG (-2,64). Die beobachteten Unterschiede erscheinen in diesen Subgruppen jedoch klinisch nicht plausibel. Therapieeffekte in der IG zeigten sich unabhängig davon, ob eine begleitende Therapie durchgeführt wurde. Die explorativen sekundären Endpunkte (Resilienz und Kohärenzgefühl) zeigten ebenfalls relevante Verbesserungen innerhalb der Patientenpopulation. Entsprechend bewertet das BfArM die in § 139e des Fünften Buches Sozialgesetzbuch (SGB V) sowie in der DiGAV festgelegten Voraussetzungen zur endgültigen Aufnahme in das Verzeichnis nach § 139e Absatz 1 SGB V als erfüllt."
+          "text": "Die DiGA wurde auf Antrag des Herstellers aus dem Verzeichnis gemäß § 139e Absatz 6 Satz 9 des Fünften Buches Sozialgesetzbuch (SGB V) i. V. m. § 19 der Digitale Gesundheitsanwendungen-Verordnung (DiGAV) gestrichen. ******************************************************************************************************************** Auf Basis der vom Hersteller im Antragsverfahren vorgelegten Angaben und Nachweise bewertet das Bundesinstitut für Arzneimittel und Medizinprodukte (BfArM) die Anforderungen an • Sicherheit und Funktionstauglichkeit des Medizinproduktes, • Datenschutz und Datensicherheit nach dem Stand der Technik und • die Qualität des Medizinproduktes, einschließlich Interoperabilität entsprechend den Vorgaben der Digitale Gesundheitsanwendungen-Verordnung (DiGAV) als erfüllt. Die Datenverarbeitung findet laut Hersteller ausschließlich in der Europäischen Union statt. Das BfArM bewertet dieses Vorgehen als konform im Sinne der DiGAV. Als Erprobungsstudie mit dem Titel „My7steps App Erprobungsstudie“ wurde eine randomisierte kontrollierte Studie (RCT) mit einem 12-wöchigen Beobachtungszeitraum durchgeführt. Dabei wurden 253 Patientinnen und Patienten im Verhältnis 1 : 1 in 2 Gruppen randomisiert. Die Patientinnen und Patienten der Interventionsgruppe (IG) erhielten die übliche Regelversorgung und Zugang zur DiGA. Die Patientinnen und Patienten der Kontrollgruppe (KG) erhielten die Regelversorgung. Als primärer Endpunkt galt der Patient Health Questionnaire-9 (PHQ-9). Zu den sekundären Endpunkten zählten die Connor-Davidson Resilience Scale (CD-Risc-10) und die Sense of Coherence Scale Leipziger Kurzform (SOC-L9). Von den 253 in die Studie eingeschlossenen Teilnehmenden wurden 8 im Verlauf der Studie als Drop-out klassifiziert (3,16 %). Fehlende Werte wurden mittels eines multiplen Imputationsverfahrens ersetzt. Die depressive Symptomatik mittels PHQ-9 reduzierte sich in der Intention-To-Treat-Population (ITT-Population) von Baseline zur Post-Messung (nach 12 Wochen, 4 Wochen nach dem Programmende) statistisch signifikant in der IG (-2,76) im Vergleich zu KG (-0,94) [Adjustierte Mittelwertsdifferenz: -1,88 (95-%-Konfidenzintervall (KI): [-2,38; -1,39]); p < 0,001; Cohen‘s d: -0,51 (95-%-KI: [0,26; 0,76]). Gemessen am PHQ-9 in der ITT-Population und nach Ersetzen fehlender Werte durch die Baseline-Observation-Carried-Forward-Imputation (BOCF-Imputation, die in der Regel einer Non-Responder-Imputation entspricht) erfüllten in der IG 49 (38,6 %) der Patientinnen und Patienten mindestens die MCID (definiert als RCI größer 1,96, was einem Cut-Off Wert von 3,23, basierend auf der Standardabweichung der vorliegenden Studie, entspricht), 37 (29,1 %) verbesserten sich um mindestens 5 Punkte, 30 (23,6 %) erreichten einen PHQ-9 Wert von ≤ 9 (partielle Remission) und 9 (7,1 %) einen PHQ-9 Wert von ≤ 4 samt einer 5-Punkte-Reduktion (vollständige Remission). Dem gegenüber erfüllten diese Kriterien in der KG 31 (24,6 %, MCID), 23 (18,3 %, 5-Punkte-Veränderung), 17 (13,5 %, partielle Remission) und 5 (4,0 %, vollständige Remission). In den Subgruppenergebnissen des PHQ-9 gab es deskriptive Unterschiede in Bezug auf das Geschlecht und die verschiedenen Schweregrade. Insbesondere in der Subgruppe männlicher Studienteilnehmer mit mittelgradigen Depressionen (n = 21 Patienten IG, n = 12 Patienten in der KG) zeigte sich in der KG eine größere Verbesserung (-4,42) im PHQ-9 als in der IG (-2,64). Die beobachteten Unterschiede erscheinen in diesen Subgruppen jedoch klinisch nicht plausibel. Therapieeffekte in der IG zeigten sich unabhängig davon, ob eine begleitende Therapie durchgeführt wurde. Die explorativen sekundären Endpunkte (Resilienz und Kohärenzgefühl) zeigten ebenfalls relevante Verbesserungen innerhalb der Patientenpopulation. Entsprechend bewertet das BfArM die in § 139e des Fünften Buches Sozialgesetzbuch (SGB V) sowie in der DiGAV festgelegten Voraussetzungen zur endgültigen Aufnahme in das Verzeichnis nach § 139e Absatz 1 SGB V als erfüllt."
         },
         {
           "accordion_title": "Beschreibung der DiGA",
@@ -151207,6 +151218,22 @@
           "subsection_title": "Steckbrief der DiGA",
           "tab_label": "Beschreibung der DiGA",
           "text": "Das Medizinprodukt My7steps App ist eine webbasierte Intervention zur Reduzierung psychischer Beschwerden. Es ist ein niedrigschwelliges Angebot für Menschen, die psychosoziale Schwierigkeiten und Probleme mit der Bewältigung ihres Alltags haben."
+        },
+        {
+          "accordion_title": "Beschreibung der DiGA",
+          "display_path": "Beschreibung der DiGA > Datum der Streichung aus dem Verzeichnis",
+          "field_label": "Datum der Streichung aus dem Verzeichnis",
+          "field_path": "descriptive_texts.questionnaire.Datum der Streichung aus dem Verzeichnis",
+          "localization_confidence": "high",
+          "main_section": "Beschreibung der DiGA",
+          "question_label": "Datum der Streichung aus dem Verzeichnis",
+          "raw_text": "2026-12-07",
+          "section_title": "Beschreibung der DiGA",
+          "source_area_label": "Beschreibung der DiGA",
+          "stable_key": "descriptive-texts|beschreibung-der-diga|beschreibung-der-diga|datum-der-streichung-aus-dem-verzeichnis|questionnaire-datum-der-streichung-aus-dem-verzeichnis",
+          "subsection_title": "Datum der Streichung aus dem Verzeichnis",
+          "tab_label": "Beschreibung der DiGA",
+          "text": "2026-12-07"
         },
         {
           "accordion_title": "Beschreibung der DiGA",
@@ -212030,7 +212057,7 @@
         }
       ],
       "descriptive_texts": {
-        "questionnaire.Angabe Erprobungszeitraum (höchstens 12 Monate)": "17 Monate (12 Monate initial, 5 Monate Verlängerung)",
+        "questionnaire.Angabe Erprobungszeitraum (höchstens 12 Monate)": "19 Monate (12 Monate initial, 7 Monate Verlängerung)",
         "questionnaire.Angaben zu der vom Hersteller für erforderlich gehaltenen Mindestdauer der Nutzung": "Ein Behandlungszyklus (90Tage)",
         "questionnaire.Angaben zum positiven Versorgungseffekt": "Medizinischer Nutzen",
         "questionnaire.Angaben zur Herstellung von Datenportabilität und semantischer und technischer Interoperabilität der in der digitalen Gesundheitsanwendung genutzten Standards und Profile": "Für den maschinenlesbaren Export wird die Version 1.1.0 des MIO-DiGA-Toolkits verwendet. Für Nutzerinnen und Nutzer steht in der App eine Exportfunktion der Daten in einem menschenlesbaren Format als PDF-Export zur Verfügung.",
@@ -212055,7 +212082,7 @@
         "questionnaire.Bitte geben Sie hier einen Steckbrief zu Ihrer DiGA ein:": "ORIKO ist eine Digitale Gesundheitsanwendung (DiGA) zur Therapie der Aufmerksamkeitsdefizit-Hyperaktivitätsstörung (ADHS) im Erwachsenenalter. Die Anwendung dient der Verbesserung von Lebensqualität und ADHS Symptomen, sowie der Verbesserung krankheitsbezogener Alltagsprobleme. Durch die ORIKO ADHS-Therapie wird eine Steigerung der Gesundheitskompetenz erreicht und Folgeerkrankungen wie Ängste und Depressivität können reduziert werden. Dazu vermittelt die ORIKO ADHS-Therapie Methoden, Übungen und Wissensinhalte, die auf den evidenzbasierten psychologisch-psychotherapeutischen Therapieverfahren wie der Achtsamkeitsbasierten Kognitiven Verhaltenstherapie (engl. mindfulness based cognitive therapy, MCBT), Psychoedukation (PE), Kognitiven Verhaltenstherapie (KVT), Dialektisch-Behaviorale Therapie (DBT) und dem Sozialen Kompetenztraining (SKT) beruhen. Im Rahmen der 12-wöchigen ORIKO ADHS-Therapie erarbeiten sich die Nutzenden psychotherapeutische Inhalte in Eigenregie. Dies wird durch multimediale und interaktive Inhalte mit Videos, Audios und Quizzes unterstützt, die Nutzenden erhalten Rückmeldungen und Feedback zum Behandlungsfortschritt und gestalten ihren Therapieplan. Einordnung im Versorgungspfad: Die ORIKO ADHS-Therapie kann zur Überbrückung der Wartezeit auf einen Therapieplatz sowie begleitend zu einer bestehenden Therapie eingesetzt werden.",
         "questionnaire.Datum des Beginns der Listung im Verzeichnis": "2025-07-09",
         "questionnaire.Datum des Beginns des Erprobungszeitraumes": "2025-07-09",
-        "questionnaire.Datum des Endes des Erprobungszeitraumes": "2026-12-08",
+        "questionnaire.Datum des Endes des Erprobungszeitraumes": "2027-02-09",
         "questionnaire.Die Verarbeitung personenbezogener Daten durch die digitale Gesundheitsanwendung und deren Hersteller unterfällt der Verordnung (EU) 2016/679 sowie ggf. weiteren Datenschutzregelungen.": "Zutreffend",
         "questionnaire.Die digitale Gesundheitsanwendung enthält ein diagnostisches Instrument": "Nein",
         "questionnaire.Die digitale Gesundheitsanwendung ist verfügbar": "im Apple App Store Deutschland im Google Play Store Deutschland",
@@ -212351,11 +212378,11 @@
       "source_update_notice": {
         "checked_sources": [
           {
-            "last_updated": "2026-06-02T09:43:08.192+02:00",
+            "last_updated": "2026-12-07T09:23:45.375+01:00",
             "source": "questionnaire_response.423"
           },
           {
-            "last_updated": "2026-06-02T09:43:07.260+02:00",
+            "last_updated": "2026-12-07T09:23:44.148+01:00",
             "source": "catalog_entry"
           },
           {
@@ -212384,8 +212411,8 @@
           }
         ],
         "data_notice": "Wiedergabe der vom Hersteller übermittelten Angaben",
-        "last_updated_at": "2026-06-02T09:43:08.192+02:00",
-        "notice_text": "Zuletzt aktualisiert am 02.06.2026 um 07:43"
+        "last_updated_at": "2026-12-07T09:23:45.375+01:00",
+        "notice_text": "Zuletzt aktualisiert am 07.12.2026 um 08:23"
       },
       "status": "provisional",
       "status_confidence": "high",
@@ -212400,13 +212427,13 @@
           "localization_confidence": "high",
           "main_section": "Informationen zum positiven Versorgungseffekt",
           "question_label": "Angabe Erprobungszeitraum (höchstens 12 Monate)",
-          "raw_text": "17 Monate (12 Monate initial, 5 Monate Verlängerung)",
+          "raw_text": "19 Monate (12 Monate initial, 7 Monate Verlängerung)",
           "section_title": "Informationen zum positiven Versorgungseffekt",
           "source_area_label": "Informationen zum positiven Versorgungseffekt",
           "stable_key": "descriptive-texts|informationen-zum-positiven-versorgungseffekt|informationen-zum-positiven-versorgungseffekt|angabe-erprobungszeitraum-h-chstens-12-monate|questionnaire-angabe-erprobungszeitraum-h-chstens-12-monate",
           "subsection_title": "Angabe Erprobungszeitraum (höchstens 12 Monate)",
           "tab_label": "Informationen zum positiven Versorgungseffekt",
-          "text": "17 Monate (12 Monate initial, 5 Monate Verlängerung)"
+          "text": "19 Monate (12 Monate initial, 7 Monate Verlängerung)"
         },
         {
           "accordion_title": "Weitere Informationen zur digitalen Gesundheitsanwendung",
@@ -212800,13 +212827,13 @@
           "localization_confidence": "high",
           "main_section": "Informationen zum positiven Versorgungseffekt",
           "question_label": "Datum des Endes des Erprobungszeitraumes",
-          "raw_text": "2026-12-08",
+          "raw_text": "2027-02-09",
           "section_title": "Informationen zum positiven Versorgungseffekt",
           "source_area_label": "Informationen zum positiven Versorgungseffekt",
           "stable_key": "descriptive-texts|informationen-zum-positiven-versorgungseffekt|informationen-zum-positiven-versorgungseffekt|datum-des-endes-des-erprobungszeitraumes|questionnaire-datum-des-endes-des-erprobungszeitraumes",
           "subsection_title": "Datum des Endes des Erprobungszeitraumes",
           "tab_label": "Informationen zum positiven Versorgungseffekt",
-          "text": "2026-12-08"
+          "text": "2027-02-09"
         },
         {
           "accordion_title": "Informationen zu Datenschutz und Datensicherheit",
