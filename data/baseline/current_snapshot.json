@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-08T05:31:11.955403+00:00",
+  "created_at": "2026-12-08T19:55:43.082721+00:00",
   "directory_metrics": {
     "active_count": 62,
-    "calculated_at": "2026-12-08T05:31:11.955403+00:00",
+    "calculated_at": "2026-12-08T19:55:43.082721+00:00",
     "source": "snapshot_entries.status",
     "status_counts": {
       "permanent": 50,
@@ -231720,7 +231720,7 @@
         }
       ],
       "descriptive_texts": {
-        "questionnaire.Angabe Erprobungszeitraum (höchstens 12 Monate)": "12 Monate",
+        "questionnaire.Angabe Erprobungszeitraum (höchstens 12 Monate)": "24 Monate (12 Monate initial, 12 Monate Verlängerung)",
         "questionnaire.Angaben zu der vom Hersteller für erforderlich gehaltenen Mindestdauer der Nutzung": "12 Wochen",
         "questionnaire.Angaben zu medizinischen Kontraindikationen der digitalen Gesundheitsanwendung": "Schwindel und Taumel",
         "questionnaire.Angaben zum positiven Versorgungseffekt": "Medizinischer Nutzen",
@@ -231744,7 +231744,7 @@
         "questionnaire.Bitte geben Sie hier einen Steckbrief zu Ihrer DiGA ein:": "memodio ist eine Gesundheitsapp für Menschen mit leichter kognitive Störung oder Demenz. Ziel der App ist der Erhalt der Alltagsfähigkeit, der kognitiven Funktion & Lebensqualität und damit die Verzögerung des Fortschreitens der Erkrankung. Die App bietet ein digitales leitlinienkonformes Behandlungsprogramm mit Gehirntraining, einem Sportprogramm, einer Ernährungsanpassung, der Optimierung von Risikofaktoren, der Stärkung der sozialen Teilhabe und weiteren Inhalten, die den Alltag der Betroffenen erleichtern. Die Inhalte des Therapieplans werden konstant auf das individuelle kognitive und körperliche Leistungsniveau der Nutzenden angepasst. Sofern nicht anders ärztlich verordnet, soll memodio im Kontext der ambulanten Versorgung von Patienten mit MCI und Demenz eingesetzt werden. Einordnung in den Versorgungspfad: Therapiebegleitung Tertiäre Prävention (Vermeidung der Verschlechterung einer Erkrankung, z. B. Nachsorge)",
         "questionnaire.Datum des Beginns der Listung im Verzeichnis": "2025-12-27",
         "questionnaire.Datum des Beginns des Erprobungszeitraumes": "2025-12-27",
-        "questionnaire.Datum des Endes des Erprobungszeitraumes": "2026-12-26",
+        "questionnaire.Datum des Endes des Erprobungszeitraumes": "2027-12-26",
         "questionnaire.Die Verarbeitung personenbezogener Daten durch die digitale Gesundheitsanwendung und deren Hersteller unterfällt der Verordnung (EU) 2016/679 sowie ggf. weiteren Datenschutzregelungen.": "Zutreffend",
         "questionnaire.Die digitale Gesundheitsanwendung enthält ein diagnostisches Instrument": "Nein",
         "questionnaire.Die digitale Gesundheitsanwendung ist verfügbar": "im Apple App Store Deutschland im Google Play Store Deutschland",
@@ -231965,8 +231965,12 @@
       "source_update_notice": {
         "checked_sources": [
           {
-            "last_updated": "2026-09-25T15:39:42.937+02:00",
+            "last_updated": "2026-12-08T10:26:55.119+01:00",
             "source": "questionnaire_response.657"
+          },
+          {
+            "last_updated": "2026-12-08T10:26:53.933+01:00",
+            "source": "catalog_entry"
           },
           {
             "last_updated": "2026-09-25T15:39:41.928+02:00",
@@ -231975,10 +231979,6 @@
           {
             "last_updated": "2026-09-25T15:39:39.668+02:00",
             "source": "prescription_unit.655"
-          },
-          {
-            "last_updated": "2026-01-08T15:35:07.752+01:00",
-            "source": "catalog_entry"
           },
           {
             "last_updated": "2025-12-30T10:29:18.316+01:00",
@@ -231994,8 +231994,8 @@
           }
         ],
         "data_notice": "Wiedergabe der vom Hersteller übermittelten Angaben",
-        "last_updated_at": "2026-09-25T15:39:42.937+02:00",
-        "notice_text": "Zuletzt aktualisiert am 25.09.2026 um 13:39"
+        "last_updated_at": "2026-12-08T10:26:55.119+01:00",
+        "notice_text": "Zuletzt aktualisiert am 08.12.2026 um 09:26"
       },
       "status": "provisional",
       "status_confidence": "high",
@@ -232010,13 +232010,13 @@
           "localization_confidence": "high",
           "main_section": "Informationen zum positiven Versorgungseffekt",
           "question_label": "Angabe Erprobungszeitraum (höchstens 12 Monate)",
-          "raw_text": "12 Monate",
+          "raw_text": "24 Monate (12 Monate initial, 12 Monate Verlängerung)",
           "section_title": "Informationen zum positiven Versorgungseffekt",
           "source_area_label": "Informationen zum positiven Versorgungseffekt",
           "stable_key": "descriptive-texts|informationen-zum-positiven-versorgungseffekt|informationen-zum-positiven-versorgungseffekt|angabe-erprobungszeitraum-h-chstens-12-monate|questionnaire-angabe-erprobungszeitraum-h-chstens-12-monate",
           "subsection_title": "Angabe Erprobungszeitraum (höchstens 12 Monate)",
           "tab_label": "Informationen zum positiven Versorgungseffekt",
-          "text": "12 Monate"
+          "text": "24 Monate (12 Monate initial, 12 Monate Verlängerung)"
         },
         {
           "accordion_title": "Weitere Informationen zur digitalen Gesundheitsanwendung",
@@ -232394,13 +232394,13 @@
           "localization_confidence": "high",
           "main_section": "Informationen zum positiven Versorgungseffekt",
           "question_label": "Datum des Endes des Erprobungszeitraumes",
-          "raw_text": "2026-12-26",
+          "raw_text": "2027-12-26",
           "section_title": "Informationen zum positiven Versorgungseffekt",
           "source_area_label": "Informationen zum positiven Versorgungseffekt",
           "stable_key": "descriptive-texts|informationen-zum-positiven-versorgungseffekt|informationen-zum-positiven-versorgungseffekt|datum-des-endes-des-erprobungszeitraumes|questionnaire-datum-des-endes-des-erprobungszeitraumes",
           "subsection_title": "Datum des Endes des Erprobungszeitraumes",
           "tab_label": "Informationen zum positiven Versorgungseffekt",
-          "text": "2026-12-26"
+          "text": "2027-12-26"
         },
         {
           "accordion_title": "Informationen zu Datenschutz und Datensicherheit",
