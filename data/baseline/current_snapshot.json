@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-16T23:18:43.123528+00:00",
+  "created_at": "2026-12-17T11:22:26.140409+00:00",
   "directory_metrics": {
     "active_count": 62,
-    "calculated_at": "2026-12-16T23:18:43.123528+00:00",
+    "calculated_at": "2026-12-17T11:22:26.140409+00:00",
     "source": "snapshot_entries.status",
     "status_counts": {
       "permanent": 50,
@@ -128948,6 +128948,14 @@
       "bfarm_directory_url": "https://diga.bfarm.de/de/verzeichnis/01514",
       "change_history": [
         {
+          "date": "2026-12-17",
+          "remark": "Der Preis der Verordnungseinheit Mindable: Soziale Phobie 001 hat sich rückwirkend zum 11.12.2024 von 765,00 € zu 239,70 € geändert.",
+          "text": "2026-12-17 Preisänderung Der Preis der Verordnungseinheit Mindable: Soziale Phobie 001 hat sich rückwirkend zum 11.12.2024 von 765,00 € zu 239,70 € geändert.",
+          "title": "Preisänderung",
+          "type": "generic",
+          "type_display": "Generischer Eintrag"
+        },
+        {
           "date": "2025-12-10",
           "remark": null,
           "text": "2025-12-10 Status der Listung ist „Dauerhaft aufgenommen“",
@@ -129058,7 +129066,7 @@
         "questionnaire.Kann die betroffene Person vom Hersteller der digitalen Gesundheitsanwendung die Berichtigung von sie betreffenden unrichtigen personenbezogenen Daten und die Vervollständigung von sie betreffenden unvollständigen personenbezogenen Daten verlangen?": "Zutreffend",
         "questionnaire.Kann sich der Versicherte ausschließlich innerhalb der Vertrauensdomäne der digitalen Gesundheitsanwendung bewegen bzw. können aus der digitalen Gesundheitsanwendung heraus nur vertrauenswürdige, durch den Hersteller der digitalen Gesundheitsanwendung geprüfte externe Inhalte genutzt werden und wird der Versicherte in diesem Fall informiert, wenn die Vertrauensdomäne der digitalen Gesundheitsanwendung verlassen wird?": "Zutreffend",
         "questionnaire.Kompatibilitätszusagen des Herstellers der DiGA in Bezug auf unterstützte Plattformen und Geräte sowie in Bezug auf erforderliches Zubehör und sonstige Produktbestandteile mit Verweis auf den entsprechenden Abschnitt der Website der DiGA": "Zur Nutzung von Mindable: Soziale Phobie wird ein funktionsfähiges Smartphone oder Tablet-PC mit Internetzugang benötigt. Die App kann mit allen Smartphones oder Tablets verwendet werden, welche die Betriebssysteme iOS 12 und neuer sowie Android 7 (API Level 24) und neuer verwenden. Mehr Informationen finden Sie unter: https://www.mindable.health/soziale-phobie/kompatibilitat",
-        "questionnaire.Kosten (z. B. Starterpaket) ohne Hardware für 90 Tage": "765,00 €",
+        "questionnaire.Kosten (z. B. Starterpaket) ohne Hardware für 90 Tage": "239,70 €",
         "questionnaire.Kurzfassung zum vorliegenden oder geplanten Nachweis des positiven Versorgungseffektes nach PICO-Schema": "Population: Patientinnen und Patienten zwischen 18 und 65 Jahren, die die diagnostischen Kriterien einer Sozialen Phobie (F40.1) erfüllen. Intervention: - App-Intervention als Stand-Alone-Treatment (APP): Studienteilnehmende nutzten das Programm „Mindable: Soziale Phobie“ eigenständig ohne therapeutische Begleitung für 12 Wochen und konnten die sonst übliche Versorgung mit Ausnahme einer Psycho- und Psychopharmakotherapie nutzen. - App-Intervention kombiniert mit 8 Stunden kognitive Verhaltenstherapie (TG-APP): Studienteilnehmende nutzten das Programm „Mindable: Soziale Phobie“ für 12 Wochen und erhielten darüber hinaus 8 Therapiestunden zu je 50 Minuten. Die Therapeutinnen und Therapeuten führten manualbasierte Therapiestunden durch, nach demselben Manual, auf dem das Programm basiert. Der dritte Behandlungsarm TG-APP wurde lediglich explorativ untersucht. Control: Wartelistenkontrollgruppe (WLC): Studienteilnehmende erhielten keine spezifische Intervention im Interventionszeitraum und durften die sonst übliche Versorgung mit Ausnahme einer Psycho- und Psychopharmakotherapie nutzen. Sie hatten zusätzlich nach dem Interventionszeitraum von 12 Wochen die Möglichkeit, das Programm zu nutzen. Outcome: Primär: - Veränderung der sozialphobischen Symptomatik anhand der Liebowitz Social Anxiety Scale (LSAS) in der Fremdbewertung (Interview) nach 12 Wochen im Vergleich zur Baseline Sekundär: - Veränderung der Lebensqualität anhand der Domäne „Psychische Gesundheit“ der World Health Organization Quality of Life - Brief Version (WHOQOL-BREF) nach 12 Wochen im Vergleich zur Baseline.",
         "questionnaire.Kurzfassung zum vorliegenden oder geplanten Nachweis des positiven Versorgungseffektes nach PICO-Schema (Patienteninformation)": "Population: Patientinnen und Patienten zwischen 18 und 65 Jahren, die die diagnostischen Kriterien einer Sozialen Phobie (F40.1) erfüllen. Intervention: - App-Intervention als Stand-Alone-Treatment (APP): Studienteilnehmende nutzten das Programm „Mindable: Soziale Phobie“ eigenständig ohne therapeutische Begleitung für 12 Wochen und konnten die sonst übliche Versorgung mit Ausnahme einer Psycho- und Psychopharmakotherapie nutzen. - App-Intervention kombiniert mit 8 Stunden kognitive Verhaltenstherapie (TG-APP): Studienteilnehmende nutzten das Programm „Mindable: Soziale Phobie“ für 12 Wochen und erhielten darüber hinaus 8 Therapiestunden zu je 50 Minuten. Die Therapeutinnen und Therapeuten führten manualbasierte Therapiestunden durch, nach demselben Manual, auf dem das Programm basiert. Der dritte Behandlungsarm TG-APP wurde lediglich explorativ untersucht. Control: Wartelistenkontrollgruppe (WLC): Studienteilnehmende erhielten keine spezifische Intervention im Interventionszeitraum und durften die sonst übliche Versorgung mit Ausnahme einer Psycho- und Psychopharmakotherapie nutzen. Sie hatten zusätzlich nach dem Interventionszeitraum von 12 Wochen die Möglichkeit, das Programm zu nutzen. Outcome: Primär: - Veränderung der sozialphobischen Symptomatik anhand der Liebowitz Social Anxiety Scale (LSAS) in der Fremdbewertung (Interview) nach 12 Wochen im Vergleich zur Baseline Sekundär: - Veränderung der Lebensqualität anhand der Domäne „Psychische Gesundheit“ der World Health Organization Quality of Life - Brief Version (WHOQOL-BREF) nach 12 Wochen im Vergleich zur Baseline.",
         "questionnaire.Medizinische Zweckbestimmung entsprechend den Angaben des Herstellers auf der Kennzeichnung, in der Gebrauchsanweisung oder dem Werbe- oder Verkaufsmaterial bzw. den Werbe- oder Verkaufsangaben": "“Mindable: Soziale Phobie” ist eine digitale Gesundheitsanwendung und richtet sich an Personen ab 18 Jahren, die an den Symptomen einer Sozialen Phobie leiden. Die Anwendung verfolgt das Ziel, diese Personen bei der Bewältigung ihrer Störung zu unterstützen und ihre Symptome zu lindern. Die Anwendung ist dazu bestimmt, diesen Personen geeignete störungsrelevante Inhalte, Methoden sowie Übungen anzubieten und zu vermitteln. Diese basieren auf etablierten psychotherapeutischen Leitlinien, Ansätzen und Verfahren. Die Anwendung kann in Ergänzung zur üblichen Versorgung im Gesundheitswesen von Personen eigenständig genutzt werden. Die Anwendung ist kein Ersatz für die Behandlung durch einen Leistungserbringer (wie z.B. eine/n Haus-, Facharzt/in oder Psychotherapeuten/in) und ist nicht dafür bestimmt Informationen für Diagnose- oder Behandlungsentscheidungen zu liefern.",
@@ -129115,7 +129123,7 @@
         "questionnaire.Veröffentlicht der Hersteller die medizinische Zweckbestimmung der digitalen Gesundheitsanwendung?": "Zutreffend",
         "questionnaire.Website des Herstellers für technischen Support der DiGA": "https://www.mindable.health",
         "questionnaire.Website mit Informationen zum Hersteller der DiGA": "https://www.mindable.health",
-        "questionnaire.Weitere Nutzung der DiGA für zusätzliche 90 Tage": "765,00 €",
+        "questionnaire.Weitere Nutzung der DiGA für zusätzliche 90 Tage": "239,70 €",
         "questionnaire.Weitere nicht durch Kontraindikationen abgedeckte Ausschlusskriterien": "Die Anwendung darf nicht bei suizidalem Risiko oder akuten selbstverletzenden Tendenzen angewendet werden. Ein suizidales Risiko liegt vor, wenn in den letzten 90 Tagen die ernsthafte Absicht bestand, sich das Leben zu nehmen (unabhängig davon, ob ein konkreter Plan zur Umsetzung vorlag).",
         "questionnaire.Weitere nicht durch Kontraindikationen abgedeckte Ausschlusskriterien (Patienteninformation)": "Die Anwendung darf nicht bei suizidalem Risiko oder akuten selbstverletzenden Tendenzen angewendet werden. Ein suizidales Risiko liegt vor, wenn in den letzten 90 Tagen die ernsthafte Absicht bestand, sich das Leben zu nehmen (unabhängig davon, ob ein konkreter Plan zur Umsetzung vorlag).",
         "questionnaire.Werbe- oder Informationswebsite zur digitalen Gesundheitsanwendung": "https://www.mindable.health/soziale-phobie",
@@ -129148,6 +129156,7 @@
       "pricing_information": [
         {
           "effective_period": {
+            "end": "2024-12-10",
             "start": "2023-12-11"
           },
           "price_components": [
@@ -129188,6 +129197,125 @@
             "Herstellerpreis"
           ],
           "title": "Mindable: Soziale Phobie 001"
+        },
+        {
+          "effective_period": {
+            "end": "2026-12-31",
+            "start": "2024-12-11"
+          },
+          "price_components": [
+            {
+              "extension": [
+                {
+                  "extension": [
+                    {
+                      "url": "required",
+                      "valueBoolean": false
+                    }
+                  ],
+                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
+                }
+              ],
+              "priceComponent": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": 239.7
+                  },
+                  "code": {
+                    "coding": [
+                      {
+                        "code": "publisher-price",
+                        "display": "Herstellerpreis",
+                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
+                      }
+                    ]
+                  },
+                  "type": "informational"
+                },
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": 239.7
+                  },
+                  "code": {
+                    "coding": [
+                      {
+                        "code": "maximum-amount",
+                        "display": "Vergütungs- / Höchstbetrag",
+                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
+                      }
+                    ]
+                  },
+                  "type": "informational"
+                }
+              ]
+            }
+          ],
+          "text": [
+            "EUR",
+            "Herstellerpreis"
+          ],
+          "title": "Mindable: Soziale Phobie 001"
+        },
+        {
+          "effective_period": {
+            "start": "2027-01-01"
+          },
+          "price_components": [
+            {
+              "extension": [
+                {
+                  "extension": [
+                    {
+                      "url": "required",
+                      "valueBoolean": false
+                    }
+                  ],
+                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
+                }
+              ],
+              "priceComponent": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": 247.23
+                  },
+                  "code": {
+                    "coding": [
+                      {
+                        "code": "publisher-price",
+                        "display": "Herstellerpreis",
+                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
+                      }
+                    ]
+                  },
+                  "type": "informational"
+                },
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": 247.23
+                  },
+                  "code": {
+                    "coding": [
+                      {
+                        "code": "maximum-amount",
+                        "display": "Vergütungs- / Höchstbetrag",
+                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
+                      }
+                    ]
+                  },
+                  "type": "informational"
+                }
+              ]
+            }
+          ],
+          "text": [
+            "EUR",
+            "Herstellerpreis"
+          ],
+          "title": "Mindable: Soziale Phobie 001"
         }
       ],
       "raw_public_fhir": {
@@ -129197,26 +129325,36 @@
           "182"
         ],
         "prescription_unit_ids": [
-          "183"
+          "183",
+          "1302",
+          "1303"
         ]
       },
       "source_update_notice": {
         "checked_sources": [
           {
-            "last_updated": "2026-10-19T11:32:31.104+02:00",
+            "last_updated": "2026-12-17T09:18:07.758+01:00",
+            "source": "catalog_entry"
+          },
+          {
+            "last_updated": "2026-12-17T09:12:03.077+01:00",
             "source": "questionnaire_response.185"
           },
           {
-            "last_updated": "2026-10-19T11:32:29.953+02:00",
+            "last_updated": "2026-12-17T09:12:01.811+01:00",
+            "source": "prescription_unit.1303"
+          },
+          {
+            "last_updated": "2026-12-17T09:12:01.671+01:00",
+            "source": "prescription_unit.1302"
+          },
+          {
+            "last_updated": "2026-12-17T09:12:00.992+01:00",
             "source": "prescription_unit.183"
           },
           {
             "last_updated": "2025-12-29T10:27:01.769+01:00",
             "source": "module.182"
-          },
-          {
-            "last_updated": "2025-12-10T15:42:27.999+01:00",
-            "source": "catalog_entry"
           },
           {
             "last_updated": "2025-12-10T15:42:27.108+01:00",
@@ -129228,8 +129366,8 @@
           }
         ],
         "data_notice": "Wiedergabe der vom Hersteller übermittelten Angaben",
-        "last_updated_at": "2026-10-19T11:32:31.104+02:00",
-        "notice_text": "Zuletzt aktualisiert am 19.10.2026 um 09:32"
+        "last_updated_at": "2026-12-17T09:18:07.758+01:00",
+        "notice_text": "Zuletzt aktualisiert am 17.12.2026 um 08:18"
       },
       "status": "permanent",
       "status_confidence": "high",
@@ -130604,13 +130742,13 @@
           "localization_confidence": "high",
           "main_section": "Weitere Informationen",
           "question_label": "Kosten (z. B. Starterpaket) ohne Hardware für 90 Tage",
-          "raw_text": "765,00 €",
+          "raw_text": "239,70 €",
           "section_title": "Weitere Informationen",
           "source_area_label": "Weitere Informationen",
           "stable_key": "descriptive-texts|weitere-informationen|weitere-informationen|kosten-z-b-starterpaket-ohne-hardware-f-r-90-tage|questionnaire-kosten-z-b-starterpaket-ohne-hardware-f-r-90-tage",
           "subsection_title": "Kosten (z. B. Starterpaket) ohne Hardware für 90 Tage",
           "tab_label": "Weitere Informationen",
-          "text": "765,00 €"
+          "text": "239,70 €"
         },
         {
           "accordion_title": "Informationen zum positiven Versorgungseffekt",
@@ -131516,13 +131654,13 @@
           "localization_confidence": "high",
           "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
           "question_label": "Weitere Nutzung der DiGA für zusätzliche 90 Tage",
-          "raw_text": "765,00 €",
+          "raw_text": "239,70 €",
           "section_title": "Weitere Informationen zur digitalen Gesundheitsanwendung",
           "source_area_label": "Weitere Informationen zur digitalen Gesundheitsanwendung",
           "stable_key": "descriptive-texts|weitere-informationen-zur-digitalen-gesundheitsanwendung|weitere-informationen-zur-digitalen-gesundheitsanwendung|weitere-nutzung-der-diga-f-r-zus-tzliche-90-tage|questionnaire-weitere-nutzung-der-diga-f-r-zus-tzliche-90-tage",
           "subsection_title": "Weitere Nutzung der DiGA für zusätzliche 90 Tage",
           "tab_label": "Weitere Informationen zur digitalen Gesundheitsanwendung",
-          "text": "765,00 €"
+          "text": "239,70 €"
         },
         {
           "accordion_title": "Beschreibung der DiGA",
