@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-20T20:23:39.475141+00:00",
+  "created_at": "2026-12-21T12:30:43.509184+00:00",
   "directory_metrics": {
     "active_count": 62,
-    "calculated_at": "2026-12-20T20:23:39.475141+00:00",
+    "calculated_at": "2026-12-21T12:30:43.509184+00:00",
     "source": "snapshot_entries.status",
     "status_counts": {
       "permanent": 50,
@@ -3304,6 +3304,7 @@
       "indication": [
         "F40.00 Agoraphobie: Ohne Angabe einer Panikstörung",
         "F40.01 Agoraphobie: Mit Panikstörung",
+        "F09 Nicht näher bezeichnete organische oder symptomatische psychische Störung",
         "F00 Demenz bei Alzheimer-Krankheit",
         "F01 Vaskuläre Demenz",
         "F02 Demenz bei anderenorts klassifizierten Krankheiten",
@@ -3311,7 +3312,6 @@
         "F04 Organisches amnestisches Syndrom, nicht durch Alkohol oder andere psychotrope Substanzen bedingt",
         "F05 Delir, nicht durch Alkohol oder andere psychotrope Substanzen bedingt",
         "F06 Andere psychische Störungen aufgrund einer Schädigung oder Funktionsstörung des Gehirns oder einer körperlichen Krankheit",
-        "F09 Nicht näher bezeichnete organische oder symptomatische psychische Störung",
         "F10 Psychische und Verhaltensstörungen durch Alkohol",
         "F11 Psychische und Verhaltensstörungen durch Opioide",
         "F12 Psychische und Verhaltensstörungen durch Cannabinoide",
@@ -3334,23 +3334,23 @@
         "F31 Bipolare affektive Störung",
         "F32.2 Schwere depressive Episode ohne psychotische Symptome",
         "F32.3 Schwere depressive Episode mit psychotischen Symptomen",
+        "H81 Störungen der Vestibularfunktion",
+        "H82 Schwindelsyndrome bei anderenorts klassifizierten Krankheiten",
+        "I08 Krankheiten mehrerer Herzklappen",
+        "I09 Sonstige rheumatische Herzkrankheiten",
         "H54.0 Blindheit und hochgradige Sehbehinderung, binokular",
         "H54.1 Schwere Sehbeeinträchtigung, binokular",
         "H54.4 Blindheit und hochgradige Sehbehinderung, monokular",
         "H54.5 Schwere Sehbeeinträchtigung, monokular",
-        "H81 Störungen der Vestibularfunktion",
-        "H82 Schwindelsyndrome bei anderenorts klassifizierten Krankheiten",
         "H91.3 Taubstummheit, anderenorts nicht klassifiziert",
-        "I08 Krankheiten mehrerer Herzklappen",
-        "I09 Sonstige rheumatische Herzkrankheiten",
         "I20 Angina pectoris",
+        "I49 Sonstige kardiale Arrhythmien",
+        "R42 Schwindel und Taumel",
         "I22 Rezidivierender Myokardinfarkt",
         "I25 Chronische ischämische Herzkrankheit",
         "I45 Sonstige kardiale Erregungsleitungsstörungen",
-        "I49 Sonstige kardiale Arrhythmien",
         "I50 Herzinsuffizienz",
         "I69 Folgen einer zerebrovaskulären Krankheit",
-        "R42 Schwindel und Taumel",
         "F33.3 Rezidivierende depressive Störung, gegenwärtig schwere Episode mit psychotischen Symptomen",
         "F40.1 Soziale Phobien",
         "F41.0 Panikstörung [episodisch paroxysmale Angst]"
@@ -3360,8 +3360,8 @@
       "pricing_information": [
         {
           "effective_period": {
-            "end": "2024-04-30",
-            "start": "2023-07-17"
+            "end": "2021-12-02",
+            "start": "2020-12-03"
           },
           "price_components": [
             {
@@ -3380,7 +3380,7 @@
                 {
                   "amount": {
                     "currency": "EUR",
-                    "value": 220
+                    "value": 428.4
                   },
                   "code": {
                     "coding": [
@@ -3401,7 +3401,7 @@
             "Eine Behandlung mit Invirto ist nach einer Einzelfallprüfung der folgenden relativen Kontraindikationen durch den behandelnden Arzt oder die behandelnde Ärztin möglich: - • I10-I15: Hypertonie (muss ärztlich eingestellt sein) • G40-G47: Episodische und paroxysmale Krankheiten des Nervensystems (muss stabil eingestellt und vom Neurologen freigegeben sein) • F06.3: Organische affektive Störungen • F06.4: Organische Angststörung • F10.1: Psychische und Verhaltensstörungen durch Alkohol: Schädlicher Gebrauch • F12.1: Psychische und Verhaltensstörungen durch Cannabinoide: Schädlicher Gebrauch • F33.2 Rezidivierende depressive Störung, gegenwärtig schwere Episode ohne psychotische Symptome • F43 Reaktion auf schwere Belastungen und Anpassungsstörungen • F44: Dissoziative Störungen • H90: Hörverlust durch Schallleitungs- oder Schallempfindungsstörung (nach Freigabe durch HNO-Arztes) • Bei allen Herz-, Kreislauferkrankungen (I00-I99), die nicht in den absoluten Kontraindikationen genannt werden sollte eine Abklärung und Freigabe durch den behandelnden Arzt bzw. durch eine Kardiologin erfolgen. • J40-J47: Chronischen Krankheiten der unteren Atemwege • Bestehende oder vermutete Schwangerschaft • Bei akuter Eigengefährdung oder deutlich selbstverletzenden Tendenzen • Bei Rauschzuständen (unter dem Einfluss psychotroper Substanzen) • Bei nicht vorhandener Absprachefähigkeit, Realitätsverlust, Wahn oder Halluzinationen • Bei starken und unkontrollierten dissoziativen Zuständen, bzw. nur bei Vorhandensein antidissoziativer Skills und Fähigkeiten im Umgang mit den Symptomen • Schwere Beeinträchtigung der kognitiven und sensorischen Fähigkeiten, die die Nutzung einer App erschweren",
             "Herstellerpreis"
           ],
-          "title": "Invirto"
+          "title": "Invirto "
         },
         {
           "effective_period": {
@@ -3539,98 +3539,8 @@
         },
         {
           "effective_period": {
-            "end": "2021-12-02",
-            "start": "2020-12-03"
-          },
-          "price_components": [
-            {
-              "extension": [
-                {
-                  "extension": [
-                    {
-                      "url": "required",
-                      "valueBoolean": false
-                    }
-                  ],
-                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
-                }
-              ],
-              "priceComponent": [
-                {
-                  "amount": {
-                    "currency": "EUR",
-                    "value": 428.4
-                  },
-                  "code": {
-                    "coding": [
-                      {
-                        "code": "publisher-price",
-                        "display": "Herstellerpreis",
-                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
-                      }
-                    ]
-                  },
-                  "type": "informational"
-                }
-              ]
-            }
-          ],
-          "text": [
-            "EUR",
-            "Eine Behandlung mit Invirto ist nach einer Einzelfallprüfung der folgenden relativen Kontraindikationen durch den behandelnden Arzt oder die behandelnde Ärztin möglich: - • I10-I15: Hypertonie (muss ärztlich eingestellt sein) • G40-G47: Episodische und paroxysmale Krankheiten des Nervensystems (muss stabil eingestellt und vom Neurologen freigegeben sein) • F06.3: Organische affektive Störungen • F06.4: Organische Angststörung • F10.1: Psychische und Verhaltensstörungen durch Alkohol: Schädlicher Gebrauch • F12.1: Psychische und Verhaltensstörungen durch Cannabinoide: Schädlicher Gebrauch • F33.2 Rezidivierende depressive Störung, gegenwärtig schwere Episode ohne psychotische Symptome • F43 Reaktion auf schwere Belastungen und Anpassungsstörungen • F44: Dissoziative Störungen • H90: Hörverlust durch Schallleitungs- oder Schallempfindungsstörung (nach Freigabe durch HNO-Arztes) • Bei allen Herz-, Kreislauferkrankungen (I00-I99), die nicht in den absoluten Kontraindikationen genannt werden sollte eine Abklärung und Freigabe durch den behandelnden Arzt bzw. durch eine Kardiologin erfolgen. • J40-J47: Chronischen Krankheiten der unteren Atemwege • Bestehende oder vermutete Schwangerschaft • Bei akuter Eigengefährdung oder deutlich selbstverletzenden Tendenzen • Bei Rauschzuständen (unter dem Einfluss psychotroper Substanzen) • Bei nicht vorhandener Absprachefähigkeit, Realitätsverlust, Wahn oder Halluzinationen • Bei starken und unkontrollierten dissoziativen Zuständen, bzw. nur bei Vorhandensein antidissoziativer Skills und Fähigkeiten im Umgang mit den Symptomen • Schwere Beeinträchtigung der kognitiven und sensorischen Fähigkeiten, die die Nutzung einer App erschweren",
-            "Herstellerpreis"
-          ],
-          "title": "Invirto "
-        },
-        {
-          "effective_period": {
             "end": "2024-04-30",
             "start": "2023-07-17"
-          },
-          "price_components": [
-            {
-              "extension": [
-                {
-                  "extension": [
-                    {
-                      "url": "required",
-                      "valueBoolean": false
-                    }
-                  ],
-                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
-                }
-              ],
-              "priceComponent": [
-                {
-                  "amount": {
-                    "currency": "EUR",
-                    "value": 220
-                  },
-                  "code": {
-                    "coding": [
-                      {
-                        "code": "publisher-price",
-                        "display": "Herstellerpreis",
-                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
-                      }
-                    ]
-                  },
-                  "type": "informational"
-                }
-              ]
-            }
-          ],
-          "text": [
-            "EUR",
-            "Eine Behandlung mit Invirto ist nach einer Einzelfallprüfung der folgenden relativen Kontraindikationen durch den behandelnden Arzt oder die behandelnde Ärztin möglich: - • I10-I15: Hypertonie (muss ärztlich eingestellt sein) • G40-G47: Episodische und paroxysmale Krankheiten des Nervensystems (muss stabil eingestellt und vom Neurologen freigegeben sein) • F06.3: Organische affektive Störungen • F06.4: Organische Angststörung • F10.1: Psychische und Verhaltensstörungen durch Alkohol: Schädlicher Gebrauch • F12.1: Psychische und Verhaltensstörungen durch Cannabinoide: Schädlicher Gebrauch • F33.2 Rezidivierende depressive Störung, gegenwärtig schwere Episode ohne psychotische Symptome • F43 Reaktion auf schwere Belastungen und Anpassungsstörungen • F44: Dissoziative Störungen • H90: Hörverlust durch Schallleitungs- oder Schallempfindungsstörung (nach Freigabe durch HNO-Arztes) • Bei allen Herz-, Kreislauferkrankungen (I00-I99), die nicht in den absoluten Kontraindikationen genannt werden sollte eine Abklärung und Freigabe durch den behandelnden Arzt bzw. durch eine Kardiologin erfolgen. • J40-J47: Chronischen Krankheiten der unteren Atemwege • Bestehende oder vermutete Schwangerschaft • Bei akuter Eigengefährdung oder deutlich selbstverletzenden Tendenzen • Bei Rauschzuständen (unter dem Einfluss psychotroper Substanzen) • Bei nicht vorhandener Absprachefähigkeit, Realitätsverlust, Wahn oder Halluzinationen • Bei starken und unkontrollierten dissoziativen Zuständen, bzw. nur bei Vorhandensein antidissoziativer Skills und Fähigkeiten im Umgang mit den Symptomen • Schwere Beeinträchtigung der kognitiven und sensorischen Fähigkeiten, die die Nutzung einer App erschweren",
-            "Herstellerpreis"
-          ],
-          "title": "Invirto"
-        },
-        {
-          "effective_period": {
-            "end": "2023-07-16",
-            "start": "2023-01-01"
           },
           "price_components": [
             {
@@ -3764,6 +3674,51 @@
         },
         {
           "effective_period": {
+            "end": "2023-07-16",
+            "start": "2023-01-01"
+          },
+          "price_components": [
+            {
+              "extension": [
+                {
+                  "extension": [
+                    {
+                      "url": "required",
+                      "valueBoolean": false
+                    }
+                  ],
+                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
+                }
+              ],
+              "priceComponent": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": 220
+                  },
+                  "code": {
+                    "coding": [
+                      {
+                        "code": "publisher-price",
+                        "display": "Herstellerpreis",
+                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
+                      }
+                    ]
+                  },
+                  "type": "informational"
+                }
+              ]
+            }
+          ],
+          "text": [
+            "EUR",
+            "Eine Behandlung mit Invirto ist nach einer Einzelfallprüfung der folgenden relativen Kontraindikationen durch den behandelnden Arzt oder die behandelnde Ärztin möglich: - • I10-I15: Hypertonie (muss ärztlich eingestellt sein) • G40-G47: Episodische und paroxysmale Krankheiten des Nervensystems (muss stabil eingestellt und vom Neurologen freigegeben sein) • F06.3: Organische affektive Störungen • F06.4: Organische Angststörung • F10.1: Psychische und Verhaltensstörungen durch Alkohol: Schädlicher Gebrauch • F12.1: Psychische und Verhaltensstörungen durch Cannabinoide: Schädlicher Gebrauch • F33.2 Rezidivierende depressive Störung, gegenwärtig schwere Episode ohne psychotische Symptome • F43 Reaktion auf schwere Belastungen und Anpassungsstörungen • F44: Dissoziative Störungen • H90: Hörverlust durch Schallleitungs- oder Schallempfindungsstörung (nach Freigabe durch HNO-Arztes) • Bei allen Herz-, Kreislauferkrankungen (I00-I99), die nicht in den absoluten Kontraindikationen genannt werden sollte eine Abklärung und Freigabe durch den behandelnden Arzt bzw. durch eine Kardiologin erfolgen. • J40-J47: Chronischen Krankheiten der unteren Atemwege • Bestehende oder vermutete Schwangerschaft • Bei akuter Eigengefährdung oder deutlich selbstverletzenden Tendenzen • Bei Rauschzuständen (unter dem Einfluss psychotroper Substanzen) • Bei nicht vorhandener Absprachefähigkeit, Realitätsverlust, Wahn oder Halluzinationen • Bei starken und unkontrollierten dissoziativen Zuständen, bzw. nur bei Vorhandensein antidissoziativer Skills und Fähigkeiten im Umgang mit den Symptomen • Schwere Beeinträchtigung der kognitiven und sensorischen Fähigkeiten, die die Nutzung einer App erschweren",
+            "Herstellerpreis"
+          ],
+          "title": "Invirto"
+        },
+        {
+          "effective_period": {
             "start": "2024-05-01"
           },
           "price_components": [
@@ -3805,6 +3760,51 @@
             "Herstellerpreis"
           ],
           "title": "Invirto Soziale Phobie 002"
+        },
+        {
+          "effective_period": {
+            "end": "2024-04-30",
+            "start": "2023-07-17"
+          },
+          "price_components": [
+            {
+              "extension": [
+                {
+                  "extension": [
+                    {
+                      "url": "required",
+                      "valueBoolean": false
+                    }
+                  ],
+                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
+                }
+              ],
+              "priceComponent": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": 220
+                  },
+                  "code": {
+                    "coding": [
+                      {
+                        "code": "publisher-price",
+                        "display": "Herstellerpreis",
+                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
+                      }
+                    ]
+                  },
+                  "type": "informational"
+                }
+              ]
+            }
+          ],
+          "text": [
+            "EUR",
+            "Eine Behandlung mit Invirto ist nach einer Einzelfallprüfung der folgenden relativen Kontraindikationen durch den behandelnden Arzt oder die behandelnde Ärztin möglich: - • I10-I15: Hypertonie (muss ärztlich eingestellt sein) • G40-G47: Episodische und paroxysmale Krankheiten des Nervensystems (muss stabil eingestellt und vom Neurologen freigegeben sein) • F06.3: Organische affektive Störungen • F06.4: Organische Angststörung • F10.1: Psychische und Verhaltensstörungen durch Alkohol: Schädlicher Gebrauch • F12.1: Psychische und Verhaltensstörungen durch Cannabinoide: Schädlicher Gebrauch • F33.2 Rezidivierende depressive Störung, gegenwärtig schwere Episode ohne psychotische Symptome • F43 Reaktion auf schwere Belastungen und Anpassungsstörungen • F44: Dissoziative Störungen • H90: Hörverlust durch Schallleitungs- oder Schallempfindungsstörung (nach Freigabe durch HNO-Arztes) • Bei allen Herz-, Kreislauferkrankungen (I00-I99), die nicht in den absoluten Kontraindikationen genannt werden sollte eine Abklärung und Freigabe durch den behandelnden Arzt bzw. durch eine Kardiologin erfolgen. • J40-J47: Chronischen Krankheiten der unteren Atemwege • Bestehende oder vermutete Schwangerschaft • Bei akuter Eigengefährdung oder deutlich selbstverletzenden Tendenzen • Bei Rauschzuständen (unter dem Einfluss psychotroper Substanzen) • Bei nicht vorhandener Absprachefähigkeit, Realitätsverlust, Wahn oder Halluzinationen • Bei starken und unkontrollierten dissoziativen Zuständen, bzw. nur bei Vorhandensein antidissoziativer Skills und Fähigkeiten im Umgang mit den Symptomen • Schwere Beeinträchtigung der kognitiven und sensorischen Fähigkeiten, die die Nutzung einer App erschweren",
+            "Herstellerpreis"
+          ],
+          "title": "Invirto"
         },
         {
           "effective_period": {
@@ -4040,16 +4040,16 @@
           "458"
         ],
         "prescription_unit_ids": [
-          "472",
+          "459",
           "463",
           "466",
           "468",
-          "459",
-          "471",
-          "465",
+          "472",
           "461",
           "462",
+          "465",
           "470",
+          "471",
           "460",
           "464",
           "467",
@@ -43261,8 +43261,8 @@
       "pricing_information": [
         {
           "effective_period": {
-            "end": "2025-09-30",
-            "start": "2022-05-06"
+            "end": "2022-05-05",
+            "start": "2021-05-06"
           },
           "price_components": [
             {
@@ -43281,7 +43281,7 @@
                 {
                   "amount": {
                     "currency": "EUR",
-                    "value": 192.01
+                    "value": 476
                   },
                   "code": {
                     "coding": [
@@ -43306,8 +43306,8 @@
         },
         {
           "effective_period": {
-            "end": "2022-05-05",
-            "start": "2021-05-06"
+            "end": "2025-09-30",
+            "start": "2022-05-06"
           },
           "price_components": [
             {
@@ -43326,7 +43326,7 @@
                 {
                   "amount": {
                     "currency": "EUR",
-                    "value": 476
+                    "value": 192.01
                   },
                   "code": {
                     "coding": [
@@ -43417,8 +43417,8 @@
           "341"
         ],
         "prescription_unit_ids": [
-          "343",
           "342",
+          "343",
           "554"
         ]
       },
@@ -46172,6 +46172,94 @@
       "pricing_information": [
         {
           "effective_period": {
+            "end": "2022-04-04",
+            "start": "2021-10-03"
+          },
+          "price_components": [
+            {
+              "extension": [
+                {
+                  "extension": [
+                    {
+                      "url": "required",
+                      "valueBoolean": false
+                    }
+                  ],
+                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
+                }
+              ],
+              "priceComponent": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": 345
+                  },
+                  "code": {
+                    "coding": [
+                      {
+                        "code": "publisher-price",
+                        "display": "Herstellerpreis",
+                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
+                      }
+                    ]
+                  },
+                  "type": "informational"
+                }
+              ]
+            }
+          ],
+          "text": [
+            "EUR",
+            "Herstellerpreis"
+          ],
+          "title": "Oviva Direkt"
+        },
+        {
+          "effective_period": {
+            "end": "2022-09-30",
+            "start": "2022-04-05"
+          },
+          "price_components": [
+            {
+              "extension": [
+                {
+                  "extension": [
+                    {
+                      "url": "required",
+                      "valueBoolean": false
+                    }
+                  ],
+                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
+                }
+              ],
+              "priceComponent": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": 445
+                  },
+                  "code": {
+                    "coding": [
+                      {
+                        "code": "publisher-price",
+                        "display": "Herstellerpreis",
+                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
+                      }
+                    ]
+                  },
+                  "type": "informational"
+                }
+              ]
+            }
+          ],
+          "text": [
+            "EUR",
+            "Herstellerpreis"
+          ],
+          "title": "Oviva Direkt"
+        },
+        {
+          "effective_period": {
             "end": "2022-10-02",
             "start": "2022-10-01"
           },
@@ -46396,94 +46484,6 @@
         },
         {
           "effective_period": {
-            "end": "2022-04-04",
-            "start": "2021-10-03"
-          },
-          "price_components": [
-            {
-              "extension": [
-                {
-                  "extension": [
-                    {
-                      "url": "required",
-                      "valueBoolean": false
-                    }
-                  ],
-                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
-                }
-              ],
-              "priceComponent": [
-                {
-                  "amount": {
-                    "currency": "EUR",
-                    "value": 345
-                  },
-                  "code": {
-                    "coding": [
-                      {
-                        "code": "publisher-price",
-                        "display": "Herstellerpreis",
-                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
-                      }
-                    ]
-                  },
-                  "type": "informational"
-                }
-              ]
-            }
-          ],
-          "text": [
-            "EUR",
-            "Herstellerpreis"
-          ],
-          "title": "Oviva Direkt"
-        },
-        {
-          "effective_period": {
-            "end": "2022-09-30",
-            "start": "2022-04-05"
-          },
-          "price_components": [
-            {
-              "extension": [
-                {
-                  "extension": [
-                    {
-                      "url": "required",
-                      "valueBoolean": false
-                    }
-                  ],
-                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
-                }
-              ],
-              "priceComponent": [
-                {
-                  "amount": {
-                    "currency": "EUR",
-                    "value": 445
-                  },
-                  "code": {
-                    "coding": [
-                      {
-                        "code": "publisher-price",
-                        "display": "Herstellerpreis",
-                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
-                      }
-                    ]
-                  },
-                  "type": "informational"
-                }
-              ]
-            }
-          ],
-          "text": [
-            "EUR",
-            "Herstellerpreis"
-          ],
-          "title": "Oviva Direkt"
-        },
-        {
-          "effective_period": {
             "end": "2026-07-19",
             "start": "2026-05-05"
           },
@@ -46669,12 +46669,12 @@
           "151"
         ],
         "prescription_unit_ids": [
+          "152",
+          "153",
           "154",
           "155",
           "156",
           "157",
-          "152",
-          "153",
           "902",
           "1005",
           "1164"
@@ -73571,6 +73571,50 @@
       "pricing_information": [
         {
           "effective_period": {
+            "end": "2022-06-18",
+            "start": "2021-06-19"
+          },
+          "price_components": [
+            {
+              "extension": [
+                {
+                  "extension": [
+                    {
+                      "url": "required",
+                      "valueBoolean": false
+                    }
+                  ],
+                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
+                }
+              ],
+              "priceComponent": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": 540
+                  },
+                  "code": {
+                    "coding": [
+                      {
+                        "code": "publisher-price",
+                        "display": "Herstellerpreis",
+                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
+                      }
+                    ]
+                  },
+                  "type": "informational"
+                }
+              ]
+            }
+          ],
+          "text": [
+            "EUR",
+            "Herstellerpreis"
+          ],
+          "title": "Selfapy Angst 001"
+        },
+        {
+          "effective_period": {
             "end": "2023-09-20",
             "start": "2022-06-19"
           },
@@ -73687,50 +73731,6 @@
             "Herstellerpreis"
           ],
           "title": "Selfapy Angst 001"
-        },
-        {
-          "effective_period": {
-            "end": "2022-06-18",
-            "start": "2021-06-19"
-          },
-          "price_components": [
-            {
-              "extension": [
-                {
-                  "extension": [
-                    {
-                      "url": "required",
-                      "valueBoolean": false
-                    }
-                  ],
-                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
-                }
-              ],
-              "priceComponent": [
-                {
-                  "amount": {
-                    "currency": "EUR",
-                    "value": 540
-                  },
-                  "code": {
-                    "coding": [
-                      {
-                        "code": "publisher-price",
-                        "display": "Herstellerpreis",
-                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
-                      }
-                    ]
-                  },
-                  "type": "informational"
-                }
-              ]
-            }
-          ],
-          "text": [
-            "EUR",
-            "Herstellerpreis"
-          ],
-          "title": "Selfapy Angst 001"
         }
       ],
       "raw_public_fhir": {
@@ -73740,9 +73740,9 @@
           "295"
         ],
         "prescription_unit_ids": [
+          "296",
           "297",
-          "298",
-          "296"
+          "298"
         ]
       },
       "source_update_notice": {
@@ -86085,67 +86085,6 @@
       "pricing_information": [
         {
           "effective_period": {
-            "start": "2024-05-13"
-          },
-          "price_components": [
-            {
-              "extension": [
-                {
-                  "extension": [
-                    {
-                      "url": "required",
-                      "valueBoolean": false
-                    }
-                  ],
-                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
-                }
-              ],
-              "priceComponent": [
-                {
-                  "amount": {
-                    "currency": "EUR",
-                    "value": 229
-                  },
-                  "code": {
-                    "coding": [
-                      {
-                        "code": "publisher-price",
-                        "display": "Herstellerpreis",
-                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
-                      }
-                    ]
-                  },
-                  "type": "informational"
-                },
-                {
-                  "amount": {
-                    "currency": "EUR",
-                    "value": 229
-                  },
-                  "code": {
-                    "coding": [
-                      {
-                        "code": "maximum-amount",
-                        "display": "Vergütungs- / Höchstbetrag",
-                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
-                      }
-                    ]
-                  },
-                  "type": "informational"
-                }
-              ]
-            }
-          ],
-          "text": [
-            "EUR",
-            "Herstellerpreis",
-            "NeuroNation MED",
-            "NeuroNation MED 001"
-          ],
-          "title": "NeuroNation MED 001"
-        },
-        {
-          "effective_period": {
             "end": "2024-05-12",
             "start": "2023-11-22"
           },
@@ -86251,6 +86190,67 @@
             "NeuroNation MED 001"
           ],
           "title": "NeuroNation MED 001"
+        },
+        {
+          "effective_period": {
+            "start": "2024-05-13"
+          },
+          "price_components": [
+            {
+              "extension": [
+                {
+                  "extension": [
+                    {
+                      "url": "required",
+                      "valueBoolean": false
+                    }
+                  ],
+                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
+                }
+              ],
+              "priceComponent": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": 229
+                  },
+                  "code": {
+                    "coding": [
+                      {
+                        "code": "publisher-price",
+                        "display": "Herstellerpreis",
+                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
+                      }
+                    ]
+                  },
+                  "type": "informational"
+                },
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": 229
+                  },
+                  "code": {
+                    "coding": [
+                      {
+                        "code": "maximum-amount",
+                        "display": "Vergütungs- / Höchstbetrag",
+                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
+                      }
+                    ]
+                  },
+                  "type": "informational"
+                }
+              ]
+            }
+          ],
+          "text": [
+            "EUR",
+            "Herstellerpreis",
+            "NeuroNation MED",
+            "NeuroNation MED 001"
+          ],
+          "title": "NeuroNation MED 001"
         }
       ],
       "raw_public_fhir": {
@@ -86260,9 +86260,9 @@
           "218"
         ],
         "prescription_unit_ids": [
-          "602",
           "219",
-          "220"
+          "220",
+          "602"
         ]
       },
       "source_update_notice": {
@@ -116999,6 +116999,50 @@
       "pricing_information": [
         {
           "effective_period": {
+            "end": "2023-03-06",
+            "start": "2022-03-06"
+          },
+          "price_components": [
+            {
+              "extension": [
+                {
+                  "extension": [
+                    {
+                      "url": "required",
+                      "valueBoolean": false
+                    }
+                  ],
+                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
+                }
+              ],
+              "priceComponent": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": 449
+                  },
+                  "code": {
+                    "coding": [
+                      {
+                        "code": "publisher-price",
+                        "display": "Herstellerpreis",
+                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
+                      }
+                    ]
+                  },
+                  "type": "informational"
+                }
+              ]
+            }
+          ],
+          "text": [
+            "EUR",
+            "Herstellerpreis"
+          ],
+          "title": "Meine Tinnitus App 001"
+        },
+        {
+          "effective_period": {
             "end": "2023-12-31",
             "start": "2023-03-07"
           },
@@ -117099,50 +117143,6 @@
             "Herstellerpreis"
           ],
           "title": "Meine Tinnitus App 001"
-        },
-        {
-          "effective_period": {
-            "end": "2023-03-06",
-            "start": "2022-03-06"
-          },
-          "price_components": [
-            {
-              "extension": [
-                {
-                  "extension": [
-                    {
-                      "url": "required",
-                      "valueBoolean": false
-                    }
-                  ],
-                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
-                }
-              ],
-              "priceComponent": [
-                {
-                  "amount": {
-                    "currency": "EUR",
-                    "value": 449
-                  },
-                  "code": {
-                    "coding": [
-                      {
-                        "code": "publisher-price",
-                        "display": "Herstellerpreis",
-                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
-                      }
-                    ]
-                  },
-                  "type": "informational"
-                }
-              ]
-            }
-          ],
-          "text": [
-            "EUR",
-            "Herstellerpreis"
-          ],
-          "title": "Meine Tinnitus App 001"
         }
       ],
       "raw_public_fhir": {
@@ -117152,9 +117152,9 @@
           "384"
         ],
         "prescription_unit_ids": [
+          "385",
           "386",
-          "387",
-          "385"
+          "387"
         ]
       },
       "source_update_notice": {
@@ -141210,7 +141210,8 @@
       "pricing_information": [
         {
           "effective_period": {
-            "start": "2024-03-08"
+            "end": "2023-03-31",
+            "start": "2022-10-09"
           },
           "price_components": [
             {
@@ -141229,29 +141230,13 @@
                 {
                   "amount": {
                     "currency": "EUR",
-                    "value": 235.8
+                    "value": 598.95
                   },
                   "code": {
                     "coding": [
                       {
                         "code": "publisher-price",
                         "display": "Herstellerpreis",
-                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
-                      }
-                    ]
-                  },
-                  "type": "informational"
-                },
-                {
-                  "amount": {
-                    "currency": "EUR",
-                    "value": 235.8
-                  },
-                  "code": {
-                    "coding": [
-                      {
-                        "code": "maximum-amount",
-                        "display": "Vergütungs- / Höchstbetrag",
                         "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
                       }
                     ]
@@ -141389,8 +141374,7 @@
         },
         {
           "effective_period": {
-            "end": "2024-03-07",
-            "start": "2023-10-10"
+            "start": "2024-03-08"
           },
           "price_components": [
             {
@@ -141449,8 +141433,8 @@
         },
         {
           "effective_period": {
-            "end": "2023-03-31",
-            "start": "2022-10-09"
+            "end": "2024-03-07",
+            "start": "2023-10-10"
           },
           "price_components": [
             {
@@ -141469,13 +141453,29 @@
                 {
                   "amount": {
                     "currency": "EUR",
-                    "value": 598.95
+                    "value": 235.8
                   },
                   "code": {
                     "coding": [
                       {
                         "code": "publisher-price",
                         "display": "Herstellerpreis",
+                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
+                      }
+                    ]
+                  },
+                  "type": "informational"
+                },
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": 235.8
+                  },
+                  "code": {
+                    "coding": [
+                      {
+                        "code": "maximum-amount",
+                        "display": "Vergütungs- / Höchstbetrag",
                         "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
                       }
                     ]
@@ -141499,11 +141499,11 @@
           "484"
         ],
         "prescription_unit_ids": [
-          "488",
+          "485",
           "486",
           "487",
-          "489",
-          "485"
+          "488",
+          "489"
         ]
       },
       "source_update_notice": {
@@ -144477,6 +144477,50 @@
         },
         {
           "effective_period": {
+            "end": "2023-12-17",
+            "start": "2023-12-17"
+          },
+          "price_components": [
+            {
+              "extension": [
+                {
+                  "extension": [
+                    {
+                      "url": "required",
+                      "valueBoolean": false
+                    }
+                  ],
+                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
+                }
+              ],
+              "priceComponent": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": 249
+                  },
+                  "code": {
+                    "coding": [
+                      {
+                        "code": "publisher-price",
+                        "display": "Herstellerpreis",
+                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
+                      }
+                    ]
+                  },
+                  "type": "informational"
+                }
+              ]
+            }
+          ],
+          "text": [
+            "EUR",
+            "Herstellerpreis"
+          ],
+          "title": "HelloBetter Schlafen 001"
+        },
+        {
+          "effective_period": {
             "start": "2023-12-18"
           },
           "price_components": [
@@ -144533,50 +144577,6 @@
             "Herstellerpreis"
           ],
           "title": "HelloBetter Schlafen 001"
-        },
-        {
-          "effective_period": {
-            "end": "2023-12-17",
-            "start": "2023-12-17"
-          },
-          "price_components": [
-            {
-              "extension": [
-                {
-                  "extension": [
-                    {
-                      "url": "required",
-                      "valueBoolean": false
-                    }
-                  ],
-                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
-                }
-              ],
-              "priceComponent": [
-                {
-                  "amount": {
-                    "currency": "EUR",
-                    "value": 249
-                  },
-                  "code": {
-                    "coding": [
-                      {
-                        "code": "publisher-price",
-                        "display": "Herstellerpreis",
-                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
-                      }
-                    ]
-                  },
-                  "type": "informational"
-                }
-              ]
-            }
-          ],
-          "text": [
-            "EUR",
-            "Herstellerpreis"
-          ],
-          "title": "HelloBetter Schlafen 001"
         }
       ],
       "raw_public_fhir": {
@@ -144587,8 +144587,8 @@
         ],
         "prescription_unit_ids": [
           "495",
-          "497",
-          "496"
+          "496",
+          "497"
         ]
       },
       "source_update_notice": {
@@ -147634,6 +147634,50 @@
       "pricing_information": [
         {
           "effective_period": {
+            "end": "2024-10-11",
+            "start": "2022-10-10"
+          },
+          "price_components": [
+            {
+              "extension": [
+                {
+                  "extension": [
+                    {
+                      "url": "required",
+                      "valueBoolean": false
+                    }
+                  ],
+                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
+                }
+              ],
+              "priceComponent": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": 690
+                  },
+                  "code": {
+                    "coding": [
+                      {
+                        "code": "publisher-price",
+                        "display": "Herstellerpreis",
+                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
+                      }
+                    ]
+                  },
+                  "type": "informational"
+                }
+              ]
+            }
+          ],
+          "text": [
+            "EUR",
+            "Herstellerpreis"
+          ],
+          "title": "sinCephalea-Migräneprophylaxe 001"
+        },
+        {
+          "effective_period": {
             "end": "2024-11-08",
             "start": "2024-11-06"
           },
@@ -147719,50 +147763,6 @@
             "Herstellerpreis"
           ],
           "title": "sinCephalea-Migräneprophylaxe 001"
-        },
-        {
-          "effective_period": {
-            "end": "2024-10-11",
-            "start": "2022-10-10"
-          },
-          "price_components": [
-            {
-              "extension": [
-                {
-                  "extension": [
-                    {
-                      "url": "required",
-                      "valueBoolean": false
-                    }
-                  ],
-                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
-                }
-              ],
-              "priceComponent": [
-                {
-                  "amount": {
-                    "currency": "EUR",
-                    "value": 690
-                  },
-                  "code": {
-                    "coding": [
-                      {
-                        "code": "publisher-price",
-                        "display": "Herstellerpreis",
-                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
-                      }
-                    ]
-                  },
-                  "type": "informational"
-                }
-              ]
-            }
-          ],
-          "text": [
-            "EUR",
-            "Herstellerpreis"
-          ],
-          "title": "sinCephalea-Migräneprophylaxe 001"
         }
       ],
       "raw_public_fhir": {
@@ -147772,9 +147772,9 @@
           "87"
         ],
         "prescription_unit_ids": [
+          "88",
           "89",
-          "90",
-          "88"
+          "90"
         ]
       },
       "source_update_notice": {
@@ -160110,6 +160110,66 @@
             "EUR",
             "Herstellerpreis"
           ],
+          "title": "ProHerz 001"
+        },
+        {
+          "effective_period": {
+            "end": "2025-05-13",
+            "start": "2024-05-15"
+          },
+          "price_components": [
+            {
+              "extension": [
+                {
+                  "extension": [
+                    {
+                      "url": "required",
+                      "valueBoolean": false
+                    }
+                  ],
+                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
+                }
+              ],
+              "priceComponent": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": 225.01
+                  },
+                  "code": {
+                    "coding": [
+                      {
+                        "code": "publisher-price",
+                        "display": "Herstellerpreis",
+                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
+                      }
+                    ]
+                  },
+                  "type": "informational"
+                },
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": 225.01
+                  },
+                  "code": {
+                    "coding": [
+                      {
+                        "code": "maximum-amount",
+                        "display": "Vergütungs- / Höchstbetrag",
+                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
+                      }
+                    ]
+                  },
+                  "type": "informational"
+                }
+              ]
+            }
+          ],
+          "text": [
+            "EUR",
+            "Herstellerpreis"
+          ],
           "title": "ProHerz 002"
         },
         {
@@ -160171,66 +160231,6 @@
             "Herstellerpreis"
           ],
           "title": "ProHerz 002 "
-        },
-        {
-          "effective_period": {
-            "end": "2025-05-13",
-            "start": "2024-05-15"
-          },
-          "price_components": [
-            {
-              "extension": [
-                {
-                  "extension": [
-                    {
-                      "url": "required",
-                      "valueBoolean": false
-                    }
-                  ],
-                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
-                }
-              ],
-              "priceComponent": [
-                {
-                  "amount": {
-                    "currency": "EUR",
-                    "value": 225.01
-                  },
-                  "code": {
-                    "coding": [
-                      {
-                        "code": "publisher-price",
-                        "display": "Herstellerpreis",
-                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
-                      }
-                    ]
-                  },
-                  "type": "informational"
-                },
-                {
-                  "amount": {
-                    "currency": "EUR",
-                    "value": 225.01
-                  },
-                  "code": {
-                    "coding": [
-                      {
-                        "code": "maximum-amount",
-                        "display": "Vergütungs- / Höchstbetrag",
-                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
-                      }
-                    ]
-                  },
-                  "type": "informational"
-                }
-              ]
-            }
-          ],
-          "text": [
-            "EUR",
-            "Herstellerpreis"
-          ],
-          "title": "ProHerz 001"
         },
         {
           "effective_period": {
@@ -160361,9 +160361,9 @@
         "prescription_unit_ids": [
           "42",
           "43",
+          "44",
           "45",
           "47",
-          "44",
           "1003",
           "46"
         ]
@@ -166693,6 +166693,12 @@
         "F50.3 Atypische Bulimia nervosa",
         "F10.2 Psychische und Verhaltensstörungen durch Alkohol: Abhängigkeitssyndrom",
         "F10.3 Psychische und Verhaltensstörungen durch Alkohol: Entzugssyndrom",
+        "F20 Schizophrenie",
+        "F31 Bipolare affektive Störung",
+        "F32.2 Schwere depressive Episode ohne psychotische Symptome",
+        "F33.2 Rezidivierende depressive Störung, gegenwärtig schwere Episode ohne psychotische Symptome",
+        "F32.3 Schwere depressive Episode mit psychotischen Symptomen",
+        "F33.3 Rezidivierende depressive Störung, gegenwärtig schwere Episode mit psychotischen Symptomen",
         "F11.2 Psychische und Verhaltensstörungen durch Opioide: Abhängigkeitssyndrom",
         "F11.3 Psychische und Verhaltensstörungen durch Opioide: Entzugssyndrom",
         "F12.2 Psychische und Verhaltensstörungen durch Cannabinoide: Abhängigkeitssyndrom",
@@ -166711,23 +166717,61 @@
         "F18.3 Psychische und Verhaltensstörungen durch flüchtige Lösungsmittel: Entzugssyndrom",
         "F19.2 Psychische und Verhaltensstörungen durch multiplen Substanzgebrauch und Konsum anderer psychotroper Substanzen: Abhängigkeitssyndrom",
         "F19.3 Psychische und Verhaltensstörungen durch multiplen Substanzgebrauch und Konsum anderer psychotroper Substanzen: Entzugssyndrom",
-        "F20 Schizophrenie",
         "F21 Schizotype Störung",
         "F22 Anhaltende wahnhafte Störungen",
         "F23 Akute vorübergehende psychotische Störungen",
         "F24 Induzierte wahnhafte Störung",
         "F25 Schizoaffektive Störungen",
         "F28 Sonstige nichtorganische psychotische Störungen",
-        "F29 Nicht näher bezeichnete nichtorganische Psychose",
-        "F31 Bipolare affektive Störung",
-        "F32.2 Schwere depressive Episode ohne psychotische Symptome",
-        "F32.3 Schwere depressive Episode mit psychotischen Symptomen",
-        "F33.2 Rezidivierende depressive Störung, gegenwärtig schwere Episode ohne psychotische Symptome",
-        "F33.3 Rezidivierende depressive Störung, gegenwärtig schwere Episode mit psychotischen Symptomen"
+        "F29 Nicht näher bezeichnete nichtorganische Psychose"
       ],
       "manufacturer": "medigital GmbH",
       "name": "Selfapys Online-Kurs bei Bulimia Nervosa",
       "pricing_information": [
+        {
+          "effective_period": {
+            "end": "2023-09-20",
+            "start": "2023-01-05"
+          },
+          "price_components": [
+            {
+              "extension": [
+                {
+                  "extension": [
+                    {
+                      "url": "required",
+                      "valueBoolean": false
+                    }
+                  ],
+                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
+                }
+              ],
+              "priceComponent": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": 540
+                  },
+                  "code": {
+                    "coding": [
+                      {
+                        "code": "publisher-price",
+                        "display": "Herstellerpreis",
+                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
+                      }
+                    ]
+                  },
+                  "type": "informational"
+                }
+              ]
+            }
+          ],
+          "text": [
+            "EUR",
+            "Herstellerpreis"
+          ],
+          "title": "Selfapys Online-Kurs bei Bulimia Nervosa 001"
+        },
         {
           "effective_period": {
             "start": "2024-01-05"
@@ -166772,50 +166816,6 @@
                       {
                         "code": "maximum-amount",
                         "display": "Vergütungs- / Höchstbetrag",
-                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
-                      }
-                    ]
-                  },
-                  "type": "informational"
-                }
-              ]
-            }
-          ],
-          "text": [
-            "EUR",
-            "Herstellerpreis"
-          ],
-          "title": "Selfapys Online-Kurs bei Bulimia Nervosa 001"
-        },
-        {
-          "effective_period": {
-            "end": "2023-09-20",
-            "start": "2023-01-05"
-          },
-          "price_components": [
-            {
-              "extension": [
-                {
-                  "extension": [
-                    {
-                      "url": "required",
-                      "valueBoolean": false
-                    }
-                  ],
-                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
-                }
-              ],
-              "priceComponent": [
-                {
-                  "amount": {
-                    "currency": "EUR",
-                    "value": 540
-                  },
-                  "code": {
-                    "coding": [
-                      {
-                        "code": "publisher-price",
-                        "display": "Herstellerpreis",
                         "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
                       }
                     ]
@@ -166883,8 +166883,8 @@
           "102"
         ],
         "prescription_unit_ids": [
-          "104",
           "103",
+          "104",
           "105"
         ]
       },
@@ -193819,7 +193819,7 @@
         "questionnaire.Beschreibung des medizinischen Nutzens (Patienteninformation)": "Der medizinische Nutzen der eCovery Therapie-App bei Schmerzen im unteren Rücken besteht in der Erhöhung der Funktionalität im Bereich unterer Rücken. Durch die Therapieintensivierung unseres multimodalen Angebotes aus individualisierten Trainingseinheiten, Dehnungsübungen, therapiebegleitenden Wissenseinheiten gepaart mit unseren Motivationselementen ergibt sich eine Kombination aus Funktionalitätssteigerung und damit einhergehende Schmerzreduktion. Daraus resultiert eine Verbesserung des Gesundheitszustandes.",
         "questionnaire.Bewertungsentscheidung des BfArM": "Auf Basis der vom Hersteller im Antragsverfahren vorgelegten Angaben und Nachweise bewertet das Bundesinstitut für Arzneimittel und Medizinprodukte (BfArM) die Anforderungen an • Sicherheit und Funktionstauglichkeit des Medizinproduktes, • Datenschutz und Datensicherheit nach dem Stand der Technik und • die Qualität des Medizinproduktes, einschließlich Interoperabilität entsprechend den Vorgaben der Digitale Gesundheitsanwendungen-Verordnung (DiGAV) als erfüllt. Die Datenverarbeitung findet laut Hersteller ausschließlich in Deutschland statt. Das BfArM bewertet dieses Vorgehen als konform im Sinne der DiGAV. Für die endgültige Aufnahme wurden die Ergebnisse des zweiten Teils der offenen, multizentrischen, randomisierten kontrollierten Studie (RCT) mit dem Titel „EINE RANDOMISIERTE, UNVERBLINDETE, KONTROLLIERTE KLINISCHE PRÜFUNG ZUR EVALUATION DER EFFEKTIVITÄT UND SICHERHEIT DER eCOVERY-APP BEI PATIENTEN MIT SUBAKUTEN BIS CHRONISCHEN UNSPEZIFISCHEN SCHMERZEN DES UNTEREN RÜCKENS“ (MUSTANG) mit einem Beobachtungszeitraum von 12 Wochen eingereicht. Die Studie ist im Deutschen Register Klinischer Studien (DRKS) unter folgender ID registriert: DRKS00030672. Insgesamt wurden 236 erwachsene Patientinnen und Patienten (ab 18 Jahren) mit seit mindestens 6 Wochen bestehenden unspezifischen Kreuzschmerzen ohne bekannte organische Ursache gemäß ICD-10-GM (M42.16, M42.17, M42.96, M42.97, M54.06, M54.07, M54.16, M54.17, M54.3, M54.4, M54.5, M54.86, M54.87, M54.96, M54.97, M99.03, M99.83, M99.93) und einer Schmerzintensität von mindestens 4 Punkten auf der Numerischen Rating-Skala (NRS) zu Baseline im Verhältnis 1 : 1 randomisiert. Die Interventionsgruppe (IG; n = 118) erhielt Zugang zur DiGA zusätzlich zur Standardversorgung, die Kontrollgruppe (KG; n = 118) erhielt die Standardversorgung. Insgesamt 14 Patientinnen und Patienten brachen die Studienteilnahme vorzeitig ab (9 Personen in der IG [7,6 %] und 5 Personen in der KG [4,2 %]). Der primäre Endpunkt war die Veränderung der Funktionalität, gemessen anhand des Oswestry Disability Index (ODI), nach 12 Wochen im Vergleich zur Baseline. Die konfirmatorisch getesteten sekundären Endpunkte waren die Veränderung der Schmerzintensität, gemessen anhand der NRS, sowie die Veränderung der körperlichen und mentalen gesundheitsbezogenen Lebensqualität, gemessen anhand der Physical Component Summary (PCS) und der Mental Component Summary (MCS) des Veterans RAND 12-Item Health Survey (VR‑12). Es wurde jeweils die Veränderung nach 12 Wochen im Vergleich zur Baseline ausgewertet. Die konfirmatorischen Analysen basierten auf der Intention-to-Treat-Population (ITT-Population) mittels einer Analysis of Covariance. Die primäre Analyse erfolgte unter Imputation fehlender Werte mittels Jump-To-Reference-Imputation. Für die Bewertung wurde die im Studienprotokoll vorgesehene Sensitivitätsanalyse unter Adjustierung für den ODI-Ausgangswert und das Studienzentrum herangezogen. Niedrigere ODI-Werte entsprechen einer besseren Funktionalität. Hierbei zeigte sich nach 12 Wochen ein statistisch signifikanter Vorteil zugunsten der IG mit einer adjustierten Mittelwertsdifferenz von −6,73 Punkten (95-%-Konfidenzintervall: [−9,23; −4,23]; p-Wert: < 0,001; Cohen's d: −0,681). Die klinische Relevanz des beobachteten Effekts wurde anhand präspezifizierter Responderdefinitionen durch die Ergebnisse der ergänzenden Responderanalysen gezeigt. Eine Verbesserung des ODI um mindestens 10 Prozentpunkte gegenüber Baseline erreichten 50,8 % der Patientinnen und Patienten in der IG gegenüber 28,8 % in der KG (p-Wert: 0,001). Für eine Verbesserung um mindestens 30 % gegenüber Baseline lagen die entsprechenden Anteile bei 66,1 % bzw. 39,0 % (p-Wert: < 0,001). Auch für den kombinierten Responderendpunkt (≥ 10 Prozentpunkte gegenüber Baseline oder ≥ 30 % Verbesserung gegenüber Baseline) zeigte sich ein deutlicher Vorteil zugunsten der IG (67,8 % vs. 39,8 %, p-Wert: < 0,001). Die Ergebnisse erwiesen sich zudem über Sensitivitätsanalysen sowie explorative Subgruppenanalysen hinweg als konsistent. Auch für die sekundären Endpunkte zeigten sich statistisch signifikante Vorteile zugunsten der IG. Im Vergleich zur Baseline wurden nach 12 Wochen eine geringere Schmerzintensität (NRS) sowie Verbesserungen der körperlichen (PCS-VR‑12) und psychischen (MCS-VR‑12) Komponente der gesundheitsbezogenen Lebensqualität beobachtet. Kritisch zu würdigen ist die gegenüber der ursprünglichen Planung separat erfolgte Auswertung von MUSTANG Teil 2 sowie die zwischen MUSTANG Teil 1 und MUSTANG Teil 2 vorgenommene Anpassung des Randomisierungsverfahrens. Die grundsätzliche Möglichkeit einer separaten Verwertung von MUSTANG Teil 2 war jedoch bereits in den ursprünglichen Studienprotokollen vorgesehen. Zudem ergaben sich aus den vorgelegten Unterlagen keine Hinweise auf eine ergebnisorientierte Auswahl der Evidenzbasis oder auf relevante Unregelmäßigkeiten der Randomisierung oder darauf, dass für die Entscheidung zur getrennten Verwertung von MUSTANG Teil 2 wesentliche Informationen nicht vorgelegt wurden. Die beschriebenen methodischen Limitationen werden daher nicht als so schwerwiegend angesehen, dass die Aussagekraft der vorgelegten Evidenz wesentlich eingeschränkt wäre. Insgesamt wird der Nachweis eines positiven Versorgungseffekts (pVE) in Form einer „Verbesserung des Gesundheitszustands“ als erbracht angesehen. Entsprechend bewertet das BfArM die in § 139e des Fünften Buchs Sozialgesetzbuch (SGB V) sowie in der DiGAV festgelegten Voraussetzungen zur endgültigen Aufnahme in das Verzeichnis nach § 139e Absatz 1 SGB V für die Indikationen M42.16: Osteochondrose der Wirbelsäule beim Erwachsenen: Lumbalbereich, M42.17: Osteochondrose der Wirbelsäule beim Erwachsenen: Lumbosakralbereich, M42.96: Osteochondrose der Wirbelsäule, nicht näher bezeichnet: Lumbalbereich, M42.97: Osteochondrose der Wirbelsäule, nicht näher bezeichnet: Lumbosakralbereich, M54.06: Pannikulitis in der Nacken- und Rückenregion: Lumbalbereich, M54.07: Pannikulitis in der Nacken- und Rückenregion: Lumbosakralbereich, M54.16: Radikulopathie: Lumbalbereich, M54.17: Radikulopathie: Lumbosakralbereich, M54.3: Ischialgie, M54.4: Lumboischialgie, M54.5: Kreuzschmerz, M54.86: Sonstige Rückenschmerzen: Lumbalbereich, M54.87: Sonstige Rückenschmerzen: Lumbosakralbereich, M54.96: Rückenschmerzen, nicht näher bezeichnet: Lumbalbereich, M54.97: Rückenschmerzen, nicht näher bezeichnet: Lumbosakralbereich, M99.03: Segmentale und somatische Funktionsstörungen: Lumbalbereich [lumbosakral], M99.83: Sonstige biomechanische Funktionsstörungen: Lumbalbereich [lumbosakral], M99.93: Biomechanische Funktionsstörung, nicht näher bezeichnet: Lumbalbereich [lumbosakral] in Bezug auf den pVE „Verbesserung des Gesundheitszustands“ als erfüllt.",
         "questionnaire.Bietet die digitale Gesundheitsanwendung dem Versicherten geeignete Möglichkeiten für die Datenübertragung in die elektronische Patientenakte?": "Zutreffend",
-        "questionnaire.Bitte beschreiben Sie die Nutzerrolle \"Ärztinnen / Ärzte\" für Anwendung und Nutzung": "Die Interaktion mit Patientinnen und Patienten ist identisch zur der Verschreibung von Heilmitteln: 1. Bestimmung von Diagnose und Indikation unter Berücksichtigung der Kontraindikationen 2. Aufklären: Informieren der Patientin, des Patienten über Zielsetzung, Wirkungsweise und Nutzung von eCovery Unterer Rücken, so dass die Patientin, der Patient eine adäquate Vorstellung davon erhält, was mit der Nutzung der DiGA und dem einhergehenden Versorgungsansatz verbunden ist. 3. Ausstellen eines Rezepts 4. Monitoring (optional): Optionales Überprüfen des Fortschrittsberichts der Patientin, des Patienten. Hinweis: Der Bericht kann nur von der Patientin, von dem Patienten selbst generiert werden. Er kann anhand der App oder eines Ausdrucks mit der Ärztin, dem Arzt besprochen werden oder bei Vorliegen entsprechender Einwilligungen der Patientin, des Patienten in die Datenverarbeitung durch die Ärztin, den Arzt digital an diesen übermittelt werden. Mit dem von der Patientin, dem Patienten bereitgestellten Fortschrittsbericht kann die behandelnde Ärztin, der behandelnde Arzt eine Verlaufskontrolle sowie ein Abschluss-/Zwischengespräch durchführen, um die weitere Therapie festzulegen. 5. Erreichbarkeit bei medizinischen Problemen Rollenspezifisches Informationsmaterial: Weitere Fachinformation für Ärztinnen und Ärzte https://ecovery.de/fachkreise-neu/",
+        "questionnaire.Bitte beschreiben Sie die Nutzerrolle \"Ärztinnen / Ärzte\" für Anwendung und Nutzung": "Die Interaktion mit Patientinnen und Patienten ist identisch zur der Verschreibung von Heilmitteln: 1. Bestimmung von Diagnose und Indikation unter Berücksichtigung der Kontraindikationen 2. Aufklären: Informieren der Patientin, des Patienten über Zielsetzung, Wirkungsweise und Nutzung von eCovery Unterer Rücken, so dass die Patientin, der Patient eine adäquate Vorstellung davon erhält, was mit der Nutzung der DiGA und dem einhergehenden Versorgungsansatz verbunden ist. 3. Ausstellen eines Rezepts 4. Den behandelnden Ärztinnen und Ärzten steht über einen patientengesteuerten Auszug eine sogenannte Verlaufskontrolle zur Verfügung. Diese kann genutzt werden, um das Ärztin/Arzt-Patientinnen-Gespräch durch eine strukturierte Darstellung des Therapiefortschritts zu unterstützen und eine fundierte Bewertung des Behandlungserfolgs sowie die Ableitung möglicher Therapieanpassungen (Beendigung, Fortführung oder Intensivierung) zu ermöglichen. Die Verlaufskontrolle sollte grundsätzlich zwölf Wochen nach Beginn der Behandlung erfolgen und soll pro Behandlungsfall innerhalb von 90 Tagen nur einmal durchgeführt werden. 5. Erreichbarkeit bei medizinischen Problemen Rollenspezifisches Informationsmaterial: Weitere Fachinformation für Ärztinnen und Ärzte https://ecovery.de/fachkreise/",
         "questionnaire.Bitte beschreiben Sie die Nutzerrolle \"Ärztinnen / Ärzte\" für Anwendung und Nutzung (Patienteninformation)": "Die Interaktion mit Patientinnen und Patienten ist identisch zur der Verschreibung von Heilmitteln: 1. Bestimmung von Diagnose und Indikation unter Berücksichtigung der Kontraindikationen 2. Aufklären: Informieren der Patientin, des Patienten über Zielsetzung, Wirkungsweise und Nutzung von eCovery Unterer Rücken, so dass die Patientin, der Patient eine adäquate Vorstellung davon erhält, was mit der Nutzung der DiGA und dem einhergehenden Versorgungsansatz verbunden ist. 3. Ausstellen eines Rezepts 4. Monitoring (optional): Optionales Überprüfen des Fortschrittsberichts der Patientin, des Patienten. Hinweis: Der Bericht kann nur von der Patientin, von dem Patienten selbst generiert werden. Er kann anhand der App oder eines Ausdrucks mit der Ärztin, dem Arzt besprochen werden oder bei Vorliegen entsprechender Einwilligungen der Patientin, des Patienten in die Datenverarbeitung durch die Ärztin, den Arzt digital an diesen übermittelt werden. Mit dem von der Patientin, dem Patienten bereitgestellten Fortschrittsbericht kann die behandelnde Ärztin, der behandelnde Arzt eine Verlaufskontrolle sowie ein Abschluss-/Zwischengespräch durchführen, um die weitere Therapie festzulegen. 5. Erreichbarkeit bei medizinischen Problemen Rollenspezifisches Informationsmaterial: Weitere Fachinformation für Ärztinnen und Ärzte https://ecovery.de/fachkreise-neu/",
         "questionnaire.Bitte geben Sie die Anwendungs-URL im Apple App Store Deutschland an": "https://apps.apple.com/de/app/ecovery-r%C3%BCcken-h%C3%BCfte-knie/id1529111281",
         "questionnaire.Bitte geben Sie die Anwendungs-URL im Google Play Store Deutschland an": "https://play.google.com/store/apps/details?id=de.ecovery.app&hl=de&gl=US",
@@ -193839,12 +193839,12 @@
         "questionnaire.Erhält der Nutzer der digitalen Gesundheitsanwendung alle Informationen, die er für eine Nutzungsentscheidung braucht, bevor Verpflichtungen gegenüber dem Hersteller oder einem Dritten eingegangen werden? (1/2)": "Zutreffend",
         "questionnaire.Erhält der Nutzer der digitalen Gesundheitsanwendung alle Informationen, die er für eine Nutzungsentscheidung braucht, bevor Verpflichtungen gegenüber dem Hersteller oder einem Dritten eingegangen werden? (2/2)": "Zutreffend",
         "questionnaire.Erzwingt die digitale Gesundheitsanwendung, dass eine die digitale Gesundheitsanwendung nutzende Person die für ihre Authentisierung genutzten Daten nur ändern kann, wenn hierbei für die Prüfung der Authentizität dieser Person ausreichende Informationen beigegeben werden?": "Zutreffend",
-        "questionnaire.Funktionen der digitalen Gesundheitsanwendung": "1) Datenerfassung und individuelle Anpassung: Die App erfasst Gesundheitsdaten inklusive Schmerzbefund, körperliche Einschränkungen und individuelle Ziele. Ausgewählte Daten dienen zur Konfiguration eines personalisierten Trainingsprogramms. 2) Strukturiertes Trainingsprogramm: In der App können nach individuellen Bedürfnissen zwischen 3 - 5 Trainingseinheiten pro Woche festlegt werden. Jede Einheit dauert ca. 20 Minuten und beinhaltet 5-6 Übungen. Diese decken die Bereiche Beweglichkeit, Kräftigung, Dehnung und Entspannung ab. 3) Expertengeleitete Anleitung: Videos mit Physiotherapeutinnen und Physiotherapeuten leiten die Patientin, den Patienten durch die Therapie. In den Videos werden die Übungen detailliert erklärt, um ein sicheres Training zu gewährleisten. 4) Adaptive Therapie: Nach jeder Einheit wird eine Rückmeldung von der Patientin, vom Patienten in Bezug auf Durchführbarkeit und Schmerz erfasst. Als schmerzhaft gemeldete Übungen werden in der Folge durch alternative Übungen für denselben Bereich ersetzt, um den Patientinnen und Patienten ein optimales Training zu ermöglichen. 5) Edukative Inhalte: Die App bietet kurze, zielgruppengerechte Wissenseinheiten. Diese können per Video und Text abgerufen werden. 6) Dokumentation und Verlauf: Die App hält den Verlauf der Trainingseinheiten und des Schmerzlevels fest. Diese Daten können als Trainingsfortschritte in der App angezeigt und als PDF-Datei exportiert werden. 7) Profil und Einstellungen: Patientinnen und Patienten können ihren Übungsplan anpassen, das Passwort ändern, Datenschutzeinstellungen vornehmen, häufige Fragen durchgehen, den Support kontaktieren und wichtige Dokumente abrufen.",
+        "questionnaire.Funktionen der digitalen Gesundheitsanwendung": "1. Datenerfassung und individuelle Anpassung: Die App erfasst Gesundheitsdaten inklusive Schmerzbefund, körperliche Einschränkungen und individuelle Ziele. Ausgewählte Daten dienen zur Konfiguration eines personalisierten Trainingsprogramms. 2. Strukturiertes Trainingsprogramm: In der App können nach individuellen Bedürfnissen zwischen 3 - 5 Trainingseinheiten pro Woche festlegt werden. Jede Einheit dauert ca. 20 Minuten und beinhaltet 5-6 Übungen. Diese decken die Bereiche Beweglichkeit, Kräftigung, Dehnung und Entspannung ab. 3. Expertengeleitete Anleitung: Videos mit Physiotherapeutinnen und Physiotherapeuten leiten die Patientin, den Patienten durch die Therapie. In den Videos werden die Übungen detailliert erklärt, um ein sicheres Training zu gewährleisten. 4. Adaptive Therapie: Nach jeder Einheit wird eine Rückmeldung von der Patientin, vom Patienten in Bezug auf Durchführbarkeit und Schmerz erfasst. Als schmerzhaft gemeldete Übungen werden in der Folge durch alternative Übungen für denselben Bereich ersetzt, um den Patientinnen und Patienten ein optimales Training zu ermöglichen. 5. Edukative Inhalte: Die App bietet kurze, zielgruppengerechte Wissenseinheiten. Diese können per Video und Text abgerufen werden. 6. Dokumentation und Verlauf: Die App hält den Verlauf der Trainingseinheiten und des Schmerzlevels fest. Diese Daten können als Trainingsfortschritte in der App angezeigt und als PDF-Datei exportiert werden. 7. Profil und Einstellungen: Patientinnen und Patienten können ihren Übungsplan anpassen, das Passwort ändern, Datenschutzeinstellungen vornehmen, häufige Fragen durchgehen, den Support kontaktieren und wichtige Dokumente abrufen. 8. Ärztliche Verlaufskontrolle: Exports eines Berichts zur Übergabe an die behandelnde Ärztin/den behandelnden Arzt. Auf Grundlage der Daten über den Therapieverlauf sowie einer strukturierten Schlussfolgerung kann die behandelnde Ärztin/der behandelnde Arzt über die Weiterbehandlung entscheiden.",
         "questionnaire.Führt der Hersteller eine vollständige Aufstellung aller in der digitalen Gesundheitsanwendung verwendeten Bibliotheken und anderen Software-Produkte, die nicht durch den Hersteller der digitalen Gesundheitsanwendung selbst entwickelt wurden?": "Zutreffend",
         "questionnaire.Führt die digitale Gesundheitsanwendung eine vollständige, nachvollziehbare, verfälschungssichere Protokollierung aller sicherheitsrelevanten - d. h. die sichere Identifizierung, Authentisierung und Autorisierung von Personen und Organisationen betreffenden - Ereignisse durch?": "Zutreffend",
         "questionnaire.Handelt es sich um eine digitale Gesundheitsanwendung mit sehr hohem Schutzbedarf?": "Nein",
-        "questionnaire.Hardwarekompatibilität Android-App": "Folgende Hardewareanforderungen werden benötigt: - Display: min. 1280 x 720 Pixel - RAM: min. 1 GB - CPU: min. 1 GHz - Speicher: min. 200 MB Getestet wurde die Therapie-App unter anderem mit folgenden Geräten: Nokia 8.3 5G, Redmi 9s Note, LG7, Redmi Note 8 Pro, Samsung Galaxy S8, Samsung SM-A50, Huawei P10, Google Pixel 7, Motorola Razr 40 Ultra, Cubot Note 20 Pro.",
-        "questionnaire.Hardwarekompatibilität iOS-App": "Folgende Hardwareanforderungen werden benötigt: - Display: min. 1280 x 720 Pixel - RAM: min. 1 GB - CPU: min. 1 GHz - Speicher: min. 200 MB Getestet wurde die Therapie-App unter anderem mit folgenden Geräten: iPhone XR, iPhone 12 Mini, iPad 8. Generation (10.2 Zoll), iPhone 12 Pro, iPhone 13, iPhone 13 Pro Max, iPhone XS, iPhone 11, Phone 7, iPhone X.",
+        "questionnaire.Hardwarekompatibilität Android-App": "Folgende Hardwareanforderungen werden benötigt: - Display: mind. 1280 x 720 Pixel - RAM: mind. 1 GB - CPU: mind. 1 GHz - Speicher: mind. 200 MB",
+        "questionnaire.Hardwarekompatibilität iOS-App": "Folgende Hardwareanforderungen werden benötigt: - Display: mind. 1280 x 720 Pixel - RAM: mind. 1 GB - CPU: mind. 1 GHz - Speicher: mind. 200 MB",
         "questionnaire.Hat der Hersteller Verfahren etabliert, um im Fall solcher erkannten Risiken geeignete Maßnahmen wie z. B. eine Sperrung der App und Benachrichtigungen der Nutzer unmittelbar umsetzen zu können?": "Zutreffend",
         "questionnaire.Hat der Hersteller der digitalen Gesundheitsanwendung Prozesse eines Release-, Change- und Configuration-Managements unter Berücksichtigung der Vorgaben der Verordnung (EU) 2017/745 umgesetzt und dokumentiert, die sicherstellen, dass Erweiterungen und Anpassungen der digitalen Gesundheitsanwendung, die selbst oder im Auftrag entwickelt wurden, ausreichend getestet und explizit freigegeben wurden, bevor sie produktiv gestellt werden?": "Zutreffend",
         "questionnaire.Hat der Hersteller der digitalen Gesundheitsanwendung alle Personen, die aus ihrer Tätigkeit heraus Zugang zu personenbezogenen Daten haben, auf die Verschwiegenheit verpflichtet?": "Zutreffend",
@@ -193887,7 +193887,7 @@
         "questionnaire.Kann die betroffene Person vom Hersteller der digitalen Gesundheitsanwendung Auskunft zu den über sie gespeicherten personenbezogenen Daten in dem in Artikel 15 der Verordnung (EU) 2016/679 festgelegten Umfang erhalten?": "Zutreffend",
         "questionnaire.Kann die betroffene Person vom Hersteller der digitalen Gesundheitsanwendung die Berichtigung von sie betreffenden unrichtigen personenbezogenen Daten und die Vervollständigung von sie betreffenden unvollständigen personenbezogenen Daten verlangen?": "Zutreffend",
         "questionnaire.Kann sich der Versicherte ausschließlich innerhalb der Vertrauensdomäne der digitalen Gesundheitsanwendung bewegen bzw. können aus der digitalen Gesundheitsanwendung heraus nur vertrauenswürdige, durch den Hersteller der digitalen Gesundheitsanwendung geprüfte externe Inhalte genutzt werden und wird der Versicherte in diesem Fall informiert, wenn die Vertrauensdomäne der digitalen Gesundheitsanwendung verlassen wird?": "Zutreffend",
-        "questionnaire.Kompatibilitätszusagen des Herstellers der DiGA in Bezug auf unterstützte Plattformen und Geräte sowie in Bezug auf erforderliches Zubehör und sonstige Produktbestandteile mit Verweis auf den entsprechenden Abschnitt der Website der DiGA": "Die Verwendung der eCovery Therapie-App auf dem Tablet oder Smartphone ist ab der Android-Version 8 möglich. Für iPhone oder iPad ist dies mit den aktuellen Versionen (15.8 oder höher) von iOS und iPadOS möglich. Getestet wurde die Therapie-App unter anderem mit folgenden Geräten: iOS: iPhone XR, iPhone 12 Mini, iPad 8. Generation (10.2 Zoll), iPhone 12 Pro, iPhone 13, iPhone 13 Pro Max, iPhone XS, iPhone 11, Phone 7, iPhone X. Android: Nokia 8.3 5G, Redmi 9s Note, LG7, Redmi Note 8 Pro, Samsung Galaxy S8, Samsung SM-A50, Huawei P10, Google Pixel 7, Motorola Razr 40 Ultra, Cubot Note 20 Pro. Folgende Systemanforderungen werden benötigt: - Display: min. 1280 x 720 Pixel - RAM: min. 1 GB - CPU: min. 1 GHz - Speicher: min. 200 MB Für das Herunterladen der Trainingsvideos und die Synchronisation der Daten mit der Datenbank ist eine permanente Internetverbindung (mindestens mit 3G-Geschwindigkeit) erforderlich. Pro Trainingstag bestehen folgende Datenmengen und Anforderungen: Datenverbrauch je Training: ~60 MB, minimale Übertragungsgeschwindigkeit: ~400 KB/s, bzw. ~50 KB/s. Siehe auch unter Punkt 4.5 Technische Anforderungen: https://ecovery.de/gebrauchsanweisung/#elementortoc__heading-anchor-15 oder: https://ecovery.ladesk.com/187661-F%C3%BCr-welche-Ger%C3%A4te-ist-die-ecovery-Therapie-Appverf%C3%BCgbar",
+        "questionnaire.Kompatibilitätszusagen des Herstellers der DiGA in Bezug auf unterstützte Plattformen und Geräte sowie in Bezug auf erforderliches Zubehör und sonstige Produktbestandteile mit Verweis auf den entsprechenden Abschnitt der Website der DiGA": "Die Verwendung der eCovery Therapie-App ist ab der Android-Version 8 möglich. Für iPhone oder iPad ist dies mit den aktuellen Versionen (17.0 oder höher) von iOS und iPadOS möglich. Folgende Systemanforderungen werden benötigt: - Display: mind. 1280 x 720 Pixel - RAM: mind. 1 GB - CPU: mind. 1 GHz - Speicher: mind. 200 MB Für das Herunterladen der Trainingsvideos und der Synchronisation der Daten mit der Datenbank ist eine permanente Internetverbindung (mindestens mit 3G-Geschwindigkeit) erforderlich. Wir empfehlen, dass sowohl das Betriebssystem als auch die eCovery Therapie-App mindestens einmal pro Monat auf Updates geprüft wird. Falls ältere oder nicht allgemein gebräuchliche Software genutzt wird, können Leistungen ggf. nur eingeschränkt oder gar nicht genutzt werden.",
         "questionnaire.Kosten (z. B. Starterpaket) ohne Hardware für 90 Tage": "574,00 €",
         "questionnaire.Kurzfassung zum vorliegenden oder geplanten Nachweis des positiven Versorgungseffektes nach PICO-Schema": "Titel: EINE RANDOMISIERTE, UNVERBLINDETE, KONTROLLIERTE KLINISCHE PRÜFUNG ZUR EVALUATION DER EFFEKTIVITÄT UND SICHERHEIT DER eCOVERY-APP BEI PATIENTEN MIT SUBAKUTEN BIS CHRONISCHEN UNSPEZIFISCHEN SCHMERZEN DES UNTEREN RÜCKENS Patienten und Patientinnen: Patientinnen und Patienten mit unspezifischen, subakuten bis chronischen Kreuzschmerzen (M42.16, M42.17, M42.96, M42.97, M54.06, M54.07, M54.16, M54.17, M54.3, M54.4, M54.5, M54.86, M54.87, M54.96, M54.97, M99.03, M99.83, M99.93), die einen Schmerzwert auf der Numeric Rating Scale (NRS) von 4 oder größer angeben. Subakute Schmerzen werden als eine Dauer von 6-12 Wochen angegeben. Chronische Schmerzen werden ab einer Schmerzdauer über 12 Wochen angegeben. Intervention: 12 Wochen eCovery - Therapie bei Schmerzen im unteren Rücken zusätzlich zur von der Ärztin, vom Arzt verordneten Standardtherapie der Regelversorgung Comparison: 12 Wochen von der Ärztin, vom Arzt verordnete Standardtherapie der Regelversorgung Outcomes: Primärer Endpunkt: • Verbesserung der Funktionalität von t0 zu t3; ermittelt mit Hilfe des Oswestry Disability Index (ODI) Sekundäre Endpunkte: • Verringerung der Schmerzintensität von t0 zu t3; ermittelt mit Hilfe der Numeric Rating Scale (NRS) • Verbesserung der Lebensqualität von t0 zu t3; ermittelt mit Hilfe des Veterans RAND 12-Item Health Survey (VR-12) •Verbesserung der Funktionalität von t0 zu t2; ermittelt mit Hilfe des ODI • Verringerung der Schmerzintensität von t0 zu t2; ermittelt mit Hilfe der NRS • Verbesserung der Lebensqualität von t0 zu t2; ermittelt mit Hilfe des VR-12 •Verbesserung der Funktionalität von t0 zu t1; ermittelt mit Hilfe des ODI • Verringerung der Schmerzintensität von t0 zu t1; ermittelt mit Hilfe der NRS • Verbesserung der Lebensqualität von t0 zu t1; ermittelt mit Hilfe des VR-12 • Messung Therapieadhärenz; ermittelt mit Hilfe eines proprietären Rechenmodells • Sicherheit (deskriptiv)",
         "questionnaire.Kurzfassung zum vorliegenden oder geplanten Nachweis des positiven Versorgungseffektes nach PICO-Schema (Patienteninformation)": "Klinische Studie zur Wirksamkeit und Sicherheit der eCovery Therapie-App bei Menschen mit subakuten bis chronischen unspezifischen Schmerzen im unteren Rücken Patientinnen und Patienten: Erwachsene mit unspezifischen Schmerzen im unteren Rücken, die seit mindestens 6 Wochen bestehen. Zu Studienbeginn lag die Schmerzstärke auf einer Skala von 0 bis 10 bei mindestens 4 Punkten. Intervention: 12-wöchige Nutzung von „eCovery – Therapie bei Schmerzen im unteren Rücken“ zusätzlich zur ärztlich verordneten Standardtherapie der Regelversorgung Vergleich: 12 Wochen ausschließlich verordnete Standardtherapie der Regelversorgung Ergebnisse: Primärer Endpunkt: • Verbesserung der Funktionalität; ermittelt mit Hilfe des Oswestry Disability Index (ODI) Sekundäre Endpunkte: • Verringerung der Schmerzintensität; ermittelt mit Hilfe der Numeric Rating Scale (NRS) • Verbesserung der Lebensqualität; ermittelt mit Hilfe des Veterans RAND 12-Item Health Survey (VR-12) • Nutzung bzw. Therapietreue bei der Anwendung von eCovery • Sicherheit",
@@ -193930,8 +193930,8 @@
         "questionnaire.Sofern die Nutzung der digitalen Gesundheitsanwendung nicht auf ein privates IT-System der nutzenden Person beschränkt ist: – wurden entsprechende Einsatzszenarien in der Datenschutzfolgenabschätzung explizit berücksichtigt? – wird der Versicherte ausdrücklich darauf hingewiesen, dass die Nutzung der digitalen Gesundheitsanwendung in einer potenziell unsicheren Umgebung mit Sicherheitsrisiken einhergeht, die durch den Hersteller der digitalen Gesundheitsanwendung nicht vollständig adressiert werden können? – wird bei Nutzung der digitalen Gesundheitsanwendung auf einem nicht nur von dem Versicherten verwendeten IT-System vollständig die – auch temporäre – Speicherung von gesundheitsbezogenen Daten auf diesem IT-System unterbunden? – werden lokal auf dem genutzten IT-System abgelegte Daten und angelegte Dateien nach Beendigung der Nutzungs-Session der digitalen Gesundheitsanwendung sicher gelöscht – auch wenn die nutzende Person die Nutzungs-Session nicht explizit beendet hat (z. B. durch Herunterfahren des genutzten IT-Systems)?": "Zutreffend",
         "questionnaire.Sofern die digitale Gesundheitsanwendung Authentisierungsdaten auf einem Endgerät oder in einer darauf befindlichen Softwarekomponente speichert: Wird die explizite Zustimmung der die digitale Gesundheitsanwendung nutzenden Person abgefragt („Opt-In“) und wird diese auf die Risiken der Funktion hingewiesen?": "Zutreffend",
         "questionnaire.Sofern die digitale Gesundheitsanwendung Daten verarbeitet, die durch die nutzende Person oder durch nicht durch die digitale Gesundheitsanwendung kontrollierte Quellen bereitgestellt werden: – Werden diese Daten als potenziell gefährlich behandelt und entsprechend validiert und gefiltert? – Erfolgt die Prüfung dieser Daten auf einem vertrauenswürdigen IT-System? – Werden Fehleingaben möglichst nicht automatisch behandelt bzw. werden entsprechende Funktionalitäten sicher umgesetzt, damit ein Missbrauch ausgeschlossen ist? – Werden diese Daten in einer Form kodiert, die sicherstellt, dass ein schadhafter Code nicht interpretiert oder ausgeführt wird? Erfolgt eine Trennung dieser Daten von konkreten Anfragen an datenhaltende Systeme (z. B. über Stored Procedures) bzw. werden Datenanfragen explizit gegen aus solchen Daten begünstigte Angriffsvektoren gesichert?": "Zutreffend",
-        "questionnaire.Softwarekompatibilität Android-App": "Die Verwendung der eCovery Therapie-App auf dem Tablet oder Smartphone ist ab der Android-Version 8 möglich.",
-        "questionnaire.Softwarekompatibilität iOS-App": "- unverändertes Betriebssystem (kein Jail-Break o.ä.) Die Verwendung der eCovery Therapie-App auf dem Tablet oder Smartphone ist für iPhone oder iPad mit den aktuellen Versionen (15.8 oder höher) von iOS und iPadOS möglich.",
+        "questionnaire.Softwarekompatibilität Android-App": "Die Verwendung der eCovery Therapie-App ist ab der Android-Version 8 möglich. Das Betriebssystem muss unverändert sein (kein Jail-Break o.ä.).",
+        "questionnaire.Softwarekompatibilität iOS-App": "Die Verwendung der eCovery Therapie-App auf dem Tablet oder Smartphone ist für iPhone oder iPad mit den aktuellen Versionen (17.0 oder höher) von iOS und iPadOS möglich. Das Betriebssystem muss unverändert sein (kein Jail-Break o.ä.).",
         "questionnaire.Sprachversionen": "Deutsch",
         "questionnaire.Standorte der Datenverarbeitung": "Datenverarbeitung findet nur im Inland, der EU, den USA und Australien statt.",
         "questionnaire.Stellt der Hersteller der digitalen Gesundheitsanwendung Mechanismen bereit, über die die betroffene Person aus der digitalen Gesundheitsanwendung heraus das Recht auf Datenportabilität wahrnehmen und die von ihr, der betroffenen Person, der digitalen Gesundheitsanwendung bereitgestellten, sie betreffenden personenbezogenen Daten in einem geeigneten Format abrufen beziehungsweise in eine andere digitale Gesundheitsanwendung überführen kann?": "Zutreffend",
@@ -193943,14 +193943,14 @@
         "questionnaire.Trifft der Hersteller alle angemessenen Maßnahmen, damit personenbezogene Daten, die im Hinblick auf die Zwecke ihrer Verarbeitung unrichtig sind, unverzüglich gelöscht oder berichtigt werden?": "Zutreffend",
         "questionnaire.UDI - Unique Device Identifier im Sinne der MDR": "4260700060070",
         "questionnaire.Verfahrenstyp": "Antrag auf vorläufige Aufnahme in das DiGA-Verzeichnis",
-        "questionnaire.Versionsnummer Android-App": "4.0.*",
-        "questionnaire.Versionsnummer iOS-App": "4.0.*",
+        "questionnaire.Versionsnummer Android-App": "4.5.*",
+        "questionnaire.Versionsnummer iOS-App": "4.5.*",
         "questionnaire.Verwendet bzw. beinhaltet die digitale Gesundheitsanwendung eine zentrale Authentisierungskomponente, die mit etablierten Standardkomponenten umgesetzt wurde, die alleinig für die initiale Authentisierung zulässig ist und deren Vertrauenswürdigkeit durch Dienste der digitalen Gesundheitsanwendung verifizierbar ist?": "Zutreffend",
         "questionnaire.Veröffentlicht der Hersteller die medizinische Zweckbestimmung der digitalen Gesundheitsanwendung?": "Zutreffend",
         "questionnaire.Website des Herstellers für technischen Support der DiGA": "https://ecovery.de/kontakt-app/",
         "questionnaire.Website mit Informationen zum Hersteller der DiGA": "https://ecovery.de/therapie/ruecken-app-auf-rezept/",
         "questionnaire.Weitere Nutzung der DiGA für zusätzliche 90 Tage": "574,00 €",
-        "questionnaire.Weitere nicht durch Kontraindikationen abgedeckte Ausschlusskriterien": "Absolute Kontraindikationen, die sich nicht nach ICD-10 kodieren lassen: Hinweis: Nutzerinnen und Nutzer sind von der Nutzung ausgeschlossen, sobald mindestens eines der Kriterien erfüllt ist. - Nutzerinnen und Nutzer unter 18 Jahre. - Nutzerinnen und Nutzer, deren betreffender Teil/Abschnitt des Bewegungsapparates nicht zuhause physiotherapeutisch beübt werden kann. - Nutzerinnen und Nutzer, die nicht gehfähig (trotz Unterarmgehstütze, Gehbank oder Rollator) sind. - Nutzerinnen und Nutzer, die nicht in der Lage sind, sich selbstständig auf den Boden zu begeben und auch allein wieder aufstehen können. - Nutzerinnen und Nutzer, die nicht geschäftsfähig oder in ihrer Geschäftsfähigkeit eingeschränkt sind. - Die App darf nicht von Nutzerinnen und Nutzer verwendet werden, wenn diese unter Alkohol- und/oder Drogeneinfluss stehen und dadurch in ihren kognitiven Fähigkeiten und/oder Bewegungsfähigkeiten eingeschränkt sind. - Die Nutzerinnen und Nutzer müssen eine in der Therapie-App unterstützten Sprachen sicher beherrschen, d.h. dass sie diese verstehen, lesen und schreiben können müssen. Relative Ausschlusskriterien, die sich nach ICD-10 kodieren lassen und im Ermessen des Leistungserbringenden liegen: - D65 Disseminierte intravasale Gerinnung [Defibrinationssyndrom] - D66 Hereditärer Faktor-VIII-Mangel - D67 Hereditärer Faktor-IX-Mangel - D68 Sonstige Koagulopathien - D69 Purpura und sonstige hämorrhagische Diathesen - I20 Angina pectoris - I21 Akuter Myokardinfarkt - I22 Rezidivierender Myokardinfarkt - I23 Bestimmte akute Komplikationen nach akutem Myokardinfarkt - I24 Sonstige akute ischämische Herzkrankheit - I25 Chronische ischämische Herzkrankheit - I50 Herzinsuffizienz - I51 Komplikationen einer Herzkrankheit und ungenau beschriebene Herzkrankheit - Z98.8 Sonstige näher bezeichnete Zustände nach chirurgischen Eingriffen - M81 Osteoporose ohne pathologische Fraktur Relative Ausschlusskriterien, die sich nicht nach ICD-10 kodieren lassen und im Ermessen des Leistungserbringenden liegen: - Verletzungen: Die eCovery Therapie-App darf nicht verwendet werden, wenn Schmerzen auf ein Trauma oder eine andere körperliche Verletzung zurückzuführen sind und nicht medizinisch untersucht wurden. Wurde die Verletzung ärztlich untersucht, so kann eine Ärztin oder ein Arzt die Anwendung der eCovery Therapie-App für unbedenklich halten. Studienspezifische methodische Ausschlusskriterien: - Bandscheibenvorfälle mit Radikulo- oder Myelopathie (ICD-10 M50.- / M51.-) - Fehlhaltungen (Skoliose, ICD-10 M41.- oder sonstige Deformitäten ICD-10 M43.-) - Spondylopathien (ICD-10 M45 - M49) - Trauma (ICD-10 S32.- / S33.-) - Neubildungen (ICD-10 C00 - D48) - Verletzungen der Wirbelsäule ICD-10 T09.-), die nicht ärztlich untersucht wurden und auf die die vorhandenen Rückenschmerzen zurückzuführen sein könnten - Dauer der unspezifischen Kreuzschmerzen von < 6 Wochen - Kein Vorliegen einer schriftlichen Einwilligungserklärung der Prüfungsteilnehmerin bzw. des Prüfungsteilnehmers - Keine Fähigkeit und kein Willen der Teilnehmerin bzw. des Teilnehmers, die Anforderungen der klinischen Prüfung einzuhalten - Kein Zugang zum Internet und Vorhandensein eines mobilen Endgerätes (z.B. Smartphone, Tablet usw.) - Keine Bereitschaft und ausreichende Fähigkeit, die zu installierende eCovery-App während der Prüfungsdauer regelmäßig und vorschriftsmäßig auf dem eigenen mobilen Endgerät zu nutzen - NRS <4 am Tag der Randomisierung - Aktuelle Teilnahme an anderen interventionellen klinischen Prüfungen - Anwendung der eCovery Therapie-App sowie einer anderen digitalen Anwendung zur Behandlung der Rückenschmerzen in den letzten 6 Monaten vor Randomisierung - Operationen an der Wirbelsäule innerhalb der letzten 12 Monate (ICD-10 Z98.-) oder während der Studie geplante Operationen an der Wirbelsäule - Operation am Knie- oder Hüftgelenk bzw. Rücken in den letzten 6 Wochen (Liegt eine Operation weniger lang zurück, muss vor der Benutzung eine Ärztin oder ein Arzt entscheiden",
+        "questionnaire.Weitere nicht durch Kontraindikationen abgedeckte Ausschlusskriterien": "Absolute Kontraindikationen, die sich nicht nach ICD-10 kodieren lassen: Hinweis: Patientinnen und Patienten sind von der Nutzung ausgeschlossen, sobald mindestens eines der Kriterien erfüllt ist. - Patientinnen und Patienten unter 18 Jahre. - Patientinnen und Patienten, deren betroffene Körperregion nicht zuhause physiotherapeutisch beübt werden kann. - Patientinnen und Patienten, die nicht gehfähig sind (trotz Unterarmgehstütze, Gehbank oder Rollator). - Patientinnen und Patienten, die nicht geschäftsfähig oder in ihrer Geschäftsfähigkeit eingeschränkt sind. - Patientinnen und Patienten, die nicht in der Lage sind, sich selbstständig auf den Boden zu begeben und auch allein wieder aufstehen können. - Patientinnen und Patienten, die nicht sicher im Umgang mit einem der kompatiblen Endgeräte sind. - Patientinnen und Patienten, die unter Alkohol- oder Drogeneinfluss stehen. - Patientinnen und Patienten, die keine der von der Therapie-App unterstützten Sprachen ausreichend verstehen, lesen und schreiben können. Relative Ausschlusskriterien, die sich nach ICD-10 kodieren lassen und im Ermessen des Leistungserbringenden liegen: - D65 Disseminierte intravasale Gerinnung [Defibrinationssyndrom] - D66 Hereditärer Faktor-VIII-Mangel - D67 Hereditärer Faktor-IX-Mangel - D68 Sonstige Koagulopathien - D69 Purpura und sonstige hämorrhagische Diathesen - I20 Angina pectoris - I21 Akuter Myokardinfarkt - I22 Rezidivierender Myokardinfarkt - I23 Bestimmte akute Komplikationen nach akutem Myokardinfarkt - I24 Sonstige akute ischämische Herzkrankheit - I25 Chronische ischämische Herzkrankheit - I50 Herzinsuffizienz - I51 Komplikationen einer Herzkrankheit und ungenau beschriebene Herzkrankheit - Z98.8 Sonstige näher bezeichnete Zustände nach chirurgischen Eingriffen - M81 Osteoporose ohne pathologische Fraktur Relative Ausschlusskriterien, die sich nicht nach ICD-10 kodieren lassen und im Ermessen des Leistungserbringenden liegen: - Verletzungen: Die eCovery Therapie-App darf nicht verwendet werden, wenn Schmerzen auf ein akutes Trauma oder eine andere körperliche Verletzung zurückzuführen sind, die noch nicht ärztlich untersucht oder abgeklärt wurde. Wurde die Verletzung ärztlich untersucht, kann die behandelnde Ärztin oder der behandelnde Arzt die Anwendung der eCovery Therapie-App für unbedenklich halten. Studienspezifische methodische Ausschlusskriterien: - Bandscheibenvorfälle mit Radikulo- oder Myelopathie (ICD-10 M50.- / M51.-) - Fehlhaltungen (Skoliose, ICD-10 M41.- oder sonstige Deformitäten ICD-10 M43.-) - Spondylopathien (ICD-10 M45 - M49) - Trauma (ICD-10 S32.- / S33.-) - Neubildungen (ICD-10 C00 - D48) - Verletzungen der Wirbelsäule ICD-10 T09.-), die nicht ärztlich untersucht wurden und auf die die vorhandenen Rückenschmerzen zurückzuführen sein könnten - Dauer der unspezifischen Kreuzschmerzen von < 6 Wochen - Kein Vorliegen einer schriftlichen Einwilligungserklärung der Prüfungsteilnehmerin bzw. des Prüfungsteilnehmers - Keine Fähigkeit und kein Willen der Teilnehmerin bzw. des Teilnehmers, die Anforderungen der klinischen Prüfung einzuhalten - Kein Zugang zum Internet und Vorhandensein eines mobilen Endgerätes (z.B. Smartphone, Tablet usw.) - Keine Bereitschaft und ausreichende Fähigkeit, die zu installierende eCovery-App während der Prüfungsdauer regelmäßig und vorschriftsmäßig auf dem eigenen mobilen Endgerät zu nutzen - NRS <4 am Tag der Randomisierung - Aktuelle Teilnahme an anderen interventionellen klinischen Prüfungen - Anwendung der eCovery Therapie-App sowie einer anderen digitalen Anwendung zur Behandlung der Rückenschmerzen in den letzten 6 Monaten vor Randomisierung - Operationen an der Wirbelsäule innerhalb der letzten 12 Monate (ICD-10 Z98.-) oder während der Studie geplante Operationen an der Wirbelsäule - Operation am Knie- oder Hüftgelenk bzw. Rücken in den letzten 6 Wochen (Liegt eine Operation weniger lang zurück, muss vor der Benutzung eine Ärztin oder ein Arzt entscheiden",
         "questionnaire.Werbe- oder Informationswebsite zur digitalen Gesundheitsanwendung": "https://ecovery.de",
         "questionnaire.Werden Protokollierungsdaten automatisiert ausgewertet, um sicherheitsrelevante Ereignisse zu erkennen bzw. proaktiv zu verhindern?": "Zutreffend",
         "questionnaire.Werden alle Berechtigungen initial und per default restriktiv zugewiesen und können Berechtigungen ausschließlich über kontrollierte Verfahren ausgeweitet werden, die bei Änderungen der Berechtigungen für Betriebspersonal des Herstellers einer digitalen Gesundheitsanwendung wirksame Prüf- und Kontrollmechanismen nach einem Mehraugenprinzip beinhalten?": "Zutreffend",
@@ -194120,28 +194120,28 @@
       "source_update_notice": {
         "checked_sources": [
           {
-            "last_updated": "2026-10-27T15:16:37.234+01:00",
+            "last_updated": "2026-12-21T11:09:47.275+01:00",
             "source": "questionnaire_response.166"
+          },
+          {
+            "last_updated": "2026-12-21T11:09:40.015+01:00",
+            "source": "module.162"
+          },
+          {
+            "last_updated": "2026-12-21T11:05:38.347+01:00",
+            "source": "prescription_unit.164"
+          },
+          {
+            "last_updated": "2026-12-21T11:05:38.318+01:00",
+            "source": "prescription_unit.163"
+          },
+          {
+            "last_updated": "2026-12-21T11:05:33.677+01:00",
+            "source": "health_app"
           },
           {
             "last_updated": "2026-10-27T15:16:34.082+01:00",
             "source": "catalog_entry"
-          },
-          {
-            "last_updated": "2026-10-27T09:36:14.904+01:00",
-            "source": "prescription_unit.164"
-          },
-          {
-            "last_updated": "2026-10-27T09:36:14.774+01:00",
-            "source": "prescription_unit.163"
-          },
-          {
-            "last_updated": "2026-10-27T09:36:09.488+01:00",
-            "source": "health_app"
-          },
-          {
-            "last_updated": "2025-10-06T23:33:46.186+02:00",
-            "source": "module.162"
           },
           {
             "last_updated": "2025-10-06T23:33:46.124+02:00",
@@ -194149,8 +194149,8 @@
           }
         ],
         "data_notice": "Wiedergabe der vom Hersteller übermittelten Angaben",
-        "last_updated_at": "2026-10-27T15:16:37.234+01:00",
-        "notice_text": "Zuletzt aktualisiert am 27.10.2026 um 14:16"
+        "last_updated_at": "2026-12-21T11:09:47.275+01:00",
+        "notice_text": "Zuletzt aktualisiert am 21.12.2026 um 10:09"
       },
       "status": "permanent",
       "status_confidence": "high",
@@ -194421,13 +194421,13 @@
           "localization_confidence": "high",
           "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
           "question_label": "Bitte beschreiben Sie die Nutzerrolle \"Ärztinnen / Ärzte\" für Anwendung und Nutzung",
-          "raw_text": "Die Interaktion mit Patientinnen und Patienten ist identisch zur der Verschreibung von Heilmitteln: 1. Bestimmung von Diagnose und Indikation unter Berücksichtigung der Kontraindikationen 2. Aufklären: Informieren der Patientin, des Patienten über Zielsetzung, Wirkungsweise und Nutzung von eCovery Unterer Rücken, so dass die Patientin, der Patient eine adäquate Vorstellung davon erhält, was mit der Nutzung der DiGA und dem einhergehenden Versorgungsansatz verbunden ist. 3. Ausstellen eines Rezepts 4. Monitoring (optional): Optionales Überprüfen des Fortschrittsberichts der Patientin, des Patienten. Hinweis: Der Bericht kann nur von der Patientin, von dem Patienten selbst generiert werden. Er kann anhand der App oder eines Ausdrucks mit der Ärztin, dem Arzt besprochen werden oder bei Vorliegen entsprechender Einwilligungen der Patientin, des Patienten in die Datenverarbeitung durch die Ärztin, den Arzt digital an diesen übermittelt werden. Mit dem von der Patientin, dem Patienten bereitgestellten Fortschrittsbericht kann die behandelnde Ärztin, der behandelnde Arzt eine Verlaufskontrolle sowie ein Abschluss-/Zwischengespräch durchführen, um die weitere Therapie festzulegen. 5. Erreichbarkeit bei medizinischen Problemen Rollenspezifisches Informationsmaterial: Weitere Fachinformation für Ärztinnen und Ärzte https://ecovery.de/fachkreise-neu/",
+          "raw_text": "Die Interaktion mit Patientinnen und Patienten ist identisch zur der Verschreibung von Heilmitteln: 1. Bestimmung von Diagnose und Indikation unter Berücksichtigung der Kontraindikationen 2. Aufklären: Informieren der Patientin, des Patienten über Zielsetzung, Wirkungsweise und Nutzung von eCovery Unterer Rücken, so dass die Patientin, der Patient eine adäquate Vorstellung davon erhält, was mit der Nutzung der DiGA und dem einhergehenden Versorgungsansatz verbunden ist. 3. Ausstellen eines Rezepts 4. Den behandelnden Ärztinnen und Ärzten steht über einen patientengesteuerten Auszug eine sogenannte Verlaufskontrolle zur Verfügung. Diese kann genutzt werden, um das Ärztin/Arzt-Patientinnen-Gespräch durch eine strukturierte Darstellung des Therapiefortschritts zu unterstützen und eine fundierte Bewertung des Behandlungserfolgs sowie die Ableitung möglicher Therapieanpassungen (Beendigung, Fortführung oder Intensivierung) zu ermöglichen. Die Verlaufskontrolle sollte grundsätzlich zwölf Wochen nach Beginn der Behandlung erfolgen und soll pro Behandlungsfall innerhalb von 90 Tagen nur einmal durchgeführt werden. 5. Erreichbarkeit bei medizinischen Problemen Rollenspezifisches Informationsmaterial: Weitere Fachinformation für Ärztinnen und Ärzte https://ecovery.de/fachkreise/",
           "section_title": "Weitere Informationen zur digitalen Gesundheitsanwendung",
           "source_area_label": "Weitere Informationen zur digitalen Gesundheitsanwendung",
           "stable_key": "descriptive-texts|weitere-informationen-zur-digitalen-gesundheitsanwendung|weitere-informationen-zur-digitalen-gesundheitsanwendung|bitte-beschreiben-sie-die-nutzerrolle-rztinnen-rzte-f-r-anwendung-und-nutzung|questionnaire-bitte-beschreiben-sie-die-nutzerrolle-rztinnen-rzte-f-r-anwendung-und-nutzung",
           "subsection_title": "Bitte beschreiben Sie die Nutzerrolle \"Ärztinnen / Ärzte\" für Anwendung und Nutzung",
           "tab_label": "Weitere Informationen zur digitalen Gesundheitsanwendung",
-          "text": "Die Interaktion mit Patientinnen und Patienten ist identisch zur der Verschreibung von Heilmitteln: 1. Bestimmung von Diagnose und Indikation unter Berücksichtigung der Kontraindikationen 2. Aufklären: Informieren der Patientin, des Patienten über Zielsetzung, Wirkungsweise und Nutzung von eCovery Unterer Rücken, so dass die Patientin, der Patient eine adäquate Vorstellung davon erhält, was mit der Nutzung der DiGA und dem einhergehenden Versorgungsansatz verbunden ist. 3. Ausstellen eines Rezepts 4. Monitoring (optional): Optionales Überprüfen des Fortschrittsberichts der Patientin, des Patienten. Hinweis: Der Bericht kann nur von der Patientin, von dem Patienten selbst generiert werden. Er kann anhand der App oder eines Ausdrucks mit der Ärztin, dem Arzt besprochen werden oder bei Vorliegen entsprechender Einwilligungen der Patientin, des Patienten in die Datenverarbeitung durch die Ärztin, den Arzt digital an diesen übermittelt werden. Mit dem von der Patientin, dem Patienten bereitgestellten Fortschrittsbericht kann die behandelnde Ärztin, der behandelnde Arzt eine Verlaufskontrolle sowie ein Abschluss-/Zwischengespräch durchführen, um die weitere Therapie festzulegen. 5. Erreichbarkeit bei medizinischen Problemen Rollenspezifisches Informationsmaterial: Weitere Fachinformation für Ärztinnen und Ärzte https://ecovery.de/fachkreise-neu/"
+          "text": "Die Interaktion mit Patientinnen und Patienten ist identisch zur der Verschreibung von Heilmitteln: 1. Bestimmung von Diagnose und Indikation unter Berücksichtigung der Kontraindikationen 2. Aufklären: Informieren der Patientin, des Patienten über Zielsetzung, Wirkungsweise und Nutzung von eCovery Unterer Rücken, so dass die Patientin, der Patient eine adäquate Vorstellung davon erhält, was mit der Nutzung der DiGA und dem einhergehenden Versorgungsansatz verbunden ist. 3. Ausstellen eines Rezepts 4. Den behandelnden Ärztinnen und Ärzten steht über einen patientengesteuerten Auszug eine sogenannte Verlaufskontrolle zur Verfügung. Diese kann genutzt werden, um das Ärztin/Arzt-Patientinnen-Gespräch durch eine strukturierte Darstellung des Therapiefortschritts zu unterstützen und eine fundierte Bewertung des Behandlungserfolgs sowie die Ableitung möglicher Therapieanpassungen (Beendigung, Fortführung oder Intensivierung) zu ermöglichen. Die Verlaufskontrolle sollte grundsätzlich zwölf Wochen nach Beginn der Behandlung erfolgen und soll pro Behandlungsfall innerhalb von 90 Tagen nur einmal durchgeführt werden. 5. Erreichbarkeit bei medizinischen Problemen Rollenspezifisches Informationsmaterial: Weitere Fachinformation für Ärztinnen und Ärzte https://ecovery.de/fachkreise/"
         },
         {
           "accordion_title": "Weitere Informationen zur digitalen Gesundheitsanwendung",
@@ -194741,13 +194741,13 @@
           "localization_confidence": "high",
           "main_section": "Beschreibung der DiGA",
           "question_label": "Funktionen der digitalen Gesundheitsanwendung",
-          "raw_text": "1) Datenerfassung und individuelle Anpassung: Die App erfasst Gesundheitsdaten inklusive Schmerzbefund, körperliche Einschränkungen und individuelle Ziele. Ausgewählte Daten dienen zur Konfiguration eines personalisierten Trainingsprogramms. 2) Strukturiertes Trainingsprogramm: In der App können nach individuellen Bedürfnissen zwischen 3 - 5 Trainingseinheiten pro Woche festlegt werden. Jede Einheit dauert ca. 20 Minuten und beinhaltet 5-6 Übungen. Diese decken die Bereiche Beweglichkeit, Kräftigung, Dehnung und Entspannung ab. 3) Expertengeleitete Anleitung: Videos mit Physiotherapeutinnen und Physiotherapeuten leiten die Patientin, den Patienten durch die Therapie. In den Videos werden die Übungen detailliert erklärt, um ein sicheres Training zu gewährleisten. 4) Adaptive Therapie: Nach jeder Einheit wird eine Rückmeldung von der Patientin, vom Patienten in Bezug auf Durchführbarkeit und Schmerz erfasst. Als schmerzhaft gemeldete Übungen werden in der Folge durch alternative Übungen für denselben Bereich ersetzt, um den Patientinnen und Patienten ein optimales Training zu ermöglichen. 5) Edukative Inhalte: Die App bietet kurze, zielgruppengerechte Wissenseinheiten. Diese können per Video und Text abgerufen werden. 6) Dokumentation und Verlauf: Die App hält den Verlauf der Trainingseinheiten und des Schmerzlevels fest. Diese Daten können als Trainingsfortschritte in der App angezeigt und als PDF-Datei exportiert werden. 7) Profil und Einstellungen: Patientinnen und Patienten können ihren Übungsplan anpassen, das Passwort ändern, Datenschutzeinstellungen vornehmen, häufige Fragen durchgehen, den Support kontaktieren und wichtige Dokumente abrufen.",
+          "raw_text": "1. Datenerfassung und individuelle Anpassung: Die App erfasst Gesundheitsdaten inklusive Schmerzbefund, körperliche Einschränkungen und individuelle Ziele. Ausgewählte Daten dienen zur Konfiguration eines personalisierten Trainingsprogramms. 2. Strukturiertes Trainingsprogramm: In der App können nach individuellen Bedürfnissen zwischen 3 - 5 Trainingseinheiten pro Woche festlegt werden. Jede Einheit dauert ca. 20 Minuten und beinhaltet 5-6 Übungen. Diese decken die Bereiche Beweglichkeit, Kräftigung, Dehnung und Entspannung ab. 3. Expertengeleitete Anleitung: Videos mit Physiotherapeutinnen und Physiotherapeuten leiten die Patientin, den Patienten durch die Therapie. In den Videos werden die Übungen detailliert erklärt, um ein sicheres Training zu gewährleisten. 4. Adaptive Therapie: Nach jeder Einheit wird eine Rückmeldung von der Patientin, vom Patienten in Bezug auf Durchführbarkeit und Schmerz erfasst. Als schmerzhaft gemeldete Übungen werden in der Folge durch alternative Übungen für denselben Bereich ersetzt, um den Patientinnen und Patienten ein optimales Training zu ermöglichen. 5. Edukative Inhalte: Die App bietet kurze, zielgruppengerechte Wissenseinheiten. Diese können per Video und Text abgerufen werden. 6. Dokumentation und Verlauf: Die App hält den Verlauf der Trainingseinheiten und des Schmerzlevels fest. Diese Daten können als Trainingsfortschritte in der App angezeigt und als PDF-Datei exportiert werden. 7. Profil und Einstellungen: Patientinnen und Patienten können ihren Übungsplan anpassen, das Passwort ändern, Datenschutzeinstellungen vornehmen, häufige Fragen durchgehen, den Support kontaktieren und wichtige Dokumente abrufen. 8. Ärztliche Verlaufskontrolle: Exports eines Berichts zur Übergabe an die behandelnde Ärztin/den behandelnden Arzt. Auf Grundlage der Daten über den Therapieverlauf sowie einer strukturierten Schlussfolgerung kann die behandelnde Ärztin/der behandelnde Arzt über die Weiterbehandlung entscheiden.",
           "section_title": "Beschreibung der DiGA",
           "source_area_label": "Beschreibung der DiGA",
           "stable_key": "descriptive-texts|beschreibung-der-diga|beschreibung-der-diga|funktionen-der-digitalen-gesundheitsanwendung|questionnaire-funktionen-der-digitalen-gesundheitsanwendung",
           "subsection_title": "Funktionen der digitalen Gesundheitsanwendung",
           "tab_label": "Beschreibung der DiGA",
-          "text": "1) Datenerfassung und individuelle Anpassung: Die App erfasst Gesundheitsdaten inklusive Schmerzbefund, körperliche Einschränkungen und individuelle Ziele. Ausgewählte Daten dienen zur Konfiguration eines personalisierten Trainingsprogramms. 2) Strukturiertes Trainingsprogramm: In der App können nach individuellen Bedürfnissen zwischen 3 - 5 Trainingseinheiten pro Woche festlegt werden. Jede Einheit dauert ca. 20 Minuten und beinhaltet 5-6 Übungen. Diese decken die Bereiche Beweglichkeit, Kräftigung, Dehnung und Entspannung ab. 3) Expertengeleitete Anleitung: Videos mit Physiotherapeutinnen und Physiotherapeuten leiten die Patientin, den Patienten durch die Therapie. In den Videos werden die Übungen detailliert erklärt, um ein sicheres Training zu gewährleisten. 4) Adaptive Therapie: Nach jeder Einheit wird eine Rückmeldung von der Patientin, vom Patienten in Bezug auf Durchführbarkeit und Schmerz erfasst. Als schmerzhaft gemeldete Übungen werden in der Folge durch alternative Übungen für denselben Bereich ersetzt, um den Patientinnen und Patienten ein optimales Training zu ermöglichen. 5) Edukative Inhalte: Die App bietet kurze, zielgruppengerechte Wissenseinheiten. Diese können per Video und Text abgerufen werden. 6) Dokumentation und Verlauf: Die App hält den Verlauf der Trainingseinheiten und des Schmerzlevels fest. Diese Daten können als Trainingsfortschritte in der App angezeigt und als PDF-Datei exportiert werden. 7) Profil und Einstellungen: Patientinnen und Patienten können ihren Übungsplan anpassen, das Passwort ändern, Datenschutzeinstellungen vornehmen, häufige Fragen durchgehen, den Support kontaktieren und wichtige Dokumente abrufen."
+          "text": "1. Datenerfassung und individuelle Anpassung: Die App erfasst Gesundheitsdaten inklusive Schmerzbefund, körperliche Einschränkungen und individuelle Ziele. Ausgewählte Daten dienen zur Konfiguration eines personalisierten Trainingsprogramms. 2. Strukturiertes Trainingsprogramm: In der App können nach individuellen Bedürfnissen zwischen 3 - 5 Trainingseinheiten pro Woche festlegt werden. Jede Einheit dauert ca. 20 Minuten und beinhaltet 5-6 Übungen. Diese decken die Bereiche Beweglichkeit, Kräftigung, Dehnung und Entspannung ab. 3. Expertengeleitete Anleitung: Videos mit Physiotherapeutinnen und Physiotherapeuten leiten die Patientin, den Patienten durch die Therapie. In den Videos werden die Übungen detailliert erklärt, um ein sicheres Training zu gewährleisten. 4. Adaptive Therapie: Nach jeder Einheit wird eine Rückmeldung von der Patientin, vom Patienten in Bezug auf Durchführbarkeit und Schmerz erfasst. Als schmerzhaft gemeldete Übungen werden in der Folge durch alternative Übungen für denselben Bereich ersetzt, um den Patientinnen und Patienten ein optimales Training zu ermöglichen. 5. Edukative Inhalte: Die App bietet kurze, zielgruppengerechte Wissenseinheiten. Diese können per Video und Text abgerufen werden. 6. Dokumentation und Verlauf: Die App hält den Verlauf der Trainingseinheiten und des Schmerzlevels fest. Diese Daten können als Trainingsfortschritte in der App angezeigt und als PDF-Datei exportiert werden. 7. Profil und Einstellungen: Patientinnen und Patienten können ihren Übungsplan anpassen, das Passwort ändern, Datenschutzeinstellungen vornehmen, häufige Fragen durchgehen, den Support kontaktieren und wichtige Dokumente abrufen. 8. Ärztliche Verlaufskontrolle: Exports eines Berichts zur Übergabe an die behandelnde Ärztin/den behandelnden Arzt. Auf Grundlage der Daten über den Therapieverlauf sowie einer strukturierten Schlussfolgerung kann die behandelnde Ärztin/der behandelnde Arzt über die Weiterbehandlung entscheiden."
         },
         {
           "accordion_title": "Beschreibung der DiGA",
@@ -194805,13 +194805,13 @@
           "localization_confidence": "high",
           "main_section": "Beschreibung der DiGA",
           "question_label": "Hardwarekompatibilität Android-App",
-          "raw_text": "Folgende Hardewareanforderungen werden benötigt: - Display: min. 1280 x 720 Pixel - RAM: min. 1 GB - CPU: min. 1 GHz - Speicher: min. 200 MB Getestet wurde die Therapie-App unter anderem mit folgenden Geräten: Nokia 8.3 5G, Redmi 9s Note, LG7, Redmi Note 8 Pro, Samsung Galaxy S8, Samsung SM-A50, Huawei P10, Google Pixel 7, Motorola Razr 40 Ultra, Cubot Note 20 Pro.",
+          "raw_text": "Folgende Hardwareanforderungen werden benötigt: - Display: mind. 1280 x 720 Pixel - RAM: mind. 1 GB - CPU: mind. 1 GHz - Speicher: mind. 200 MB",
           "section_title": "Beschreibung der DiGA",
           "source_area_label": "Beschreibung der DiGA",
           "stable_key": "descriptive-texts|beschreibung-der-diga|beschreibung-der-diga|hardwarekompatibilit-t-android-app|questionnaire-hardwarekompatibilit-t-android-app",
           "subsection_title": "Hardwarekompatibilität Android-App",
           "tab_label": "Beschreibung der DiGA",
-          "text": "Folgende Hardewareanforderungen werden benötigt: - Display: min. 1280 x 720 Pixel - RAM: min. 1 GB - CPU: min. 1 GHz - Speicher: min. 200 MB Getestet wurde die Therapie-App unter anderem mit folgenden Geräten: Nokia 8.3 5G, Redmi 9s Note, LG7, Redmi Note 8 Pro, Samsung Galaxy S8, Samsung SM-A50, Huawei P10, Google Pixel 7, Motorola Razr 40 Ultra, Cubot Note 20 Pro."
+          "text": "Folgende Hardwareanforderungen werden benötigt: - Display: mind. 1280 x 720 Pixel - RAM: mind. 1 GB - CPU: mind. 1 GHz - Speicher: mind. 200 MB"
         },
         {
           "accordion_title": "Beschreibung der DiGA",
@@ -194821,13 +194821,13 @@
           "localization_confidence": "high",
           "main_section": "Beschreibung der DiGA",
           "question_label": "Hardwarekompatibilität iOS-App",
-          "raw_text": "Folgende Hardwareanforderungen werden benötigt: - Display: min. 1280 x 720 Pixel - RAM: min. 1 GB - CPU: min. 1 GHz - Speicher: min. 200 MB Getestet wurde die Therapie-App unter anderem mit folgenden Geräten: iPhone XR, iPhone 12 Mini, iPad 8. Generation (10.2 Zoll), iPhone 12 Pro, iPhone 13, iPhone 13 Pro Max, iPhone XS, iPhone 11, Phone 7, iPhone X.",
+          "raw_text": "Folgende Hardwareanforderungen werden benötigt: - Display: mind. 1280 x 720 Pixel - RAM: mind. 1 GB - CPU: mind. 1 GHz - Speicher: mind. 200 MB",
           "section_title": "Beschreibung der DiGA",
           "source_area_label": "Beschreibung der DiGA",
           "stable_key": "descriptive-texts|beschreibung-der-diga|beschreibung-der-diga|hardwarekompatibilit-t-ios-app|questionnaire-hardwarekompatibilit-t-ios-app",
           "subsection_title": "Hardwarekompatibilität iOS-App",
           "tab_label": "Beschreibung der DiGA",
-          "text": "Folgende Hardwareanforderungen werden benötigt: - Display: min. 1280 x 720 Pixel - RAM: min. 1 GB - CPU: min. 1 GHz - Speicher: min. 200 MB Getestet wurde die Therapie-App unter anderem mit folgenden Geräten: iPhone XR, iPhone 12 Mini, iPad 8. Generation (10.2 Zoll), iPhone 12 Pro, iPhone 13, iPhone 13 Pro Max, iPhone XS, iPhone 11, Phone 7, iPhone X."
+          "text": "Folgende Hardwareanforderungen werden benötigt: - Display: mind. 1280 x 720 Pixel - RAM: mind. 1 GB - CPU: mind. 1 GHz - Speicher: mind. 200 MB"
         },
         {
           "accordion_title": "Beschreibung der DiGA",
@@ -195509,13 +195509,13 @@
           "localization_confidence": "high",
           "main_section": "Beschreibung der DiGA",
           "question_label": "Kompatibilitätszusagen des Herstellers der DiGA in Bezug auf unterstützte Plattformen und Geräte sowie in Bezug auf erforderliches Zubehör und sonstige Produktbestandteile mit Verweis auf den entsprechenden Abschnitt der Website der DiGA",
-          "raw_text": "Die Verwendung der eCovery Therapie-App auf dem Tablet oder Smartphone ist ab der Android-Version 8 möglich. Für iPhone oder iPad ist dies mit den aktuellen Versionen (15.8 oder höher) von iOS und iPadOS möglich. Getestet wurde die Therapie-App unter anderem mit folgenden Geräten: iOS: iPhone XR, iPhone 12 Mini, iPad 8. Generation (10.2 Zoll), iPhone 12 Pro, iPhone 13, iPhone 13 Pro Max, iPhone XS, iPhone 11, Phone 7, iPhone X. Android: Nokia 8.3 5G, Redmi 9s Note, LG7, Redmi Note 8 Pro, Samsung Galaxy S8, Samsung SM-A50, Huawei P10, Google Pixel 7, Motorola Razr 40 Ultra, Cubot Note 20 Pro. Folgende Systemanforderungen werden benötigt: - Display: min. 1280 x 720 Pixel - RAM: min. 1 GB - CPU: min. 1 GHz - Speicher: min. 200 MB Für das Herunterladen der Trainingsvideos und die Synchronisation der Daten mit der Datenbank ist eine permanente Internetverbindung (mindestens mit 3G-Geschwindigkeit) erforderlich. Pro Trainingstag bestehen folgende Datenmengen und Anforderungen: Datenverbrauch je Training: ~60 MB, minimale Übertragungsgeschwindigkeit: ~400 KB/s, bzw. ~50 KB/s. Siehe auch unter Punkt 4.5 Technische Anforderungen: https://ecovery.de/gebrauchsanweisung/#elementortoc__heading-anchor-15 oder: https://ecovery.ladesk.com/187661-F%C3%BCr-welche-Ger%C3%A4te-ist-die-ecovery-Therapie-Appverf%C3%BCgbar",
+          "raw_text": "Die Verwendung der eCovery Therapie-App ist ab der Android-Version 8 möglich. Für iPhone oder iPad ist dies mit den aktuellen Versionen (17.0 oder höher) von iOS und iPadOS möglich. Folgende Systemanforderungen werden benötigt: - Display: mind. 1280 x 720 Pixel - RAM: mind. 1 GB - CPU: mind. 1 GHz - Speicher: mind. 200 MB Für das Herunterladen der Trainingsvideos und der Synchronisation der Daten mit der Datenbank ist eine permanente Internetverbindung (mindestens mit 3G-Geschwindigkeit) erforderlich. Wir empfehlen, dass sowohl das Betriebssystem als auch die eCovery Therapie-App mindestens einmal pro Monat auf Updates geprüft wird. Falls ältere oder nicht allgemein gebräuchliche Software genutzt wird, können Leistungen ggf. nur eingeschränkt oder gar nicht genutzt werden.",
           "section_title": "Beschreibung der DiGA",
           "source_area_label": "Beschreibung der DiGA",
           "stable_key": "descriptive-texts|beschreibung-der-diga|beschreibung-der-diga|kompatibilit-tszusagen-des-herstellers-der-diga-in-bezug-auf-unterst-tzte-plattformen-und-ger-te-sowie-in-bezug-auf-erforderliches-zubeh-r-und-sonstige-produktbestandteile-mit-verweis-auf-den-entsprechenden-abschnitt-der-website-der-diga|questionnaire-kompatibilit-tszusagen-des-herstellers-der-diga-in-bezug-auf-unterst-tzte-plattformen-und-ger-te-sowie-in-bezug-auf-erforderliches-zubeh-r-und-sonstige-produktbestandteile-mit-verweis-auf-den-entsprechenden-abschnitt-der-website-der-diga",
           "subsection_title": "Kompatibilitätszusagen des Herstellers der DiGA in Bezug auf unterstützte Plattformen und Geräte sowie in Bezug auf erforderliches Zubehör und sonstige Produktbestandteile mit Verweis auf den entsprechenden Abschnitt der Website der DiGA",
           "tab_label": "Beschreibung der DiGA",
-          "text": "Die Verwendung der eCovery Therapie-App auf dem Tablet oder Smartphone ist ab der Android-Version 8 möglich. Für iPhone oder iPad ist dies mit den aktuellen Versionen (15.8 oder höher) von iOS und iPadOS möglich. Getestet wurde die Therapie-App unter anderem mit folgenden Geräten: iOS: iPhone XR, iPhone 12 Mini, iPad 8. Generation (10.2 Zoll), iPhone 12 Pro, iPhone 13, iPhone 13 Pro Max, iPhone XS, iPhone 11, Phone 7, iPhone X. Android: Nokia 8.3 5G, Redmi 9s Note, LG7, Redmi Note 8 Pro, Samsung Galaxy S8, Samsung SM-A50, Huawei P10, Google Pixel 7, Motorola Razr 40 Ultra, Cubot Note 20 Pro. Folgende Systemanforderungen werden benötigt: - Display: min. 1280 x 720 Pixel - RAM: min. 1 GB - CPU: min. 1 GHz - Speicher: min. 200 MB Für das Herunterladen der Trainingsvideos und die Synchronisation der Daten mit der Datenbank ist eine permanente Internetverbindung (mindestens mit 3G-Geschwindigkeit) erforderlich. Pro Trainingstag bestehen folgende Datenmengen und Anforderungen: Datenverbrauch je Training: ~60 MB, minimale Übertragungsgeschwindigkeit: ~400 KB/s, bzw. ~50 KB/s. Siehe auch unter Punkt 4.5 Technische Anforderungen: https://ecovery.de/gebrauchsanweisung/#elementortoc__heading-anchor-15 oder: https://ecovery.ladesk.com/187661-F%C3%BCr-welche-Ger%C3%A4te-ist-die-ecovery-Therapie-Appverf%C3%BCgbar"
+          "text": "Die Verwendung der eCovery Therapie-App ist ab der Android-Version 8 möglich. Für iPhone oder iPad ist dies mit den aktuellen Versionen (17.0 oder höher) von iOS und iPadOS möglich. Folgende Systemanforderungen werden benötigt: - Display: mind. 1280 x 720 Pixel - RAM: mind. 1 GB - CPU: mind. 1 GHz - Speicher: mind. 200 MB Für das Herunterladen der Trainingsvideos und der Synchronisation der Daten mit der Datenbank ist eine permanente Internetverbindung (mindestens mit 3G-Geschwindigkeit) erforderlich. Wir empfehlen, dass sowohl das Betriebssystem als auch die eCovery Therapie-App mindestens einmal pro Monat auf Updates geprüft wird. Falls ältere oder nicht allgemein gebräuchliche Software genutzt wird, können Leistungen ggf. nur eingeschränkt oder gar nicht genutzt werden."
         },
         {
           "accordion_title": "Weitere Informationen",
@@ -196197,13 +196197,13 @@
           "localization_confidence": "high",
           "main_section": "Beschreibung der DiGA",
           "question_label": "Softwarekompatibilität Android-App",
-          "raw_text": "Die Verwendung der eCovery Therapie-App auf dem Tablet oder Smartphone ist ab der Android-Version 8 möglich.",
+          "raw_text": "Die Verwendung der eCovery Therapie-App ist ab der Android-Version 8 möglich. Das Betriebssystem muss unverändert sein (kein Jail-Break o.ä.).",
           "section_title": "Beschreibung der DiGA",
           "source_area_label": "Beschreibung der DiGA",
           "stable_key": "descriptive-texts|beschreibung-der-diga|beschreibung-der-diga|softwarekompatibilit-t-android-app|questionnaire-softwarekompatibilit-t-android-app",
           "subsection_title": "Softwarekompatibilität Android-App",
           "tab_label": "Beschreibung der DiGA",
-          "text": "Die Verwendung der eCovery Therapie-App auf dem Tablet oder Smartphone ist ab der Android-Version 8 möglich."
+          "text": "Die Verwendung der eCovery Therapie-App ist ab der Android-Version 8 möglich. Das Betriebssystem muss unverändert sein (kein Jail-Break o.ä.)."
         },
         {
           "accordion_title": "Beschreibung der DiGA",
@@ -196213,13 +196213,13 @@
           "localization_confidence": "high",
           "main_section": "Beschreibung der DiGA",
           "question_label": "Softwarekompatibilität iOS-App",
-          "raw_text": "- unverändertes Betriebssystem (kein Jail-Break o.ä.) Die Verwendung der eCovery Therapie-App auf dem Tablet oder Smartphone ist für iPhone oder iPad mit den aktuellen Versionen (15.8 oder höher) von iOS und iPadOS möglich.",
+          "raw_text": "Die Verwendung der eCovery Therapie-App auf dem Tablet oder Smartphone ist für iPhone oder iPad mit den aktuellen Versionen (17.0 oder höher) von iOS und iPadOS möglich. Das Betriebssystem muss unverändert sein (kein Jail-Break o.ä.).",
           "section_title": "Beschreibung der DiGA",
           "source_area_label": "Beschreibung der DiGA",
           "stable_key": "descriptive-texts|beschreibung-der-diga|beschreibung-der-diga|softwarekompatibilit-t-ios-app|questionnaire-softwarekompatibilit-t-ios-app",
           "subsection_title": "Softwarekompatibilität iOS-App",
           "tab_label": "Beschreibung der DiGA",
-          "text": "- unverändertes Betriebssystem (kein Jail-Break o.ä.) Die Verwendung der eCovery Therapie-App auf dem Tablet oder Smartphone ist für iPhone oder iPad mit den aktuellen Versionen (15.8 oder höher) von iOS und iPadOS möglich."
+          "text": "Die Verwendung der eCovery Therapie-App auf dem Tablet oder Smartphone ist für iPhone oder iPad mit den aktuellen Versionen (17.0 oder höher) von iOS und iPadOS möglich. Das Betriebssystem muss unverändert sein (kein Jail-Break o.ä.)."
         },
         {
           "accordion_title": "Beschreibung der DiGA",
@@ -196405,13 +196405,13 @@
           "localization_confidence": "high",
           "main_section": "Beschreibung der DiGA",
           "question_label": "Versionsnummer Android-App",
-          "raw_text": "4.0.*",
+          "raw_text": "4.5.*",
           "section_title": "Beschreibung der DiGA",
           "source_area_label": "Beschreibung der DiGA",
           "stable_key": "descriptive-texts|beschreibung-der-diga|beschreibung-der-diga|versionsnummer-android-app|questionnaire-versionsnummer-android-app",
           "subsection_title": "Versionsnummer Android-App",
           "tab_label": "Beschreibung der DiGA",
-          "text": "4.0.*"
+          "text": "4.5.*"
         },
         {
           "accordion_title": "Beschreibung der DiGA",
@@ -196421,13 +196421,13 @@
           "localization_confidence": "high",
           "main_section": "Beschreibung der DiGA",
           "question_label": "Versionsnummer iOS-App",
-          "raw_text": "4.0.*",
+          "raw_text": "4.5.*",
           "section_title": "Beschreibung der DiGA",
           "source_area_label": "Beschreibung der DiGA",
           "stable_key": "descriptive-texts|beschreibung-der-diga|beschreibung-der-diga|versionsnummer-ios-app|questionnaire-versionsnummer-ios-app",
           "subsection_title": "Versionsnummer iOS-App",
           "tab_label": "Beschreibung der DiGA",
-          "text": "4.0.*"
+          "text": "4.5.*"
         },
         {
           "accordion_title": "Weitere Informationen zur digitalen Gesundheitsanwendung",
@@ -196517,13 +196517,13 @@
           "localization_confidence": "high",
           "main_section": "Beschreibung der DiGA",
           "question_label": "Weitere nicht durch Kontraindikationen abgedeckte Ausschlusskriterien",
-          "raw_text": "Absolute Kontraindikationen, die sich nicht nach ICD-10 kodieren lassen: Hinweis: Nutzerinnen und Nutzer sind von der Nutzung ausgeschlossen, sobald mindestens eines der Kriterien erfüllt ist. - Nutzerinnen und Nutzer unter 18 Jahre. - Nutzerinnen und Nutzer, deren betreffender Teil/Abschnitt des Bewegungsapparates nicht zuhause physiotherapeutisch beübt werden kann. - Nutzerinnen und Nutzer, die nicht gehfähig (trotz Unterarmgehstütze, Gehbank oder Rollator) sind. - Nutzerinnen und Nutzer, die nicht in der Lage sind, sich selbstständig auf den Boden zu begeben und auch allein wieder aufstehen können. - Nutzerinnen und Nutzer, die nicht geschäftsfähig oder in ihrer Geschäftsfähigkeit eingeschränkt sind. - Die App darf nicht von Nutzerinnen und Nutzer verwendet werden, wenn diese unter Alkohol- und/oder Drogeneinfluss stehen und dadurch in ihren kognitiven Fähigkeiten und/oder Bewegungsfähigkeiten eingeschränkt sind. - Die Nutzerinnen und Nutzer müssen eine in der Therapie-App unterstützten Sprachen sicher beherrschen, d.h. dass sie diese verstehen, lesen und schreiben können müssen. Relative Ausschlusskriterien, die sich nach ICD-10 kodieren lassen und im Ermessen des Leistungserbringenden liegen: - D65 Disseminierte intravasale Gerinnung [Defibrinationssyndrom] - D66 Hereditärer Faktor-VIII-Mangel - D67 Hereditärer Faktor-IX-Mangel - D68 Sonstige Koagulopathien - D69 Purpura und sonstige hämorrhagische Diathesen - I20 Angina pectoris - I21 Akuter Myokardinfarkt - I22 Rezidivierender Myokardinfarkt - I23 Bestimmte akute Komplikationen nach akutem Myokardinfarkt - I24 Sonstige akute ischämische Herzkrankheit - I25 Chronische ischämische Herzkrankheit - I50 Herzinsuffizienz - I51 Komplikationen einer Herzkrankheit und ungenau beschriebene Herzkrankheit - Z98.8 Sonstige näher bezeichnete Zustände nach chirurgischen Eingriffen - M81 Osteoporose ohne pathologische Fraktur Relative Ausschlusskriterien, die sich nicht nach ICD-10 kodieren lassen und im Ermessen des Leistungserbringenden liegen: - Verletzungen: Die eCovery Therapie-App darf nicht verwendet werden, wenn Schmerzen auf ein Trauma oder eine andere körperliche Verletzung zurückzuführen sind und nicht medizinisch untersucht wurden. Wurde die Verletzung ärztlich untersucht, so kann eine Ärztin oder ein Arzt die Anwendung der eCovery Therapie-App für unbedenklich halten. Studienspezifische methodische Ausschlusskriterien: - Bandscheibenvorfälle mit Radikulo- oder Myelopathie (ICD-10 M50.- / M51.-) - Fehlhaltungen (Skoliose, ICD-10 M41.- oder sonstige Deformitäten ICD-10 M43.-) - Spondylopathien (ICD-10 M45 - M49) - Trauma (ICD-10 S32.- / S33.-) - Neubildungen (ICD-10 C00 - D48) - Verletzungen der Wirbelsäule ICD-10 T09.-), die nicht ärztlich untersucht wurden und auf die die vorhandenen Rückenschmerzen zurückzuführen sein könnten - Dauer der unspezifischen Kreuzschmerzen von < 6 Wochen - Kein Vorliegen einer schriftlichen Einwilligungserklärung der Prüfungsteilnehmerin bzw. des Prüfungsteilnehmers - Keine Fähigkeit und kein Willen der Teilnehmerin bzw. des Teilnehmers, die Anforderungen der klinischen Prüfung einzuhalten - Kein Zugang zum Internet und Vorhandensein eines mobilen Endgerätes (z.B. Smartphone, Tablet usw.) - Keine Bereitschaft und ausreichende Fähigkeit, die zu installierende eCovery-App während der Prüfungsdauer regelmäßig und vorschriftsmäßig auf dem eigenen mobilen Endgerät zu nutzen - NRS <4 am Tag der Randomisierung - Aktuelle Teilnahme an anderen interventionellen klinischen Prüfungen - Anwendung der eCovery Therapie-App sowie einer anderen digitalen Anwendung zur Behandlung der Rückenschmerzen in den letzten 6 Monaten vor Randomisierung - Operationen an der Wirbelsäule innerhalb der letzten 12 Monate (ICD-10 Z98.-) oder während der Studie geplante Operationen an der Wirbelsäule - Operation am Knie- oder Hüftgelenk bzw. Rücken in den letzten 6 Wochen (Liegt eine Operation weniger lang zurück, muss vor der Benutzung eine Ärztin oder ein Arzt entscheiden",
+          "raw_text": "Absolute Kontraindikationen, die sich nicht nach ICD-10 kodieren lassen: Hinweis: Patientinnen und Patienten sind von der Nutzung ausgeschlossen, sobald mindestens eines der Kriterien erfüllt ist. - Patientinnen und Patienten unter 18 Jahre. - Patientinnen und Patienten, deren betroffene Körperregion nicht zuhause physiotherapeutisch beübt werden kann. - Patientinnen und Patienten, die nicht gehfähig sind (trotz Unterarmgehstütze, Gehbank oder Rollator). - Patientinnen und Patienten, die nicht geschäftsfähig oder in ihrer Geschäftsfähigkeit eingeschränkt sind. - Patientinnen und Patienten, die nicht in der Lage sind, sich selbstständig auf den Boden zu begeben und auch allein wieder aufstehen können. - Patientinnen und Patienten, die nicht sicher im Umgang mit einem der kompatiblen Endgeräte sind. - Patientinnen und Patienten, die unter Alkohol- oder Drogeneinfluss stehen. - Patientinnen und Patienten, die keine der von der Therapie-App unterstützten Sprachen ausreichend verstehen, lesen und schreiben können. Relative Ausschlusskriterien, die sich nach ICD-10 kodieren lassen und im Ermessen des Leistungserbringenden liegen: - D65 Disseminierte intravasale Gerinnung [Defibrinationssyndrom] - D66 Hereditärer Faktor-VIII-Mangel - D67 Hereditärer Faktor-IX-Mangel - D68 Sonstige Koagulopathien - D69 Purpura und sonstige hämorrhagische Diathesen - I20 Angina pectoris - I21 Akuter Myokardinfarkt - I22 Rezidivierender Myokardinfarkt - I23 Bestimmte akute Komplikationen nach akutem Myokardinfarkt - I24 Sonstige akute ischämische Herzkrankheit - I25 Chronische ischämische Herzkrankheit - I50 Herzinsuffizienz - I51 Komplikationen einer Herzkrankheit und ungenau beschriebene Herzkrankheit - Z98.8 Sonstige näher bezeichnete Zustände nach chirurgischen Eingriffen - M81 Osteoporose ohne pathologische Fraktur Relative Ausschlusskriterien, die sich nicht nach ICD-10 kodieren lassen und im Ermessen des Leistungserbringenden liegen: - Verletzungen: Die eCovery Therapie-App darf nicht verwendet werden, wenn Schmerzen auf ein akutes Trauma oder eine andere körperliche Verletzung zurückzuführen sind, die noch nicht ärztlich untersucht oder abgeklärt wurde. Wurde die Verletzung ärztlich untersucht, kann die behandelnde Ärztin oder der behandelnde Arzt die Anwendung der eCovery Therapie-App für unbedenklich halten. Studienspezifische methodische Ausschlusskriterien: - Bandscheibenvorfälle mit Radikulo- oder Myelopathie (ICD-10 M50.- / M51.-) - Fehlhaltungen (Skoliose, ICD-10 M41.- oder sonstige Deformitäten ICD-10 M43.-) - Spondylopathien (ICD-10 M45 - M49) - Trauma (ICD-10 S32.- / S33.-) - Neubildungen (ICD-10 C00 - D48) - Verletzungen der Wirbelsäule ICD-10 T09.-), die nicht ärztlich untersucht wurden und auf die die vorhandenen Rückenschmerzen zurückzuführen sein könnten - Dauer der unspezifischen Kreuzschmerzen von < 6 Wochen - Kein Vorliegen einer schriftlichen Einwilligungserklärung der Prüfungsteilnehmerin bzw. des Prüfungsteilnehmers - Keine Fähigkeit und kein Willen der Teilnehmerin bzw. des Teilnehmers, die Anforderungen der klinischen Prüfung einzuhalten - Kein Zugang zum Internet und Vorhandensein eines mobilen Endgerätes (z.B. Smartphone, Tablet usw.) - Keine Bereitschaft und ausreichende Fähigkeit, die zu installierende eCovery-App während der Prüfungsdauer regelmäßig und vorschriftsmäßig auf dem eigenen mobilen Endgerät zu nutzen - NRS <4 am Tag der Randomisierung - Aktuelle Teilnahme an anderen interventionellen klinischen Prüfungen - Anwendung der eCovery Therapie-App sowie einer anderen digitalen Anwendung zur Behandlung der Rückenschmerzen in den letzten 6 Monaten vor Randomisierung - Operationen an der Wirbelsäule innerhalb der letzten 12 Monate (ICD-10 Z98.-) oder während der Studie geplante Operationen an der Wirbelsäule - Operation am Knie- oder Hüftgelenk bzw. Rücken in den letzten 6 Wochen (Liegt eine Operation weniger lang zurück, muss vor der Benutzung eine Ärztin oder ein Arzt entscheiden",
           "section_title": "Beschreibung der DiGA",
           "source_area_label": "Beschreibung der DiGA",
           "stable_key": "descriptive-texts|beschreibung-der-diga|beschreibung-der-diga|weitere-nicht-durch-kontraindikationen-abgedeckte-ausschlusskriterien|questionnaire-weitere-nicht-durch-kontraindikationen-abgedeckte-ausschlusskriterien",
           "subsection_title": "Weitere nicht durch Kontraindikationen abgedeckte Ausschlusskriterien",
           "tab_label": "Beschreibung der DiGA",
-          "text": "Absolute Kontraindikationen, die sich nicht nach ICD-10 kodieren lassen: Hinweis: Nutzerinnen und Nutzer sind von der Nutzung ausgeschlossen, sobald mindestens eines der Kriterien erfüllt ist. - Nutzerinnen und Nutzer unter 18 Jahre. - Nutzerinnen und Nutzer, deren betreffender Teil/Abschnitt des Bewegungsapparates nicht zuhause physiotherapeutisch beübt werden kann. - Nutzerinnen und Nutzer, die nicht gehfähig (trotz Unterarmgehstütze, Gehbank oder Rollator) sind. - Nutzerinnen und Nutzer, die nicht in der Lage sind, sich selbstständig auf den Boden zu begeben und auch allein wieder aufstehen können. - Nutzerinnen und Nutzer, die nicht geschäftsfähig oder in ihrer Geschäftsfähigkeit eingeschränkt sind. - Die App darf nicht von Nutzerinnen und Nutzer verwendet werden, wenn diese unter Alkohol- und/oder Drogeneinfluss stehen und dadurch in ihren kognitiven Fähigkeiten und/oder Bewegungsfähigkeiten eingeschränkt sind. - Die Nutzerinnen und Nutzer müssen eine in der Therapie-App unterstützten Sprachen sicher beherrschen, d.h. dass sie diese verstehen, lesen und schreiben können müssen. Relative Ausschlusskriterien, die sich nach ICD-10 kodieren lassen und im Ermessen des Leistungserbringenden liegen: - D65 Disseminierte intravasale Gerinnung [Defibrinationssyndrom] - D66 Hereditärer Faktor-VIII-Mangel - D67 Hereditärer Faktor-IX-Mangel - D68 Sonstige Koagulopathien - D69 Purpura und sonstige hämorrhagische Diathesen - I20 Angina pectoris - I21 Akuter Myokardinfarkt - I22 Rezidivierender Myokardinfarkt - I23 Bestimmte akute Komplikationen nach akutem Myokardinfarkt - I24 Sonstige akute ischämische Herzkrankheit - I25 Chronische ischämische Herzkrankheit - I50 Herzinsuffizienz - I51 Komplikationen einer Herzkrankheit und ungenau beschriebene Herzkrankheit - Z98.8 Sonstige näher bezeichnete Zustände nach chirurgischen Eingriffen - M81 Osteoporose ohne pathologische Fraktur Relative Ausschlusskriterien, die sich nicht nach ICD-10 kodieren lassen und im Ermessen des Leistungserbringenden liegen: - Verletzungen: Die eCovery Therapie-App darf nicht verwendet werden, wenn Schmerzen auf ein Trauma oder eine andere körperliche Verletzung zurückzuführen sind und nicht medizinisch untersucht wurden. Wurde die Verletzung ärztlich untersucht, so kann eine Ärztin oder ein Arzt die Anwendung der eCovery Therapie-App für unbedenklich halten. Studienspezifische methodische Ausschlusskriterien: - Bandscheibenvorfälle mit Radikulo- oder Myelopathie (ICD-10 M50.- / M51.-) - Fehlhaltungen (Skoliose, ICD-10 M41.- oder sonstige Deformitäten ICD-10 M43.-) - Spondylopathien (ICD-10 M45 - M49) - Trauma (ICD-10 S32.- / S33.-) - Neubildungen (ICD-10 C00 - D48) - Verletzungen der Wirbelsäule ICD-10 T09.-), die nicht ärztlich untersucht wurden und auf die die vorhandenen Rückenschmerzen zurückzuführen sein könnten - Dauer der unspezifischen Kreuzschmerzen von < 6 Wochen - Kein Vorliegen einer schriftlichen Einwilligungserklärung der Prüfungsteilnehmerin bzw. des Prüfungsteilnehmers - Keine Fähigkeit und kein Willen der Teilnehmerin bzw. des Teilnehmers, die Anforderungen der klinischen Prüfung einzuhalten - Kein Zugang zum Internet und Vorhandensein eines mobilen Endgerätes (z.B. Smartphone, Tablet usw.) - Keine Bereitschaft und ausreichende Fähigkeit, die zu installierende eCovery-App während der Prüfungsdauer regelmäßig und vorschriftsmäßig auf dem eigenen mobilen Endgerät zu nutzen - NRS <4 am Tag der Randomisierung - Aktuelle Teilnahme an anderen interventionellen klinischen Prüfungen - Anwendung der eCovery Therapie-App sowie einer anderen digitalen Anwendung zur Behandlung der Rückenschmerzen in den letzten 6 Monaten vor Randomisierung - Operationen an der Wirbelsäule innerhalb der letzten 12 Monate (ICD-10 Z98.-) oder während der Studie geplante Operationen an der Wirbelsäule - Operation am Knie- oder Hüftgelenk bzw. Rücken in den letzten 6 Wochen (Liegt eine Operation weniger lang zurück, muss vor der Benutzung eine Ärztin oder ein Arzt entscheiden"
+          "text": "Absolute Kontraindikationen, die sich nicht nach ICD-10 kodieren lassen: Hinweis: Patientinnen und Patienten sind von der Nutzung ausgeschlossen, sobald mindestens eines der Kriterien erfüllt ist. - Patientinnen und Patienten unter 18 Jahre. - Patientinnen und Patienten, deren betroffene Körperregion nicht zuhause physiotherapeutisch beübt werden kann. - Patientinnen und Patienten, die nicht gehfähig sind (trotz Unterarmgehstütze, Gehbank oder Rollator). - Patientinnen und Patienten, die nicht geschäftsfähig oder in ihrer Geschäftsfähigkeit eingeschränkt sind. - Patientinnen und Patienten, die nicht in der Lage sind, sich selbstständig auf den Boden zu begeben und auch allein wieder aufstehen können. - Patientinnen und Patienten, die nicht sicher im Umgang mit einem der kompatiblen Endgeräte sind. - Patientinnen und Patienten, die unter Alkohol- oder Drogeneinfluss stehen. - Patientinnen und Patienten, die keine der von der Therapie-App unterstützten Sprachen ausreichend verstehen, lesen und schreiben können. Relative Ausschlusskriterien, die sich nach ICD-10 kodieren lassen und im Ermessen des Leistungserbringenden liegen: - D65 Disseminierte intravasale Gerinnung [Defibrinationssyndrom] - D66 Hereditärer Faktor-VIII-Mangel - D67 Hereditärer Faktor-IX-Mangel - D68 Sonstige Koagulopathien - D69 Purpura und sonstige hämorrhagische Diathesen - I20 Angina pectoris - I21 Akuter Myokardinfarkt - I22 Rezidivierender Myokardinfarkt - I23 Bestimmte akute Komplikationen nach akutem Myokardinfarkt - I24 Sonstige akute ischämische Herzkrankheit - I25 Chronische ischämische Herzkrankheit - I50 Herzinsuffizienz - I51 Komplikationen einer Herzkrankheit und ungenau beschriebene Herzkrankheit - Z98.8 Sonstige näher bezeichnete Zustände nach chirurgischen Eingriffen - M81 Osteoporose ohne pathologische Fraktur Relative Ausschlusskriterien, die sich nicht nach ICD-10 kodieren lassen und im Ermessen des Leistungserbringenden liegen: - Verletzungen: Die eCovery Therapie-App darf nicht verwendet werden, wenn Schmerzen auf ein akutes Trauma oder eine andere körperliche Verletzung zurückzuführen sind, die noch nicht ärztlich untersucht oder abgeklärt wurde. Wurde die Verletzung ärztlich untersucht, kann die behandelnde Ärztin oder der behandelnde Arzt die Anwendung der eCovery Therapie-App für unbedenklich halten. Studienspezifische methodische Ausschlusskriterien: - Bandscheibenvorfälle mit Radikulo- oder Myelopathie (ICD-10 M50.- / M51.-) - Fehlhaltungen (Skoliose, ICD-10 M41.- oder sonstige Deformitäten ICD-10 M43.-) - Spondylopathien (ICD-10 M45 - M49) - Trauma (ICD-10 S32.- / S33.-) - Neubildungen (ICD-10 C00 - D48) - Verletzungen der Wirbelsäule ICD-10 T09.-), die nicht ärztlich untersucht wurden und auf die die vorhandenen Rückenschmerzen zurückzuführen sein könnten - Dauer der unspezifischen Kreuzschmerzen von < 6 Wochen - Kein Vorliegen einer schriftlichen Einwilligungserklärung der Prüfungsteilnehmerin bzw. des Prüfungsteilnehmers - Keine Fähigkeit und kein Willen der Teilnehmerin bzw. des Teilnehmers, die Anforderungen der klinischen Prüfung einzuhalten - Kein Zugang zum Internet und Vorhandensein eines mobilen Endgerätes (z.B. Smartphone, Tablet usw.) - Keine Bereitschaft und ausreichende Fähigkeit, die zu installierende eCovery-App während der Prüfungsdauer regelmäßig und vorschriftsmäßig auf dem eigenen mobilen Endgerät zu nutzen - NRS <4 am Tag der Randomisierung - Aktuelle Teilnahme an anderen interventionellen klinischen Prüfungen - Anwendung der eCovery Therapie-App sowie einer anderen digitalen Anwendung zur Behandlung der Rückenschmerzen in den letzten 6 Monaten vor Randomisierung - Operationen an der Wirbelsäule innerhalb der letzten 12 Monate (ICD-10 Z98.-) oder während der Studie geplante Operationen an der Wirbelsäule - Operation am Knie- oder Hüftgelenk bzw. Rücken in den letzten 6 Wochen (Liegt eine Operation weniger lang zurück, muss vor der Benutzung eine Ärztin oder ein Arzt entscheiden"
         },
         {
           "accordion_title": "Beschreibung der DiGA",
@@ -206288,6 +206288,50 @@
       "pricing_information": [
         {
           "effective_period": {
+            "end": "2024-12-29",
+            "start": "2023-12-30"
+          },
+          "price_components": [
+            {
+              "extension": [
+                {
+                  "extension": [
+                    {
+                      "url": "required",
+                      "valueBoolean": false
+                    }
+                  ],
+                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
+                }
+              ],
+              "priceComponent": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": 593.81
+                  },
+                  "code": {
+                    "coding": [
+                      {
+                        "code": "publisher-price",
+                        "display": "Herstellerpreis",
+                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
+                      }
+                    ]
+                  },
+                  "type": "informational"
+                }
+              ]
+            }
+          ],
+          "text": [
+            "EUR",
+            "Herstellerpreis"
+          ],
+          "title": "actensio 001"
+        },
+        {
+          "effective_period": {
             "end": "2025-10-01",
             "start": "2024-12-30"
           },
@@ -206345,50 +206389,6 @@
             "Herstellerpreis"
           ],
           "title": "actensio 001"
-        },
-        {
-          "effective_period": {
-            "end": "2024-12-29",
-            "start": "2023-12-30"
-          },
-          "price_components": [
-            {
-              "extension": [
-                {
-                  "extension": [
-                    {
-                      "url": "required",
-                      "valueBoolean": false
-                    }
-                  ],
-                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
-                }
-              ],
-              "priceComponent": [
-                {
-                  "amount": {
-                    "currency": "EUR",
-                    "value": 593.81
-                  },
-                  "code": {
-                    "coding": [
-                      {
-                        "code": "publisher-price",
-                        "display": "Herstellerpreis",
-                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
-                      }
-                    ]
-                  },
-                  "type": "informational"
-                }
-              ]
-            }
-          ],
-          "text": [
-            "EUR",
-            "Herstellerpreis"
-          ],
-          "title": "actensio 001"
         }
       ],
       "raw_public_fhir": {
@@ -206398,8 +206398,8 @@
           "327"
         ],
         "prescription_unit_ids": [
-          "329",
-          "328"
+          "328",
+          "329"
         ]
       },
       "source_update_notice": {
@@ -212403,6 +212403,50 @@
       "pricing_information": [
         {
           "effective_period": {
+            "end": "2025-09-30",
+            "start": "2025-07-09"
+          },
+          "price_components": [
+            {
+              "extension": [
+                {
+                  "extension": [
+                    {
+                      "url": "required",
+                      "valueBoolean": false
+                    }
+                  ],
+                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
+                }
+              ],
+              "priceComponent": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": 479.7
+                  },
+                  "code": {
+                    "coding": [
+                      {
+                        "code": "publisher-price",
+                        "display": "Herstellerpreis",
+                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
+                      }
+                    ]
+                  },
+                  "type": "informational"
+                }
+              ]
+            }
+          ],
+          "text": [
+            "EUR",
+            "Herstellerpreis"
+          ],
+          "title": "ORIKO 001"
+        },
+        {
+          "effective_period": {
             "end": "2026-03-29",
             "start": "2025-10-01"
           },
@@ -212446,50 +212490,6 @@
                       {
                         "code": "maximum-amount",
                         "display": "Vergütungs- / Höchstbetrag",
-                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
-                      }
-                    ]
-                  },
-                  "type": "informational"
-                }
-              ]
-            }
-          ],
-          "text": [
-            "EUR",
-            "Herstellerpreis"
-          ],
-          "title": "ORIKO 001"
-        },
-        {
-          "effective_period": {
-            "end": "2025-09-30",
-            "start": "2025-07-09"
-          },
-          "price_components": [
-            {
-              "extension": [
-                {
-                  "extension": [
-                    {
-                      "url": "required",
-                      "valueBoolean": false
-                    }
-                  ],
-                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
-                }
-              ],
-              "priceComponent": [
-                {
-                  "amount": {
-                    "currency": "EUR",
-                    "value": 479.7
-                  },
-                  "code": {
-                    "coding": [
-                      {
-                        "code": "publisher-price",
-                        "display": "Herstellerpreis",
                         "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
                       }
                     ]
@@ -212572,8 +212572,8 @@
           "419"
         ],
         "prescription_unit_ids": [
-          "421",
           "420",
+          "421",
           "853"
         ]
       },
@@ -219930,8 +219930,8 @@
       "pricing_information": [
         {
           "effective_period": {
-            "end": "2026-04-06",
-            "start": "2025-12-23"
+            "end": "2025-12-22",
+            "start": "2025-08-06"
           },
           "price_components": [
             {
@@ -219950,7 +219950,7 @@
                 {
                   "amount": {
                     "currency": "EUR",
-                    "value": 551.7
+                    "value": 599.4
                   },
                   "code": {
                     "coding": [
@@ -219974,8 +219974,8 @@
         },
         {
           "effective_period": {
-            "end": "2025-12-22",
-            "start": "2025-08-06"
+            "end": "2026-04-06",
+            "start": "2025-12-23"
           },
           "price_components": [
             {
@@ -219994,7 +219994,7 @@
                 {
                   "amount": {
                     "currency": "EUR",
-                    "value": 599.4
+                    "value": 551.7
                   },
                   "code": {
                     "coding": [
@@ -220127,8 +220127,8 @@
           "413"
         ],
         "prescription_unit_ids": [
-          "658",
           "414",
+          "658",
           "854",
           "1052"
         ]
@@ -222374,6 +222374,51 @@
       "pricing_information": [
         {
           "effective_period": {
+            "end": "2026-10-26",
+            "start": "2025-10-27"
+          },
+          "price_components": [
+            {
+              "extension": [
+                {
+                  "extension": [
+                    {
+                      "url": "required",
+                      "valueBoolean": false
+                    }
+                  ],
+                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
+                }
+              ],
+              "priceComponent": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": 681.3
+                  },
+                  "code": {
+                    "coding": [
+                      {
+                        "code": "publisher-price",
+                        "display": "Herstellerpreis",
+                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
+                      }
+                    ]
+                  },
+                  "type": "informational"
+                }
+              ]
+            }
+          ],
+          "text": [
+            "Absolute Kontraindikationen, die sich nicht nach ICD-10 kodieren lassen: Trifft nicht zu. Relative Ausschlusskriterien, die sich nach ICD-10 kodieren lassen und im Ermessen des Leistungserbringenden liegen: N39.0: Harnwegsinfektion, Lokalisation nicht näher bezeichnet N21.0: Stein in der Harnblase R31: Nicht näher bezeichnete Hämaturie C67: Bösartige Neubildung der Harnblase Relative Ausschlusskriterien, die sich nicht nach ICD-10 kodieren lassen und im Ermessen des Leistungserbringenden liegen: - Unfähigkeit physisch am Therapieprogramm teilzunehmen - Aktive Schwangerschaft - Botulinumtoxin-Behandlung der Harnblase in den letzten 6 Monaten Studienspezifische methodische Ausschlusskriterien: - Generell Patientinnen, die nicht fähig sind, die Einverständniserklärung zu verstehen und selbstständig zu unterschreiben - Neu begonnene medikamentöse oder physikalische Therapie der Miktionssymptome (Anticholinergika, Beta-3 Rezeptoragonisten, Phytopharmaka, Biofeedback, EMS) in den letzten 4 Wochen - Schwere psychiatrische Störungen, die die Nutzung der App verunmöglichen - Neurologische Erkrankungen, die den Harntrakt betreffen - Tumor- und Inkontinenzoperationen im kleinen Becken - Adipositas per magna (BMI >35) - Rezidivierende Harnwegsinfektionen N39.0 (mindestens 2 innerhalb von 6 Monaten oder 3 Infektionen innerhalb eines Jahres) - Teilnahme der Patientin an einer anderen klinischen Prüfung innerhalb der letzten 4 Wochen vor dem Einschluss - Sucht- oder sonstige Erkrankungen, die es der Betreffenden nicht erlauben, Wesen und Tragweite sowie mögliche Folgen der klinischen Prüfung abzuschätzen",
+            "EUR",
+            "Herstellerpreis"
+          ],
+          "title": "Kranus Mictera 001"
+        },
+        {
+          "effective_period": {
             "start": "2026-10-27"
           },
           "price_components": [
@@ -222431,51 +222476,6 @@
             "Herstellerpreis"
           ],
           "title": "Kranus Mictera 001"
-        },
-        {
-          "effective_period": {
-            "end": "2026-10-26",
-            "start": "2025-10-27"
-          },
-          "price_components": [
-            {
-              "extension": [
-                {
-                  "extension": [
-                    {
-                      "url": "required",
-                      "valueBoolean": false
-                    }
-                  ],
-                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
-                }
-              ],
-              "priceComponent": [
-                {
-                  "amount": {
-                    "currency": "EUR",
-                    "value": 681.3
-                  },
-                  "code": {
-                    "coding": [
-                      {
-                        "code": "publisher-price",
-                        "display": "Herstellerpreis",
-                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
-                      }
-                    ]
-                  },
-                  "type": "informational"
-                }
-              ]
-            }
-          ],
-          "text": [
-            "Absolute Kontraindikationen, die sich nicht nach ICD-10 kodieren lassen: Trifft nicht zu. Relative Ausschlusskriterien, die sich nach ICD-10 kodieren lassen und im Ermessen des Leistungserbringenden liegen: N39.0: Harnwegsinfektion, Lokalisation nicht näher bezeichnet N21.0: Stein in der Harnblase R31: Nicht näher bezeichnete Hämaturie C67: Bösartige Neubildung der Harnblase Relative Ausschlusskriterien, die sich nicht nach ICD-10 kodieren lassen und im Ermessen des Leistungserbringenden liegen: - Unfähigkeit physisch am Therapieprogramm teilzunehmen - Aktive Schwangerschaft - Botulinumtoxin-Behandlung der Harnblase in den letzten 6 Monaten Studienspezifische methodische Ausschlusskriterien: - Generell Patientinnen, die nicht fähig sind, die Einverständniserklärung zu verstehen und selbstständig zu unterschreiben - Neu begonnene medikamentöse oder physikalische Therapie der Miktionssymptome (Anticholinergika, Beta-3 Rezeptoragonisten, Phytopharmaka, Biofeedback, EMS) in den letzten 4 Wochen - Schwere psychiatrische Störungen, die die Nutzung der App verunmöglichen - Neurologische Erkrankungen, die den Harntrakt betreffen - Tumor- und Inkontinenzoperationen im kleinen Becken - Adipositas per magna (BMI >35) - Rezidivierende Harnwegsinfektionen N39.0 (mindestens 2 innerhalb von 6 Monaten oder 3 Infektionen innerhalb eines Jahres) - Teilnahme der Patientin an einer anderen klinischen Prüfung innerhalb der letzten 4 Wochen vor dem Einschluss - Sucht- oder sonstige Erkrankungen, die es der Betreffenden nicht erlauben, Wesen und Tragweite sowie mögliche Folgen der klinischen Prüfung abzuschätzen",
-            "EUR",
-            "Herstellerpreis"
-          ],
-          "title": "Kranus Mictera 001"
         }
       ],
       "raw_public_fhir": {
@@ -222485,8 +222485,8 @@
           "560"
         ],
         "prescription_unit_ids": [
-          "1202",
-          "561"
+          "561",
+          "1202"
         ]
       },
       "source_update_notice": {
