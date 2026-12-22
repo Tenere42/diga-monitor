@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-22T12:20:53.691646+00:00",
+  "created_at": "2026-12-22T20:07:37.625440+00:00",
   "directory_metrics": {
     "active_count": 62,
-    "calculated_at": "2026-12-22T12:20:53.691646+00:00",
+    "calculated_at": "2026-12-22T20:07:37.625440+00:00",
     "source": "snapshot_entries.status",
     "status_counts": {
       "permanent": 50,
@@ -16175,49 +16175,6 @@
         },
         {
           "effective_period": {
-            "start": "2021-09-25"
-          },
-          "price_components": [
-            {
-              "extension": [
-                {
-                  "extension": [
-                    {
-                      "url": "required",
-                      "valueBoolean": false
-                    }
-                  ],
-                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
-                }
-              ],
-              "priceComponent": [
-                {
-                  "amount": {
-                    "currency": "EUR",
-                    "value": 189
-                  },
-                  "code": {
-                    "coding": [
-                      {
-                        "code": "publisher-price",
-                        "display": "Herstellerpreis",
-                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
-                      }
-                    ]
-                  },
-                  "type": "informational"
-                }
-              ]
-            }
-          ],
-          "text": [
-            "EUR",
-            "Herstellerpreis"
-          ],
-          "title": "Kalmeda 001"
-        },
-        {
-          "effective_period": {
             "start": "2027-01-01"
           },
           "price_components": [
@@ -16274,6 +16231,50 @@
             "Herstellerpreis"
           ],
           "title": "Kalmeda 001"
+        },
+        {
+          "effective_period": {
+            "end": "2026-12-31",
+            "start": "2021-09-25"
+          },
+          "price_components": [
+            {
+              "extension": [
+                {
+                  "extension": [
+                    {
+                      "url": "required",
+                      "valueBoolean": false
+                    }
+                  ],
+                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
+                }
+              ],
+              "priceComponent": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": 189
+                  },
+                  "code": {
+                    "coding": [
+                      {
+                        "code": "publisher-price",
+                        "display": "Herstellerpreis",
+                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
+                      }
+                    ]
+                  },
+                  "type": "informational"
+                }
+              ]
+            }
+          ],
+          "text": [
+            "EUR",
+            "Herstellerpreis"
+          ],
+          "title": "Kalmeda 001"
         }
       ],
       "raw_public_fhir": {
@@ -16285,12 +16286,16 @@
         "prescription_unit_ids": [
           "4",
           "5",
-          "6",
-          "1352"
+          "1352",
+          "6"
         ]
       },
       "source_update_notice": {
         "checked_sources": [
+          {
+            "last_updated": "2026-12-22T16:41:29.326+01:00",
+            "source": "prescription_unit.6"
+          },
           {
             "last_updated": "2026-12-18T09:40:48.325+01:00",
             "source": "prescription_unit.1352"
@@ -16298,10 +16303,6 @@
           {
             "last_updated": "2026-10-19T11:19:23.391+02:00",
             "source": "questionnaire_response.9"
-          },
-          {
-            "last_updated": "2026-10-19T11:19:22.031+02:00",
-            "source": "prescription_unit.6"
           },
           {
             "last_updated": "2026-10-19T11:19:22.016+02:00",
@@ -16329,8 +16330,8 @@
           }
         ],
         "data_notice": "Wiedergabe der vom Hersteller übermittelten Angaben",
-        "last_updated_at": "2026-12-18T09:40:48.325+01:00",
-        "notice_text": "Zuletzt aktualisiert am 18.12.2026 um 08:40"
+        "last_updated_at": "2026-12-22T16:41:29.326+01:00",
+        "notice_text": "Zuletzt aktualisiert am 22.12.2026 um 15:41"
       },
       "status": "permanent",
       "status_confidence": "high",
