@@ -12,6 +12,23 @@ SUBJECTS = ("STATUS", "PREIS", "EVIDENZ", "ANWENDUNG", "TECHNIK", "DATENSCHUTZ",
 def normalized(value: Any) -> str:
     return re.sub(r"[\W_]+", "", str(value or "").casefold())
 
+def redundant_price_period_update(event: dict) -> bool:
+    # Use structured trigger values even when the visible diff is textual.
+    field = str(event.get("original_changed_field") or event.get("changed_field") or event.get("field_name") or "")
+    kind = event.get("original_change_type") or event.get("change_type")
+    if kind != "price_change" and not field.startswith("pricing_information"):
+        return False
+    before = event.get("trigger_previous_value", event.get("previous_value", event.get("before_value")))
+    after = event.get("trigger_new_value", event.get("new_value", event.get("after_value")))
+    if not isinstance(before, (list, dict)) or not isinstance(after, (list, dict)):
+        return False
+    from src.change_events import extract_price_periods, has_semantic_price_change
+    periods = extract_price_periods(before) + extract_price_periods(after)
+    if not periods or not all(p.get("amount_number") and p.get("currency") and p.get("start") for p in periods):
+        return False
+    return not has_semantic_price_change(before, after)
+
+
 def needs_review(event: dict) -> bool:
     """Unexplained source changes remain auditable, but never become public alerts."""
     field = str(event.get("original_changed_field") or event.get("changed_field") or event.get("field_name") or "")
@@ -30,7 +47,7 @@ def is_public(event: dict) -> bool:
     identity = str(event.get("diga_id") or "").strip()
     name = str(event.get("diga_name") or "").strip()
     sentinels = {"directory", "digaverzeichnis", "unknown", "unbekanntediga", "unnamedentry"}
-    return bool(not needs_review(event) and normalized(identity) and normalized(name) and normalized(identity) not in sentinels
+    return bool(not redundant_price_period_update(event) and not needs_review(event) and normalized(identity) and normalized(name) and normalized(identity) not in sentinels
                 and normalized(name) not in sentinels
                 and event.get("change_type") in CATEGORIES
                 and not event.get("directory_metric"))

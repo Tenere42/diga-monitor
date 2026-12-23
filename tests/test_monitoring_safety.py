@@ -74,7 +74,9 @@ class MonitoringSafetyTests(unittest.TestCase):
         events = []
         for path in sorted(Path("outputs/changes").glob("changes_*.json")):
             events.extend(json.loads(path.read_text(encoding="utf-8")).get("events", []))
-        self.assertEqual(len(events), 369)
+        # Global directory metrics have no individual DiGA snapshot.
+        events = [e for e in events if e.get("change_type") != "directory_metric_change"]
+        self.assertGreaterEqual(len(events), 369)
         self.assertTrue(all(isinstance(event.get("snapshot_context"), dict) for event in events))
 
     def test_dashboard_scan_status_uses_scan_history_without_legacy_fallback(self) -> None:

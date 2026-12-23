@@ -20,6 +20,9 @@ EXPECTED_PATH = Path("data/audit/historical_dashboard_expected.json")
 def events_from_repository() -> list[dict]:
     events = []
     for path in sorted(Path("outputs/changes").glob("changes_*.json")):
+        # Only the files present when the frozen legacy projection was captured.
+        if path.name > "changes_20260824T0754472624370000.json":
+            continue
         events.extend(json.loads(path.read_text(encoding="utf-8")).get("events", []))
     return events
 

@@ -84,13 +84,15 @@ class PublicTaxonomyTests(unittest.TestCase):
     def test_current_corpus_public_groups_preserve_order_and_details(self):
         rows=app.load_change_events(app.DEFAULT_CHANGES_DIR)
         real=[e for e in rows if app.is_real_change_event(e)]
-        baseline=app.group_events_by_diga(real)
-        expected=[g for g in baseline if all(is_public(e) for e in g['events'])]
+        # A private adjustment must not hide public siblings on the same day.
+        expected=app.group_events_by_diga([e for e in real if is_public(e)
+                                           and app.event_date(e) >= app.TRACKING_START_DATE])
         actual=app.homepage_event_groups(real)
         self.assertEqual(actual,expected)
-        self.assertEqual(len(actual),23)
-        self.assertEqual(sum(len(g['events']) for g in actual),169)
-        self.assertEqual(app.recent_adjustment_count(actual,date(2026,9,16)),13)
+        historical=[g for g in actual if g["date"] <= date(2026,9,16)]
+        self.assertEqual(len(historical),25)
+        self.assertEqual(sum(len(g['events']) for g in historical),169)
+        self.assertEqual(app.recent_adjustment_count(actual,date(2026,9,16)),15)
         items=app.homepage_change_items(actual)
         self.assertEqual(len(items),5)
         self.assertTrue(all(i['name'] not in ('DiGA-Verzeichnis','DiGA Verzeichnis') for i in items))
@@ -105,6 +107,12 @@ class PublicTaxonomyTests(unittest.TestCase):
 
 class PublicViewTests(unittest.TestCase):
     def test_filters_search_and_directory_exclusion(self):
+        # Anchor the rolling window to the archived September examples.
+        original = app.filter_recent_events
+        clock = patch.object(app, "filter_recent_events",
+                             side_effect=lambda rows, days, today: original(rows, days, date(2026, 9, 16)))
+        clock.start()
+        self.addCleanup(clock.stop)
         at=test_homepage.HomepageRouteTests().run_view('changes')
         markup=' '.join(m.value for m in at.markdown if not m.value.startswith('<style>'))
         self.assertNotIn('### DiGA-Verzeichnis',markup)

@@ -81,7 +81,7 @@ class AlertHtmlBodyTests(unittest.TestCase):
         # server-side from the confirmed list. This asserts that nothing
         # resembling a recipient email is ever interpolated into the body.
         body = build_alert_html_body([real_change_event()], "https://www.diga-tracker.de", ENVIRONMENT['DIGA_TRACKER_IMPRESSUM_URL'])
-        self.assertNotIn("@", body.replace("diga-tracker.de", ""))
+        self.assertNotIn("@", body.replace("mailto:hello@diga-tracker.de", ""))
 
 
 class DispatchSubscriberAlertsTests(unittest.TestCase):
