@@ -104,3 +104,38 @@ class DirectDetailTests(unittest.TestCase):
         self.assertEqual(app.change_group_anchor(renamed),identifier)
         other_day={**group,'date':'2000-01-01'}
         self.assertNotEqual(app.change_group_anchor(other_day),identifier)
+
+
+class CorrectionTests(unittest.TestCase):
+    detail = "change-ec83d844a6865434"
+
+    def test_original_alert(self):
+        at = DirectDetailTests().run_detail(self.detail)
+        markup = " ".join(m.value for m in at.markdown)
+        for phrase in ("Kalmeda", "KORRIGIERT", "Keine tatsächliche Preisänderung"):
+            self.assertIn(phrase, markup)
+        with patch.object(app, "st") as ui:
+            app.render_change_detail([], self.detail)
+            ui.write.assert_called_once()
+            ui.info.assert_not_called()
+
+    def test_mixed_group(self):
+        from datetime import date
+        from src.change_links import change_url
+        events = {change_url(e): e for e in app.load_change_events(app.DEFAULT_CHANGES_DIR)
+                  if e.get("diga_name") == "Kalmeda"}
+        base = "https://www.diga-tracker.de/?view=changes&detail="
+        false = events[base + self.detail]
+        earlier = events[base + "change-07455ab99cf10bad"]
+        self.assertTrue(app.is_public(earlier))
+        genuine = dict(earlier, detected_at=false["detected_at"])
+        self.assertFalse(app.is_public(false))
+        self.assertEqual(app.homepage_event_groups([false]), [])
+        groups = app.homepage_event_groups([false, genuine])
+        self.assertEqual([g["events"] for g in groups], [[genuine]])
+        self.assertEqual(app.recent_adjustment_count(
+            [{"events": [false, genuine]}], date(2026, 12, 22)), 1)
+        with patch.object(app, "st") as ui, patch.object(app, "render_public_details") as render:
+            app.render_change_detail([false, genuine], self.detail)
+            render.assert_called_once_with(genuine)
+            ui.write.assert_called_once()

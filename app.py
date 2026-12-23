@@ -201,11 +201,44 @@ def render_changes_view(real_events: list[dict[str, Any]], scan_history: list[di
     render_newsletter_signup_section()
 
 
+# Explicitly approved corrections to previously communicated daily groups.
+# Never expose arbitrary suppressed or internal events through direct links.
+PUBLIC_CORRECTIONS = {
+    "change-ec83d844a6865434": (
+        "Kalmeda", "22.12.2026",
+        "23.12.2026",
+        "Keine tatsächliche Preisänderung",
+        "Die am 22.12.2026 gemeldete Änderung betrifft ausschließlich eine "
+        "redaktionelle Ergänzung des Gültigkeitszeitraums im BfArM DiGA-Verzeichnis. "
+        "Die Preise sowie der bereits bekannte Zeitpunkt der Preiserhöhung bleiben "
+        "unverändert. Wir haben unsere Erkennungslogik entsprechend angepasst und "
+        "bitten, die irrtümliche Benachrichtigung zu entschuldigen.",
+    ),
+}
+
+
+def render_correction_notice(correction) -> None:
+    _, _, corrected_at, heading, explanation = correction
+    st.markdown('<div class="diga-pills"><span class="diga-pill">KORRIGIERT</span></div>',
+                unsafe_allow_html=True)
+    st.caption(f"Korrigiert am {corrected_at}")
+    st.markdown(f"**{heading}**")
+    st.write(explanation)
+
+
 def render_change_detail(real_events: list[dict[str, Any]], detail_id: str) -> None:
     """Resolve against complete public daily groups, independently of filter state."""
     st.title("Änderungen")
     matches = [group for group in homepage_event_groups(real_events)
                if change_group_anchor(group) == detail_id]
+    correction = PUBLIC_CORRECTIONS.get(detail_id)
+    if not matches and correction:
+        name, original_date = correction[:2]
+        st.markdown('<a class="diga-button" href="?view=changes" target="_self">← Alle Änderungen</a>', unsafe_allow_html=True)
+        st.markdown(f'## {html.escape(name)}')
+        st.caption(f"Ursprüngliche Meldung: {original_date}")
+        render_correction_notice(correction)
+        return
     if len(matches) != 1:
         st.info("Diese Änderung konnte nicht gefunden werden.")
         st.markdown('<a class="diga-button" href="?view=changes" target="_self">Alle Änderungen ansehen</a>', unsafe_allow_html=True)
@@ -216,6 +249,8 @@ def render_change_detail(real_events: list[dict[str, Any]], detail_id: str) -> N
     badges = ''.join(f'<span class="diga-pill">{label}</span>' for label in public_labels(group['events']))
     st.markdown(f'<div class="diga-pills">{badges}</div>', unsafe_allow_html=True)
     st.caption(format_datetime(group['detected_at']).replace(' ', ', ', 1) + ' Uhr')
+    if correction:
+        render_correction_notice(correction)
     for event in sorted(group['events'], key=detail_event_priority):
         render_public_details(event)
     bfarm_url = detail_bfarm_url(group)

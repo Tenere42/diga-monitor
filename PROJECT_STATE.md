@@ -1,3 +1,7 @@
+## Alert corrections — PR #27
+
+- Kalmeda change-ec83d844a6865434 resolves independently of archived events. Only public adjustments reach lists, KPIs and detail rows. Regression coverage includes a mixed day and the original alert URL.
+
 ## Price periods — PR #26, 2026-12-23
 
 - A unique same-currency successor implies a closing date one day earlier. Event creation, dashboard and mail eligibility suppress equivalent closures. Archived Kalmeda data remains intact.
