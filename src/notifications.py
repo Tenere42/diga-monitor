@@ -13,6 +13,7 @@ from urllib.request import Request, urlopen
 
 
 from src.notification_email import render_html, render_text, email_items
+from src.public_changes import redundant_price_period_update
 
 
 DEFAULT_NOTIFICATION_LOG_PATH = Path("outputs/notification_log.json")
@@ -422,6 +423,8 @@ def short_description(event: dict[str, Any]) -> str:
 
 
 def is_notifiable_event(event: dict[str, Any], include_simulated: bool = False) -> bool:
+    if redundant_price_period_update(event):
+        return False
     if event.get("simulated") and not include_simulated:
         return False
     if event.get("development") or event.get("is_development") or event.get("baseline_cleanup"):

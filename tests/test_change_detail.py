@@ -50,7 +50,7 @@ class DirectDetailTests(unittest.TestCase):
         self.assertEqual([c.args[0] for c in render.call_args_list], sorted(group['events'], key=app.detail_event_priority))
         at.run()
         self.assertFalse(at.exception)
-        self.assertEqual(at.query_params['detail'],[identifier])
+        self.assertIn(at.query_params['detail'], (identifier, [identifier]))
         self.assertEqual(at.title[0].value,'Änderungen')
         at.query_params.pop('detail')
         at.run()

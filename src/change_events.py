@@ -414,7 +414,7 @@ def normalized_price_periods(periods: list[dict[str, str | None]]) -> list[tuple
     result = []
     for amount, start, end, currency in rows:
         peers = [row for row in rows if row[3] == currency]
-        if amount and start and currency and not end:
+        if amount and start and currency and not end and all(row[0] for row in peers):
             try:
                 starts = [date.fromisoformat(row[1]) for row in peers]
                 current = date.fromisoformat(start)

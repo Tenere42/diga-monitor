@@ -1,3 +1,10 @@
+## Price periods — PR #26, 2026-12-23
+
+- A unique same-currency successor implies a closing date one day earlier. Event creation, dashboard and mail eligibility suppress equivalent closures. Archived Kalmeda data remains intact.
+- Verify the hidden December 22 detail (change-ec83d844a6865434) and preserved December 18 price update (change-07455ab99cf10bad) after deployment. No scan or mail needed.
+- Dashboard compares normalized periods chronologically. Frozen legacy projection ends with the August 24 file from commit 7f16251. Tests use fixed dates for September examples.
+- Claude CLI unavailable. Codex performed a diff review and tested the archived event and synthetic snapshot comparisons.
+
 ## Unexplained change quarantine — 2026-10-25
 
 - Owner authorized public cleanup without triggering an alert and internal consultation for future unexplained source changes.

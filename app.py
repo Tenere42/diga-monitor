@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from decimal import Decimal, InvalidOperation
 import html
 import json
 import logging
@@ -21,7 +22,7 @@ from src.ui import (
 )
 from src.public_changes import is_public, labels as public_labels, matches as public_matches, subject as public_subject
 from src.homepage_data import MARKET_SNAPSHOT_PATH, MarketSnapshot, load_market_snapshot
-from src.change_events import DEFAULT_CHANGES_DIR, load_change_events
+from src.change_events import DEFAULT_CHANGES_DIR, load_change_events, extract_price_periods, normalized_price_periods
 from src.dashboard_cache import change_files_signature, files_content_signature, scan_history_signature
 from src.legal_content import is_legal_content_ready, load_operator_profile
 from src.subscribers import SignupOutcome, request_double_optin
@@ -855,8 +856,8 @@ def render_price_change(event: dict[str, Any]) -> None:
         render_before_after(event)
     else:
         render_before_after_html(
-            lines_to_html(analysis["before_lines"]),
-            lines_to_html(analysis["after_lines"]),
+            analysis["before_html"],
+            analysis["after_html"],
         )
 
 
@@ -1131,16 +1132,12 @@ def render_wrapped_text(value: Any) -> None:
 
 
 def analyze_price_change(before_value: Any, after_value: Any) -> dict[str, Any]:
-    before_periods = sorted_price_periods(extract_price_periods(before_value))
-    after_periods = sorted_price_periods(extract_price_periods(after_value))
-    before_lines = price_period_lines(before_periods)
-    after_lines = price_period_lines(after_periods)
-    before_amounts = {period["amount"] for period in before_periods if period.get("amount")}
-    after_amounts = {period["amount"] for period in after_periods if period.get("amount")}
-
-    if before_lines or after_lines:
-        amount_changed = before_amounts != after_amounts
-        periods_changed = normalized_price_periods(before_periods) != normalized_price_periods(after_periods)
+    before = chronological_prices(before_value)
+    after = chronological_prices(after_value)
+    if before or after:
+        periods_changed = before != after
+        amount_changed = ({(a, c) for a, _, _, c in before} != {(a, c) for a, _, _, c in after}
+                          or any(old and row[0] != old[0] for row, old in paired_prices(after, before)))
         if amount_changed:
             title = "Preiswert geändert"
             explanation = "Der Preiswert wurde geändert."
@@ -1164,8 +1161,8 @@ def analyze_price_change(before_value: Any, after_value: Any) -> dict[str, Any]:
             "title": title,
             "note": note,
             "explanation": explanation,
-            "before_lines": before_lines or ["Keine Preisangaben gefunden"],
-            "after_lines": after_lines or ["Keine Preisangaben gefunden"],
+            "before_html": price_list_html(before, after),
+            "after_html": price_list_html(after, before),
             "show_raw": False,
             "visible_change": periods_changed or amount_changed,
         }
@@ -1184,141 +1181,52 @@ def analyze_price_change(before_value: Any, after_value: Any) -> dict[str, Any]:
     }
 
 
-def extract_price_periods(value: Any) -> list[dict[str, str | None]]:
-    periods = []
-    for item in ensure_list(value):
-        if not isinstance(item, dict):
-            continue
-        period = find_period(item) or {}
-        amounts = find_price_amounts(item)
-        text_amounts = find_amounts_in_text(item)
-        amount = first_present_value(amounts + text_amounts)
-        amount_number, currency = split_price_amount(amount)
-        raw_start = period.get("start")
-        raw_end = period.get("end")
-        periods.append(
-            {
-                "amount": amount,
-                "amount_number": amount_number,
-                "currency": currency,
-                "start": format_date_value(raw_start),
-                "end": format_date_value(raw_end),
-                "sort_start": normalize_date_sort_key(raw_start),
-                "sort_end": normalize_date_sort_key(raw_end),
-            }
-        )
-    return periods
+PriceRow = tuple[str, str, str, str]
 
 
-def sorted_price_periods(periods: list[dict[str, str | None]]) -> list[dict[str, str | None]]:
-    return sorted(periods, key=price_period_sort_key)
+def chronological_prices(value: Any) -> list[PriceRow]:
+    rows = normalized_price_periods(extract_price_periods(value))
+    return sorted(rows, key=lambda row: (row[1] or "9999-12-31", row[2], row[3], row[0]))
 
 
-def price_period_sort_key(period: dict[str, str | None]) -> tuple[str, str, str, str]:
-    return (
-        str(period.get("amount_number") or ""),
-        str(period.get("sort_start") or ""),
-        str(period.get("sort_end") or ""),
-        str(period.get("currency") or ""),
-    )
+def paired_prices(rows: list[PriceRow], others: list[PriceRow]):
+    # Reserve exact matches before matching edited periods, even after insertions.
+    remaining = others.copy()
+    matches = {}
+    for fields in ((0, 1, 2, 3), (1, 3), (0, 3)):
+        for index, row in enumerate(rows):
+            if index in matches:
+                continue
+            for candidate in remaining:
+                if all(row[i] == candidate[i] for i in fields):
+                    matches[index] = candidate
+                    remaining.remove(candidate)
+                    break
+    return [(row, matches.get(i)) for i, row in enumerate(rows)]
 
 
-def normalized_price_periods(periods: list[dict[str, str | None]]) -> list[tuple[str, str, str, str]]:
-    return [price_period_sort_key(period) for period in sorted_price_periods(periods)]
+def price_list_html(rows: list[PriceRow], others: list[PriceRow]) -> str:
+    items = []
+    for row, previous in paired_prices(rows, others):
+        def field(value: str, index: int) -> str:
+            safe = html.escape(value)
+            return safe if previous and previous[index] == row[index] else f"<strong>{safe}</strong>"
 
-
-def split_price_amount(value: str | None) -> tuple[str | None, str | None]:
-    if not value:
-        return None, None
-    match = re.search(r"(\d+(?:[.,]\d+)?)\s*([A-Z]{3}|€)", value, flags=re.IGNORECASE)
-    if not match:
-        return normalize_amount_for_sort(value), None
-    amount, currency = match.groups()
-    normalized_currency = "EUR" if currency == "€" or currency.upper() == "EUR" else currency.upper()
-    return normalize_amount_for_sort(amount), normalized_currency
-
-
-def normalize_amount_for_sort(value: Any) -> str:
-    text = str(value).strip().replace(",", ".")
-    try:
-        number = float(text)
-    except ValueError:
-        return text.lower()
-    return f"{number:.6f}"
-
-
-def ensure_list(value: Any) -> list[Any]:
-    if isinstance(value, list):
-        return value
-    if value is None:
-        return []
-    return [value]
-
-
-def find_period(value: Any) -> dict[str, Any] | None:
-    if isinstance(value, dict):
-        for key in ("effective_period", "effectivePeriod", "period"):
-            item = value.get(key)
-            if isinstance(item, dict) and (item.get("start") or item.get("end")):
-                return item
-        for item in value.values():
-            found = find_period(item)
-            if found:
-                return found
-    elif isinstance(value, list):
-        for item in value:
-            found = find_period(item)
-            if found:
-                return found
-    return None
-
-
-def find_price_amounts(value: Any) -> list[str]:
-    amounts = []
-    if isinstance(value, dict):
-        currency = value.get("currency")
-        amount = value.get("value")
-        if currency and isinstance(amount, (int, float, str)) and not isinstance(amount, bool):
-            amounts.append(f"{format_amount_value(amount)} {currency}")
-        for item in value.values():
-            amounts.extend(find_price_amounts(item))
-    elif isinstance(value, list):
-        for item in value:
-            amounts.extend(find_price_amounts(item))
-    return unique_values(amounts)
-
-
-def find_amounts_in_text(value: Any) -> list[str]:
-    text_values = []
-    if isinstance(value, dict):
-        for item in value.values():
-            text_values.extend(find_amounts_in_text(item))
-    elif isinstance(value, list):
-        for item in value:
-            text_values.extend(find_amounts_in_text(item))
-    elif isinstance(value, str):
-        for amount, currency in re.findall(r"(\d+(?:[.,]\d{1,2})?)\s*(€|EUR)", value, flags=re.IGNORECASE):
-            text_values.append(f"{format_amount_value(amount)} {'EUR' if currency.upper() == 'EUR' else currency}")
-    return unique_values(text_values)
-
-
-def price_period_lines(periods: list[dict[str, str | None]]) -> list[str]:
-    lines = []
-    for index, period in enumerate(periods, start=1):
-        amount = period.get("amount") or "Preis nicht angegeben"
-        validity = format_validity(period.get("start"), period.get("end"))
-        lines.append(f"Preiszeitraum {index}: {amount}, {validity}")
-    return lines
-
-
-def format_validity(start: str | None, end: str | None) -> str:
-    if start and end:
-        return f"gültig von {start} bis {end}"
-    if start:
-        return f"gültig ab {start}"
-    if end:
-        return f"gültig bis {end}"
-    return "Gültigkeitszeitraum nicht angegeben"
+        amount, start, end, currency = row
+        try:
+            number = f"{Decimal(amount):,.2f}".translate(str.maketrans(".,", ",."))
+        except InvalidOperation:
+            number = amount or "Preis nicht angegeben"
+        unit = "€" if currency == "EUR" else currency
+        price = field(f"{number} {unit}".strip(), 0)
+        dates = []
+        if start:
+            dates.append("ab " + field(format_date_value(start), 1))
+        if end:
+            dates.append("bis " + field(format_date_value(end), 2))
+        validity = " ".join(dates) or "Zeitraum nicht angegeben"
+        items.append(f"<li>{price} · {validity}</li>")
+    return "<ul>" + "".join(items) + "</ul>" if items else "<p>Keine Preisangaben gefunden</p>"
 
 
 def format_date_value(value: Any) -> str | None:
@@ -1334,52 +1242,6 @@ def format_date_value(value: Any) -> str | None:
     if parsed:
         return parsed.astimezone(DISPLAY_TIMEZONE).strftime("%d.%m.%Y")
     return text
-
-
-def normalize_date_sort_key(value: Any) -> str:
-    if not value:
-        return ""
-    text = str(value)
-    for candidate in (text[:10], text):
-        try:
-            return datetime.strptime(candidate, "%Y-%m-%d").strftime("%Y-%m-%d")
-        except ValueError:
-            continue
-    parsed = parse_datetime(text)
-    if parsed:
-        return parsed.astimezone(DISPLAY_TIMEZONE).strftime("%Y-%m-%d")
-    return text
-
-
-def format_amount_value(value: Any) -> str:
-    if isinstance(value, float) and value.is_integer():
-        return str(int(value))
-    text = str(value).strip()
-    if text.endswith(".0"):
-        return text[:-2]
-    return text.replace(",", ".")
-
-
-def lines_to_html(lines: list[str]) -> str:
-    if not lines:
-        return "<p><em>Keine Angaben</em></p>"
-    items = "".join(f"<li>{html.escape(line)}</li>" for line in lines)
-    return f"<ul>{items}</ul>"
-
-
-def normalize_lines(lines: list[str]) -> list[str]:
-    return [" ".join(line.lower().split()) for line in lines]
-
-
-def first_present_value(values: list[str]) -> str | None:
-    for value in values:
-        if value:
-            return value
-    return None
-
-
-def unique_values(values: list[str]) -> list[str]:
-    return list(dict.fromkeys(value for value in values if value))
 
 
 def render_before_after_html(before_html: str, after_html: str, stacked: bool = False) -> None:

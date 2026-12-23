@@ -14,7 +14,7 @@ def normalized(value: Any) -> str:
 
 def redundant_price_period_update(event: dict) -> bool:
     # Use structured trigger values even when the visible diff is textual.
-    field = str(event.get("original_changed_field") or event.get("changed_field") or "")
+    field = str(event.get("original_changed_field") or event.get("changed_field") or event.get("field_name") or "")
     kind = event.get("original_change_type") or event.get("change_type")
     if kind != "price_change" and not field.startswith("pricing_information"):
         return False
