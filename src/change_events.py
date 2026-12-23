@@ -397,7 +397,9 @@ def extract_price_periods(value: Any) -> list[dict[str, str | None]]:
 
 
 def normalized_price_periods(periods: list[dict[str, str | None]]) -> list[tuple[str, str, str, str]]:
-    return sorted(
+    from datetime import date, timedelta
+
+    rows = sorted(
         (
             str(period.get("amount_number") or ""),
             str(period.get("start") or ""),
@@ -406,6 +408,24 @@ def normalized_price_periods(periods: list[dict[str, str | None]]) -> list[tuple
         )
         for period in periods
     )
+    # An open period followed by a uniquely dated successor in the same
+    # currency is equivalent to an explicit end on the preceding day.
+    # Do not infer across duplicate starts or malformed dates.
+    result = []
+    for amount, start, end, currency in rows:
+        peers = [row for row in rows if row[3] == currency]
+        if amount and start and currency and not end:
+            try:
+                starts = [date.fromisoformat(row[1]) for row in peers]
+                current = date.fromisoformat(start)
+                if len(starts) == len(set(starts)):
+                    later = [day for day in starts if day > current]
+                    if later:
+                        end = (min(later) - timedelta(days=1)).isoformat()
+            except (ValueError, OverflowError):
+                pass
+        result.append((amount, start, end, currency))
+    return sorted(result)
 
 
 def ensure_list(value: Any) -> list[Any]:
