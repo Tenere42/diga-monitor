@@ -6820,5 +6820,11 @@
     "number_of_diga": 82,
     "scan_duration_seconds": 8.231,
     "scan_timestamp": "2026-12-27T18:40:23.619848+00:00"
+  },
+  {
+    "changes_detected": 6,
+    "number_of_diga": 82,
+    "scan_duration_seconds": 13.267,
+    "scan_timestamp": "2026-12-28T09:45:08.219074+00:00"
   }
 ]
