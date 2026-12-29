@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-28T23:36:54.588389+00:00",
+  "created_at": "2026-12-29T13:14:51.416755+00:00",
   "directory_metrics": {
     "active_count": 61,
-    "calculated_at": "2026-12-28T23:36:54.588389+00:00",
+    "calculated_at": "2026-12-29T13:14:51.416755+00:00",
     "source": "snapshot_entries.status",
     "status_counts": {
       "permanent": 50,
@@ -3115,6 +3115,14 @@
       "bfarm_directory_url": "https://diga.bfarm.de/de/verzeichnis/00300",
       "change_history": [
         {
+          "date": "2026-12-29",
+          "remark": "Der Preis der Verordnungseinheiten Invirto Agoraphobie 001, Invirto Panikstörung 003 und Invirto Soziale Phobie 002 hat sich jeweils zum 01.01.2027 von 220,00 € zu 253,01 € geändert.",
+          "text": "2026-12-29 Preisänderung Der Preis der Verordnungseinheiten Invirto Agoraphobie 001, Invirto Panikstörung 003 und Invirto Soziale Phobie 002 hat sich jeweils zum 01.01.2027 von 220,00 € zu 253,01 € geändert.",
+          "title": "Preisänderung",
+          "type": "generic",
+          "type_display": "Generischer Eintrag"
+        },
+        {
           "date": "2022-12-02",
           "remark": "Das BfArM bewertet die Ergebnisse der Erprobungsstudie als ausreichenden Nachweis für den positiven Versorgungseffekt „Verbesserung des Gesundheitszustands“ (siehe Bewertungsentscheidung des BfArM).",
           "text": "2022-12-02 Status der Listung ist „Dauerhaft aufgenommen“ Das BfArM bewertet die Ergebnisse der Erprobungsstudie als ausreichenden Nachweis für den positiven Versorgungseffekt „Verbesserung des Gesundheitszustands“ (siehe Bewertungsentscheidung des BfArM).",
@@ -3495,6 +3503,112 @@
         },
         {
           "effective_period": {
+            "end": "2024-04-30",
+            "start": "2023-07-17"
+          },
+          "price_components": [
+            {
+              "extension": [
+                {
+                  "extension": [
+                    {
+                      "url": "required",
+                      "valueBoolean": false
+                    }
+                  ],
+                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
+                }
+              ],
+              "priceComponent": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": 220
+                  },
+                  "code": {
+                    "coding": [
+                      {
+                        "code": "publisher-price",
+                        "display": "Herstellerpreis",
+                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
+                      }
+                    ]
+                  },
+                  "type": "informational"
+                }
+              ]
+            }
+          ],
+          "text": [
+            "EUR",
+            "Eine Behandlung mit Invirto ist nach einer Einzelfallprüfung der folgenden relativen Kontraindikationen durch den behandelnden Arzt oder die behandelnde Ärztin möglich: - • I10-I15: Hypertonie (muss ärztlich eingestellt sein) • G40-G47: Episodische und paroxysmale Krankheiten des Nervensystems (muss stabil eingestellt und vom Neurologen freigegeben sein) • F06.3: Organische affektive Störungen • F06.4: Organische Angststörung • F10.1: Psychische und Verhaltensstörungen durch Alkohol: Schädlicher Gebrauch • F12.1: Psychische und Verhaltensstörungen durch Cannabinoide: Schädlicher Gebrauch • F33.2 Rezidivierende depressive Störung, gegenwärtig schwere Episode ohne psychotische Symptome • F43 Reaktion auf schwere Belastungen und Anpassungsstörungen • F44: Dissoziative Störungen • H90: Hörverlust durch Schallleitungs- oder Schallempfindungsstörung (nach Freigabe durch HNO-Arztes) • Bei allen Herz-, Kreislauferkrankungen (I00-I99), die nicht in den absoluten Kontraindikationen genannt werden sollte eine Abklärung und Freigabe durch den behandelnden Arzt bzw. durch eine Kardiologin erfolgen. • J40-J47: Chronischen Krankheiten der unteren Atemwege • Bestehende oder vermutete Schwangerschaft • Bei akuter Eigengefährdung oder deutlich selbstverletzenden Tendenzen • Bei Rauschzuständen (unter dem Einfluss psychotroper Substanzen) • Bei nicht vorhandener Absprachefähigkeit, Realitätsverlust, Wahn oder Halluzinationen • Bei starken und unkontrollierten dissoziativen Zuständen, bzw. nur bei Vorhandensein antidissoziativer Skills und Fähigkeiten im Umgang mit den Symptomen • Schwere Beeinträchtigung der kognitiven und sensorischen Fähigkeiten, die die Nutzung einer App erschweren",
+            "Herstellerpreis"
+          ],
+          "title": "Invirto"
+        },
+        {
+          "effective_period": {
+            "start": "2027-01-01"
+          },
+          "price_components": [
+            {
+              "extension": [
+                {
+                  "extension": [
+                    {
+                      "url": "required",
+                      "valueBoolean": false
+                    }
+                  ],
+                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
+                }
+              ],
+              "priceComponent": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": 253.01
+                  },
+                  "code": {
+                    "coding": [
+                      {
+                        "code": "publisher-price",
+                        "display": "Herstellerpreis",
+                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
+                      }
+                    ]
+                  },
+                  "type": "informational"
+                },
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": 253.01
+                  },
+                  "code": {
+                    "coding": [
+                      {
+                        "code": "maximum-amount",
+                        "display": "Vergütungs- / Höchstbetrag",
+                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
+                      }
+                    ]
+                  },
+                  "type": "informational"
+                }
+              ]
+            }
+          ],
+          "text": [
+            "EUR",
+            "Eine Behandlung mit Invirto ist nach einer Einzelfallprüfung der folgenden relativen Kontraindikationen durch den behandelnden Arzt oder die behandelnde Ärztin möglich: - • I10-I15: Hypertonie (muss ärztlich eingestellt sein) • G40-G47: Episodische und paroxysmale Krankheiten des Nervensystems (muss stabil eingestellt und vom Neurologen freigegeben sein) • F06.3: Organische affektive Störungen • F06.4: Organische Angststörung • F10.1: Psychische und Verhaltensstörungen durch Alkohol: Schädlicher Gebrauch • F12.1: Psychische und Verhaltensstörungen durch Cannabinoide: Schädlicher Gebrauch • F33.2 Rezidivierende depressive Störung, gegenwärtig schwere Episode ohne psychotische Symptome • F43 Reaktion auf schwere Belastungen und Anpassungsstörungen • F44: Dissoziative Störungen • H90: Hörverlust durch Schallleitungs- oder Schallempfindungsstörung (nach Freigabe durch HNO-Arztes) • Bei allen Herz-, Kreislauferkrankungen (I00-I99), die nicht in den absoluten Kontraindikationen genannt werden sollte eine Abklärung und Freigabe durch den behandelnden Arzt bzw. durch eine Kardiologin erfolgen. • J40-J47: Chronischen Krankheiten der unteren Atemwege • Bestehende oder vermutete Schwangerschaft • Bei akuter Eigengefährdung oder deutlich selbstverletzenden Tendenzen • Bei Rauschzuständen (unter dem Einfluss psychotroper Substanzen) • Bei nicht vorhandener Absprachefähigkeit, Realitätsverlust, Wahn oder Halluzinationen • Bei starken und unkontrollierten dissoziativen Zuständen, bzw. nur bei Vorhandensein antidissoziativer Skills und Fähigkeiten im Umgang mit den Symptomen • Schwere Beeinträchtigung der kognitiven und sensorischen Fähigkeiten, die die Nutzung einer App erschweren",
+            "Herstellerpreis"
+          ],
+          "title": "Invirto Agoraphobie 001"
+        },
+        {
+          "effective_period": {
+            "end": "2026-12-31",
             "start": "2024-05-01"
           },
           "price_components": [
@@ -3539,51 +3653,6 @@
         },
         {
           "effective_period": {
-            "end": "2024-04-30",
-            "start": "2023-07-17"
-          },
-          "price_components": [
-            {
-              "extension": [
-                {
-                  "extension": [
-                    {
-                      "url": "required",
-                      "valueBoolean": false
-                    }
-                  ],
-                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
-                }
-              ],
-              "priceComponent": [
-                {
-                  "amount": {
-                    "currency": "EUR",
-                    "value": 220
-                  },
-                  "code": {
-                    "coding": [
-                      {
-                        "code": "publisher-price",
-                        "display": "Herstellerpreis",
-                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
-                      }
-                    ]
-                  },
-                  "type": "informational"
-                }
-              ]
-            }
-          ],
-          "text": [
-            "EUR",
-            "Eine Behandlung mit Invirto ist nach einer Einzelfallprüfung der folgenden relativen Kontraindikationen durch den behandelnden Arzt oder die behandelnde Ärztin möglich: - • I10-I15: Hypertonie (muss ärztlich eingestellt sein) • G40-G47: Episodische und paroxysmale Krankheiten des Nervensystems (muss stabil eingestellt und vom Neurologen freigegeben sein) • F06.3: Organische affektive Störungen • F06.4: Organische Angststörung • F10.1: Psychische und Verhaltensstörungen durch Alkohol: Schädlicher Gebrauch • F12.1: Psychische und Verhaltensstörungen durch Cannabinoide: Schädlicher Gebrauch • F33.2 Rezidivierende depressive Störung, gegenwärtig schwere Episode ohne psychotische Symptome • F43 Reaktion auf schwere Belastungen und Anpassungsstörungen • F44: Dissoziative Störungen • H90: Hörverlust durch Schallleitungs- oder Schallempfindungsstörung (nach Freigabe durch HNO-Arztes) • Bei allen Herz-, Kreislauferkrankungen (I00-I99), die nicht in den absoluten Kontraindikationen genannt werden sollte eine Abklärung und Freigabe durch den behandelnden Arzt bzw. durch eine Kardiologin erfolgen. • J40-J47: Chronischen Krankheiten der unteren Atemwege • Bestehende oder vermutete Schwangerschaft • Bei akuter Eigengefährdung oder deutlich selbstverletzenden Tendenzen • Bei Rauschzuständen (unter dem Einfluss psychotroper Substanzen) • Bei nicht vorhandener Absprachefähigkeit, Realitätsverlust, Wahn oder Halluzinationen • Bei starken und unkontrollierten dissoziativen Zuständen, bzw. nur bei Vorhandensein antidissoziativer Skills und Fähigkeiten im Umgang mit den Symptomen • Schwere Beeinträchtigung der kognitiven und sensorischen Fähigkeiten, die die Nutzung einer App erschweren",
-            "Herstellerpreis"
-          ],
-          "title": "Invirto"
-        },
-        {
-          "effective_period": {
             "end": "2021-12-02",
             "start": "2020-12-03"
           },
@@ -3719,6 +3788,112 @@
         },
         {
           "effective_period": {
+            "end": "2024-04-30",
+            "start": "2023-07-17"
+          },
+          "price_components": [
+            {
+              "extension": [
+                {
+                  "extension": [
+                    {
+                      "url": "required",
+                      "valueBoolean": false
+                    }
+                  ],
+                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
+                }
+              ],
+              "priceComponent": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": 220
+                  },
+                  "code": {
+                    "coding": [
+                      {
+                        "code": "publisher-price",
+                        "display": "Herstellerpreis",
+                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
+                      }
+                    ]
+                  },
+                  "type": "informational"
+                }
+              ]
+            }
+          ],
+          "text": [
+            "EUR",
+            "Eine Behandlung mit Invirto ist nach einer Einzelfallprüfung der folgenden relativen Kontraindikationen durch den behandelnden Arzt oder die behandelnde Ärztin möglich: - • I10-I15: Hypertonie (muss ärztlich eingestellt sein) • G40-G47: Episodische und paroxysmale Krankheiten des Nervensystems (muss stabil eingestellt und vom Neurologen freigegeben sein) • F06.3: Organische affektive Störungen • F06.4: Organische Angststörung • F10.1: Psychische und Verhaltensstörungen durch Alkohol: Schädlicher Gebrauch • F12.1: Psychische und Verhaltensstörungen durch Cannabinoide: Schädlicher Gebrauch • F33.2 Rezidivierende depressive Störung, gegenwärtig schwere Episode ohne psychotische Symptome • F43 Reaktion auf schwere Belastungen und Anpassungsstörungen • F44: Dissoziative Störungen • H90: Hörverlust durch Schallleitungs- oder Schallempfindungsstörung (nach Freigabe durch HNO-Arztes) • Bei allen Herz-, Kreislauferkrankungen (I00-I99), die nicht in den absoluten Kontraindikationen genannt werden sollte eine Abklärung und Freigabe durch den behandelnden Arzt bzw. durch eine Kardiologin erfolgen. • J40-J47: Chronischen Krankheiten der unteren Atemwege • Bestehende oder vermutete Schwangerschaft • Bei akuter Eigengefährdung oder deutlich selbstverletzenden Tendenzen • Bei Rauschzuständen (unter dem Einfluss psychotroper Substanzen) • Bei nicht vorhandener Absprachefähigkeit, Realitätsverlust, Wahn oder Halluzinationen • Bei starken und unkontrollierten dissoziativen Zuständen, bzw. nur bei Vorhandensein antidissoziativer Skills und Fähigkeiten im Umgang mit den Symptomen • Schwere Beeinträchtigung der kognitiven und sensorischen Fähigkeiten, die die Nutzung einer App erschweren",
+            "Herstellerpreis"
+          ],
+          "title": "Invirto"
+        },
+        {
+          "effective_period": {
+            "start": "2027-01-01"
+          },
+          "price_components": [
+            {
+              "extension": [
+                {
+                  "extension": [
+                    {
+                      "url": "required",
+                      "valueBoolean": false
+                    }
+                  ],
+                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
+                }
+              ],
+              "priceComponent": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": 253.01
+                  },
+                  "code": {
+                    "coding": [
+                      {
+                        "code": "publisher-price",
+                        "display": "Herstellerpreis",
+                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
+                      }
+                    ]
+                  },
+                  "type": "informational"
+                },
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": 253.01
+                  },
+                  "code": {
+                    "coding": [
+                      {
+                        "code": "maximum-amount",
+                        "display": "Vergütungs- / Höchstbetrag",
+                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
+                      }
+                    ]
+                  },
+                  "type": "informational"
+                }
+              ]
+            }
+          ],
+          "text": [
+            "EUR",
+            "Eine Behandlung mit Invirto ist nach einer Einzelfallprüfung der folgenden relativen Kontraindikationen durch den behandelnden Arzt oder die behandelnde Ärztin möglich: - • I10-I15: Hypertonie (muss ärztlich eingestellt sein) • G40-G47: Episodische und paroxysmale Krankheiten des Nervensystems (muss stabil eingestellt und vom Neurologen freigegeben sein) • F06.3: Organische affektive Störungen • F06.4: Organische Angststörung • F10.1: Psychische und Verhaltensstörungen durch Alkohol: Schädlicher Gebrauch • F12.1: Psychische und Verhaltensstörungen durch Cannabinoide: Schädlicher Gebrauch • F33.2 Rezidivierende depressive Störung, gegenwärtig schwere Episode ohne psychotische Symptome • F43 Reaktion auf schwere Belastungen und Anpassungsstörungen • F44: Dissoziative Störungen • H90: Hörverlust durch Schallleitungs- oder Schallempfindungsstörung (nach Freigabe durch HNO-Arztes) • Bei allen Herz-, Kreislauferkrankungen (I00-I99), die nicht in den absoluten Kontraindikationen genannt werden sollte eine Abklärung und Freigabe durch den behandelnden Arzt bzw. durch eine Kardiologin erfolgen. • J40-J47: Chronischen Krankheiten der unteren Atemwege • Bestehende oder vermutete Schwangerschaft • Bei akuter Eigengefährdung oder deutlich selbstverletzenden Tendenzen • Bei Rauschzuständen (unter dem Einfluss psychotroper Substanzen) • Bei nicht vorhandener Absprachefähigkeit, Realitätsverlust, Wahn oder Halluzinationen • Bei starken und unkontrollierten dissoziativen Zuständen, bzw. nur bei Vorhandensein antidissoziativer Skills und Fähigkeiten im Umgang mit den Symptomen • Schwere Beeinträchtigung der kognitiven und sensorischen Fähigkeiten, die die Nutzung einer App erschweren",
+            "Herstellerpreis"
+          ],
+          "title": "Invirto Soziale Phobie 002"
+        },
+        {
+          "effective_period": {
+            "end": "2026-12-31",
             "start": "2024-05-01"
           },
           "price_components": [
@@ -3763,51 +3938,6 @@
         },
         {
           "effective_period": {
-            "end": "2024-04-30",
-            "start": "2023-07-17"
-          },
-          "price_components": [
-            {
-              "extension": [
-                {
-                  "extension": [
-                    {
-                      "url": "required",
-                      "valueBoolean": false
-                    }
-                  ],
-                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
-                }
-              ],
-              "priceComponent": [
-                {
-                  "amount": {
-                    "currency": "EUR",
-                    "value": 220
-                  },
-                  "code": {
-                    "coding": [
-                      {
-                        "code": "publisher-price",
-                        "display": "Herstellerpreis",
-                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
-                      }
-                    ]
-                  },
-                  "type": "informational"
-                }
-              ]
-            }
-          ],
-          "text": [
-            "EUR",
-            "Eine Behandlung mit Invirto ist nach einer Einzelfallprüfung der folgenden relativen Kontraindikationen durch den behandelnden Arzt oder die behandelnde Ärztin möglich: - • I10-I15: Hypertonie (muss ärztlich eingestellt sein) • G40-G47: Episodische und paroxysmale Krankheiten des Nervensystems (muss stabil eingestellt und vom Neurologen freigegeben sein) • F06.3: Organische affektive Störungen • F06.4: Organische Angststörung • F10.1: Psychische und Verhaltensstörungen durch Alkohol: Schädlicher Gebrauch • F12.1: Psychische und Verhaltensstörungen durch Cannabinoide: Schädlicher Gebrauch • F33.2 Rezidivierende depressive Störung, gegenwärtig schwere Episode ohne psychotische Symptome • F43 Reaktion auf schwere Belastungen und Anpassungsstörungen • F44: Dissoziative Störungen • H90: Hörverlust durch Schallleitungs- oder Schallempfindungsstörung (nach Freigabe durch HNO-Arztes) • Bei allen Herz-, Kreislauferkrankungen (I00-I99), die nicht in den absoluten Kontraindikationen genannt werden sollte eine Abklärung und Freigabe durch den behandelnden Arzt bzw. durch eine Kardiologin erfolgen. • J40-J47: Chronischen Krankheiten der unteren Atemwege • Bestehende oder vermutete Schwangerschaft • Bei akuter Eigengefährdung oder deutlich selbstverletzenden Tendenzen • Bei Rauschzuständen (unter dem Einfluss psychotroper Substanzen) • Bei nicht vorhandener Absprachefähigkeit, Realitätsverlust, Wahn oder Halluzinationen • Bei starken und unkontrollierten dissoziativen Zuständen, bzw. nur bei Vorhandensein antidissoziativer Skills und Fähigkeiten im Umgang mit den Symptomen • Schwere Beeinträchtigung der kognitiven und sensorischen Fähigkeiten, die die Nutzung einer App erschweren",
-            "Herstellerpreis"
-          ],
-          "title": "Invirto"
-        },
-        {
-          "effective_period": {
             "end": "2021-12-02",
             "start": "2020-12-03"
           },
@@ -3943,50 +4073,6 @@
         },
         {
           "effective_period": {
-            "start": "2024-05-01"
-          },
-          "price_components": [
-            {
-              "extension": [
-                {
-                  "extension": [
-                    {
-                      "url": "required",
-                      "valueBoolean": false
-                    }
-                  ],
-                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
-                }
-              ],
-              "priceComponent": [
-                {
-                  "amount": {
-                    "currency": "EUR",
-                    "value": 220
-                  },
-                  "code": {
-                    "coding": [
-                      {
-                        "code": "publisher-price",
-                        "display": "Herstellerpreis",
-                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
-                      }
-                    ]
-                  },
-                  "type": "informational"
-                }
-              ]
-            }
-          ],
-          "text": [
-            "EUR",
-            "Eine Behandlung mit Invirto ist nach einer Einzelfallprüfung der folgenden relativen Kontraindikationen durch den behandelnden Arzt oder die behandelnde Ärztin möglich: - • I10-I15: Hypertonie (muss ärztlich eingestellt sein) • G40-G47: Episodische und paroxysmale Krankheiten des Nervensystems (muss stabil eingestellt und vom Neurologen freigegeben sein) • F06.3: Organische affektive Störungen • F06.4: Organische Angststörung • F10.1: Psychische und Verhaltensstörungen durch Alkohol: Schädlicher Gebrauch • F12.1: Psychische und Verhaltensstörungen durch Cannabinoide: Schädlicher Gebrauch • F33.2 Rezidivierende depressive Störung, gegenwärtig schwere Episode ohne psychotische Symptome • F43 Reaktion auf schwere Belastungen und Anpassungsstörungen • F44: Dissoziative Störungen • H90: Hörverlust durch Schallleitungs- oder Schallempfindungsstörung (nach Freigabe durch HNO-Arztes) • Bei allen Herz-, Kreislauferkrankungen (I00-I99), die nicht in den absoluten Kontraindikationen genannt werden sollte eine Abklärung und Freigabe durch den behandelnden Arzt bzw. durch eine Kardiologin erfolgen. • J40-J47: Chronischen Krankheiten der unteren Atemwege • Bestehende oder vermutete Schwangerschaft • Bei akuter Eigengefährdung oder deutlich selbstverletzenden Tendenzen • Bei Rauschzuständen (unter dem Einfluss psychotroper Substanzen) • Bei nicht vorhandener Absprachefähigkeit, Realitätsverlust, Wahn oder Halluzinationen • Bei starken und unkontrollierten dissoziativen Zuständen, bzw. nur bei Vorhandensein antidissoziativer Skills und Fähigkeiten im Umgang mit den Symptomen • Schwere Beeinträchtigung der kognitiven und sensorischen Fähigkeiten, die die Nutzung einer App erschweren",
-            "Herstellerpreis"
-          ],
-          "title": "Invirto Panikstörung 003"
-        },
-        {
-          "effective_period": {
             "end": "2024-04-30",
             "start": "2023-07-17"
           },
@@ -4029,6 +4115,111 @@
             "Herstellerpreis"
           ],
           "title": "Invirto"
+        },
+        {
+          "effective_period": {
+            "start": "2027-01-01"
+          },
+          "price_components": [
+            {
+              "extension": [
+                {
+                  "extension": [
+                    {
+                      "url": "required",
+                      "valueBoolean": false
+                    }
+                  ],
+                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
+                }
+              ],
+              "priceComponent": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": 253.01
+                  },
+                  "code": {
+                    "coding": [
+                      {
+                        "code": "publisher-price",
+                        "display": "Herstellerpreis",
+                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
+                      }
+                    ]
+                  },
+                  "type": "informational"
+                },
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": 253.01
+                  },
+                  "code": {
+                    "coding": [
+                      {
+                        "code": "maximum-amount",
+                        "display": "Vergütungs- / Höchstbetrag",
+                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
+                      }
+                    ]
+                  },
+                  "type": "informational"
+                }
+              ]
+            }
+          ],
+          "text": [
+            "EUR",
+            "Eine Behandlung mit Invirto ist nach einer Einzelfallprüfung der folgenden relativen Kontraindikationen durch den behandelnden Arzt oder die behandelnde Ärztin möglich: - • I10-I15: Hypertonie (muss ärztlich eingestellt sein) • G40-G47: Episodische und paroxysmale Krankheiten des Nervensystems (muss stabil eingestellt und vom Neurologen freigegeben sein) • F06.3: Organische affektive Störungen • F06.4: Organische Angststörung • F10.1: Psychische und Verhaltensstörungen durch Alkohol: Schädlicher Gebrauch • F12.1: Psychische und Verhaltensstörungen durch Cannabinoide: Schädlicher Gebrauch • F33.2 Rezidivierende depressive Störung, gegenwärtig schwere Episode ohne psychotische Symptome • F43 Reaktion auf schwere Belastungen und Anpassungsstörungen • F44: Dissoziative Störungen • H90: Hörverlust durch Schallleitungs- oder Schallempfindungsstörung (nach Freigabe durch HNO-Arztes) • Bei allen Herz-, Kreislauferkrankungen (I00-I99), die nicht in den absoluten Kontraindikationen genannt werden sollte eine Abklärung und Freigabe durch den behandelnden Arzt bzw. durch eine Kardiologin erfolgen. • J40-J47: Chronischen Krankheiten der unteren Atemwege • Bestehende oder vermutete Schwangerschaft • Bei akuter Eigengefährdung oder deutlich selbstverletzenden Tendenzen • Bei Rauschzuständen (unter dem Einfluss psychotroper Substanzen) • Bei nicht vorhandener Absprachefähigkeit, Realitätsverlust, Wahn oder Halluzinationen • Bei starken und unkontrollierten dissoziativen Zuständen, bzw. nur bei Vorhandensein antidissoziativer Skills und Fähigkeiten im Umgang mit den Symptomen • Schwere Beeinträchtigung der kognitiven und sensorischen Fähigkeiten, die die Nutzung einer App erschweren",
+            "Herstellerpreis"
+          ],
+          "title": "Invirto Panikstörung 003"
+        },
+        {
+          "effective_period": {
+            "end": "2026-12-31",
+            "start": "2024-05-01"
+          },
+          "price_components": [
+            {
+              "extension": [
+                {
+                  "extension": [
+                    {
+                      "url": "required",
+                      "valueBoolean": false
+                    }
+                  ],
+                  "url": "https://fhir.bfarm.de/StructureDefinition/HealthAppPrescriptionUnitPropertyGroupNonRefundable"
+                }
+              ],
+              "priceComponent": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": 220
+                  },
+                  "code": {
+                    "coding": [
+                      {
+                        "code": "publisher-price",
+                        "display": "Herstellerpreis",
+                        "system": "https://fhir.bfarm.de/CodeSystem/HealthAppPriceCode"
+                      }
+                    ]
+                  },
+                  "type": "informational"
+                }
+              ]
+            }
+          ],
+          "text": [
+            "EUR",
+            "Eine Behandlung mit Invirto ist nach einer Einzelfallprüfung der folgenden relativen Kontraindikationen durch den behandelnden Arzt oder die behandelnde Ärztin möglich: - • I10-I15: Hypertonie (muss ärztlich eingestellt sein) • G40-G47: Episodische und paroxysmale Krankheiten des Nervensystems (muss stabil eingestellt und vom Neurologen freigegeben sein) • F06.3: Organische affektive Störungen • F06.4: Organische Angststörung • F10.1: Psychische und Verhaltensstörungen durch Alkohol: Schädlicher Gebrauch • F12.1: Psychische und Verhaltensstörungen durch Cannabinoide: Schädlicher Gebrauch • F33.2 Rezidivierende depressive Störung, gegenwärtig schwere Episode ohne psychotische Symptome • F43 Reaktion auf schwere Belastungen und Anpassungsstörungen • F44: Dissoziative Störungen • H90: Hörverlust durch Schallleitungs- oder Schallempfindungsstörung (nach Freigabe durch HNO-Arztes) • Bei allen Herz-, Kreislauferkrankungen (I00-I99), die nicht in den absoluten Kontraindikationen genannt werden sollte eine Abklärung und Freigabe durch den behandelnden Arzt bzw. durch eine Kardiologin erfolgen. • J40-J47: Chronischen Krankheiten der unteren Atemwege • Bestehende oder vermutete Schwangerschaft • Bei akuter Eigengefährdung oder deutlich selbstverletzenden Tendenzen • Bei Rauschzuständen (unter dem Einfluss psychotroper Substanzen) • Bei nicht vorhandener Absprachefähigkeit, Realitätsverlust, Wahn oder Halluzinationen • Bei starken und unkontrollierten dissoziativen Zuständen, bzw. nur bei Vorhandensein antidissoziativer Skills und Fähigkeiten im Umgang mit den Symptomen • Schwere Beeinträchtigung der kognitiven und sensorischen Fähigkeiten, die die Nutzung einer App erschweren",
+            "Herstellerpreis"
+          ],
+          "title": "Invirto Panikstörung 003"
         }
       ],
       "raw_public_fhir": {
@@ -4043,22 +4234,53 @@
           "459",
           "463",
           "466",
-          "468",
           "472",
+          "468",
+          "1353",
           "461",
           "462",
           "465",
-          "470",
           "471",
+          "470",
+          "1355",
           "460",
           "464",
           "467",
+          "473",
           "469",
-          "473"
+          "1354"
         ]
       },
       "source_update_notice": {
         "checked_sources": [
+          {
+            "last_updated": "2026-12-29T11:29:05.616+01:00",
+            "source": "catalog_entry"
+          },
+          {
+            "last_updated": "2026-12-29T11:29:05.589+01:00",
+            "source": "prescription_unit.1355"
+          },
+          {
+            "last_updated": "2026-12-29T11:29:05.554+01:00",
+            "source": "prescription_unit.1354"
+          },
+          {
+            "last_updated": "2026-12-29T11:29:05.458+01:00",
+            "source": "prescription_unit.1353"
+          },
+          {
+            "last_updated": "2026-12-29T11:29:05.403+01:00",
+            "source": "prescription_unit.470"
+          },
+          {
+            "last_updated": "2026-12-29T11:29:05.387+01:00",
+            "source": "prescription_unit.468"
+          },
+          {
+            "last_updated": "2026-12-29T11:29:05.359+01:00",
+            "source": "prescription_unit.469"
+          },
           {
             "last_updated": "2026-10-19T11:50:39.410+02:00",
             "source": "health_app"
@@ -4078,18 +4300,6 @@
           {
             "last_updated": "2026-05-07T13:29:23.449+02:00",
             "source": "prescription_unit.471"
-          },
-          {
-            "last_updated": "2026-05-07T13:29:23.433+02:00",
-            "source": "prescription_unit.470"
-          },
-          {
-            "last_updated": "2026-05-07T13:29:23.417+02:00",
-            "source": "prescription_unit.469"
-          },
-          {
-            "last_updated": "2026-05-07T13:29:23.400+02:00",
-            "source": "prescription_unit.468"
           },
           {
             "last_updated": "2026-05-07T13:29:23.382+02:00",
@@ -4140,17 +4350,13 @@
             "source": "module.456"
           },
           {
-            "last_updated": "2025-10-07T00:00:07.212+02:00",
-            "source": "catalog_entry"
-          },
-          {
             "last_updated": "2025-10-06T23:59:29.265+02:00",
             "source": "manufacturer"
           }
         ],
         "data_notice": "Wiedergabe der vom Hersteller übermittelten Angaben",
-        "last_updated_at": "2026-10-19T11:50:39.410+02:00",
-        "notice_text": "Zuletzt aktualisiert am 19.10.2026 um 09:50"
+        "last_updated_at": "2026-12-29T11:29:05.616+01:00",
+        "notice_text": "Zuletzt aktualisiert am 29.12.2026 um 10:29"
       },
       "status": "permanent",
       "status_confidence": "high",

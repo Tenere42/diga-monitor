@@ -1230,6 +1230,23 @@
       "title": "Weitere Informationen"
     },
     {
+      "content": "Der Preis der Verordnungseinheiten Invirto Agoraphobie 001, Invirto Panikstörung 003 und Invirto Soziale Phobie 002 hat sich jeweils zum 01.01.2027 von 220,00 € zu 253,01 € geändert.",
+      "content_fingerprint": "36dd38ed7986",
+      "content_preview": "Der Preis der Verordnungseinheiten Invirto Agoraphobie 001, Invirto Panikstörung 003 und Invirto Soziale Phobie 002 hat sich jeweils zum 01.01.2027 von 220,00 € zu 253,01 € geändert.",
+      "content_type": "field_value",
+      "display_path": "Änderungshistorie > 29.12.2026 Preisänderung",
+      "level": 4,
+      "path": [
+        "Änderungshistorie",
+        "29.12.2026 Preisänderung"
+      ],
+      "path_hash": "fc4bf67b86ec",
+      "section_index_in_path": 0,
+      "source_kind": "visible_directory",
+      "stable_key": "00300:aenderungshistorie-29-12-2026-preisaenderung:fc4bf67b86ec:field_value:0",
+      "title": "29.12.2026 Preisänderung"
+    },
+    {
       "content": "Das BfArM bewertet die Ergebnisse der Erprobungsstudie als ausreichenden Nachweis für den positiven Versorgungseffekt „Verbesserung des Gesundheitszustands“ (siehe Bewertungsentscheidung des BfArM).",
       "content_fingerprint": "728a5f67dadd",
       "content_preview": "Das BfArM bewertet die Ergebnisse der Erprobungsstudie als ausreichenden Nachweis für den positiven Versorgungseffekt „Verbesserung des Gesundheitszustands“ (siehe Bewertungsentscheidung des BfArM).",
@@ -1248,15 +1265,2295 @@
     }
   ],
   "diga_id": "00300",
-  "name": "Invirto - Die Therapie gegen Angst",
-  "rendered_structure_metadata": {
-    "accordions_opened": 0,
-    "content_section_count": 73,
-    "field_value_count": 58,
-    "rendered_at": "2026-06-22T20:29:43.521684+00:00",
-    "source_kind": "visible_directory"
+  "stats": {
+    "accordion_count": 0,
+    "content_section_count": 74,
+    "fallback_count": 0,
+    "field_value_count": 59,
+    "visible_structure_count": 228
   },
-  "source_kind": "visible_directory",
-  "timestamp": "20260622T202912Z",
-  "url": "https://diga.bfarm.de/de/verzeichnis/00300"
+  "timestamp": "20261229T131451Z",
+  "url": "https://diga.bfarm.de/de/verzeichnis/00300",
+  "visible_structure": [
+    {
+      "content_type": "text",
+      "display_path": "",
+      "field_label": "",
+      "main_section": "",
+      "section_title": "",
+      "subsection_title": "",
+      "tag": "li",
+      "text": "DiGA-Verzeichnis"
+    },
+    {
+      "content_type": "text",
+      "display_path": "",
+      "field_label": "",
+      "main_section": "",
+      "section_title": "",
+      "subsection_title": "",
+      "tag": "li",
+      "text": "Invirto - Die Therapie gegen Angst"
+    },
+    {
+      "content_type": "heading",
+      "display_path": "Invirto - Die Therapie gegen Angst",
+      "field_label": "Invirto - Die Therapie gegen Angst",
+      "main_section": "Invirto - Die Therapie gegen Angst",
+      "section_title": "",
+      "subsection_title": "",
+      "tag": "h1",
+      "text": "Invirto - Die Therapie gegen Angst"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Invirto - Die Therapie gegen Angst",
+      "field_label": "",
+      "main_section": "Invirto - Die Therapie gegen Angst",
+      "section_title": "",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Invirto ermöglicht Menschen mit einer Agoraphobie, Panikstörung oder sozialen Phobie eine Behandlung ihrer Angststörung von zu Hause. Patientinnen und Patienten lernen von Therapeutinnen oder Ärzten punktuell unterstützt selbstständig mit einer App und einer Virtual-Reality-Brille unter anderem: Ihre Angst besser zu verstehen, mit hoher Anspannung umzugehen, Angstgedanken zu bewältigen und angstbesetzte Situationen wieder aufzusuchen. Invirto ermöglicht es, die Symptome der Angststörung zu reduzieren, Vermeidungsverhalten zu verringern und wieder mehr Bewegungsfreiheit im Alltag zurückzugewinnen. Invirto basiert auf einer kognitiven Verhaltenstherapie mit Expositionstraining, die von Fachgesellschaften für die Behandlung von Angststörungen empfohlen wird."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Invirto - Die Therapie gegen Angst",
+      "field_label": "",
+      "main_section": "Invirto - Die Therapie gegen Angst",
+      "section_title": "",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Diese DiGA kann von Ärzten oder Psychotherapeuten verordnet werden, die Kosten werden durch die Krankenkasse des Patienten übernommen. Versicherte, die ihrer Krankenkasse einen Nachweis über die entsprechende Indikation vorlegen, erhalten die DiGA auch ohne ärztliche Verordnung."
+    },
+    {
+      "content_type": "heading",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "field_label": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "",
+      "subsection_title": "",
+      "tag": "h2",
+      "text": "Weitere Informationen zur digitalen Gesundheitsanwendung"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "field_label": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Hier finden Sie weitergehende Informationen zur DiGA."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "field_label": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Dies umfasst beispielsweise besondere Angaben zur DiGA als Medizinprodukt, zu ihrer konkreten Anwendung sowie zum ausgelobten positiven Versorgungseffekt und der Beteiligung medizinischen Fachpersonals an der Anwendung der DiGA."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "field_label": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Invirto - Die Therapie gegen Angst"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "field_label": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "03.12.2020"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "field_label": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Es gibt bei Invirto drei verschiedene Behandlungspfade: - 1. Agoraphobie mit und ohne Panikstörung 2. Soziale Phobie 3. Panikstörung"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "field_label": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "App"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "field_label": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "im Apple App Store Deutschland"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "field_label": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "im Google Play Store Deutschland"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "field_label": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Alle Gesundheitsdaten werden ausschließlich innerhalb der Europäischen Union gespeichert und verarbeitet."
+    },
+    {
+      "content_type": "heading",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Bewertungsentscheidung des BfArM",
+      "field_label": "Bewertungsentscheidung des BfArM",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Bewertungsentscheidung des BfArM",
+      "subsection_title": "",
+      "tag": "h3",
+      "text": "Bewertungsentscheidung des BfArM"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Bewertungsentscheidung des BfArM",
+      "field_label": "Bewertungsentscheidung des BfArM",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Bewertungsentscheidung des BfArM",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Auf Basis der vom Hersteller im Antragsverfahren vorgelegten Angaben und Nachweise bewertet das BfArM die Anforderungen an"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Bewertungsentscheidung des BfArM",
+      "field_label": "Bewertungsentscheidung des BfArM",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Bewertungsentscheidung des BfArM",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "• Sicherheit und Funktionstauglichkeit des Medizinproduktes, • Datenschutz und Datensicherheit nach dem Stand der Technik und • die Qualität des Medizinproduktes, einschließlich Interoperabilität"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Bewertungsentscheidung des BfArM",
+      "field_label": "Bewertungsentscheidung des BfArM",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Bewertungsentscheidung des BfArM",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "entsprechend den Vorgaben der Digitale Gesundheitsanwendungen-Verordnung (DiGAV) als erfüllt."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Bewertungsentscheidung des BfArM",
+      "field_label": "Bewertungsentscheidung des BfArM",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Bewertungsentscheidung des BfArM",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Der Hersteller hat bestätigt, dass keine personenbezogenen Daten in ein Land ohne Angemessenheitsbeschluss, wie nach dem Urteil „Schrems II“ den USA, fließen."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Bewertungsentscheidung des BfArM",
+      "field_label": "Bewertungsentscheidung des BfArM",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Bewertungsentscheidung des BfArM",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Nach Aufnahme zur Erprobung wurden die Studienergebnisse der Erprobungsstudie zum Ende des Erprobungszeitraums eingereicht."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Bewertungsentscheidung des BfArM",
+      "field_label": "Bewertungsentscheidung des BfArM",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Bewertungsentscheidung des BfArM",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Es wurde eine zweiarmige randomisiert kontrollierte Interventionsstudie mit Titel „Efficacy of an App-based CBT Featuring Virtual Reality for Anxiety Disorders (ALISA)“ vorgelegt, die unter der Nummer NCT05510804 auf clinicaltrials.gov registriert wurde. Die Beobachtungsdauer betrug 6 Monate (T3)."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Bewertungsentscheidung des BfArM",
+      "field_label": "Bewertungsentscheidung des BfArM",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Bewertungsentscheidung des BfArM",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Die Interventionsgruppe (IG) erhielt eine Therapie mit der DiGA (inkl. virtueller Expositions-therapie) und 2 videotelefonische Kontakte mit einer Therapeutin oder einem Therapeuten. Die Kontrollgruppe (KG) hatte eine 6-monatige Wartezeit mit supportiven Bedarfskontakten (möglich alle 4 Wochen)."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Bewertungsentscheidung des BfArM",
+      "field_label": "Bewertungsentscheidung des BfArM",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Bewertungsentscheidung des BfArM",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Der primäre Endpunkt war das Beck Angst Inventar (BAI) nach 6 Monaten. Zu den sekundären Endpunkten zählten u. a. der Lebensqualität 1 (L-1), die Liebowitz-Soziale-Angst-Skala (LSAS, nur für soziale Phobien), die Panik and Agoraphobieskala (PAS, Panik- und Agoraphobie Indikationen) und das Beck-Depressions-Inventar-II (BDI-II)."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Bewertungsentscheidung des BfArM",
+      "field_label": "Bewertungsentscheidung des BfArM",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Bewertungsentscheidung des BfArM",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "In die Studie wurden initial insgesamt 297 Patientinnen und Patienten [103 mit Agoraphobie (72 IG, 31 KG), 84 mit Panikstörung (58 IG, 26 KG) und 110 mit sozialer Phobie (67 IG, 43 KG)] eingeschlossen. Die Teilpopulationen mit Agoraphobie, Panikstörung und sozialer Phobie bestanden zu ca. 68 %, 64 % und 55 % aus weiblichen Patientinnen. Nach 6-monatiger Studiendauer, zum Messzeitpunkt T3, ergaben sich Drop-out-Raten von ca. 15 % für Agoraphobie (18 % IG, 6 % KG), 18 % für Panikstörung (21 % IG, 12 % KG) und 20 % für soziale Phobie (21 % IG, 19 % KG)."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Bewertungsentscheidung des BfArM",
+      "field_label": "Bewertungsentscheidung des BfArM",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Bewertungsentscheidung des BfArM",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Im Rahmen der konservativen Verfahren zum Ersetzen fehlender Werte ergab sich für die Intention-To-Treat-Analysen (ITT- Analysen) ein statistisch signifikanter und klinisch relevanter Vorteil der IG gegenüber der KG in Bezug auf den BAI für Agoraphobie [Mittelwertsdifferenz in der Veränderung von Baseline (MWD): 6,64; 95-%-Konfidenzintervall (KI): 2,33 – 10,95; p = 0,0029], Panikstörung (MWD: 6,55; 95-%-KI: 1,38 – 11,71; p = 0,0137). Im PAS ergaben sich ebenfalls relevante Vorteile für die IG gegenüber der KG (Agoraphobie MWD: 7,8; 95-%-KI: 3,8 – 11,9; p = 0,0002; Panikstörung MWD: 6,3; 95-%-KI: 1,9 – 10,7; p = 0,0057)."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Bewertungsentscheidung des BfArM",
+      "field_label": "Bewertungsentscheidung des BfArM",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Bewertungsentscheidung des BfArM",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Für die soziale Phobie ergaben sich im BAI erwartungsgemäß (Hinweis: der BAI erfasst nicht die für diese Indikation spezifischen Symptome) geringere Vorteile für die IG gegenüber der KG (MWD: 3,42; 95-%-KI: 0,01 – 6,85; p = 0,0499). Im Gegensatz dazu zeigten sich statistisch signifikante und klinisch relevante Effekte im störungs-spezifischen Endpunkt LSAS, die eindeutig auf einen relevanten medizinischen Nutzen hinweisen (MWD: 15,1; 95-%-KI: 7,3 – 22,8; p = 0,0002). Auch diese Analyse wurde unter einer konservativen Annahme zum Ersetzen fehlender Werte durchgeführt. Im Rahmen der Bewertung zur sozialen Phobie tritt das klinische Gesamtbild, insbesondere die positiven Ergebnisse im LSAS, in den Vordergrund. Der LSAS stellt den klinisch relevanteren Endpunkt für die soziale Phobie dar, sodass die Annahme eines medizinischen Nutzens vorliegend vertretbar ist."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Bewertungsentscheidung des BfArM",
+      "field_label": "Bewertungsentscheidung des BfArM",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Bewertungsentscheidung des BfArM",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Aufgrund der teilweise geringen absoluten Anzahl an männlichen Patienten in den einzelnen Gruppen, wurde der Hersteller um geschlechtsspezifische Analysen seiner Real-World-Daten gebeten. Dabei zeigten sich vergleichbare Effekte für Frauen und Männer, sodass nicht von einer differentiellen Wirksamkeit der DiGA ausgegangen werden kann."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Bewertungsentscheidung des BfArM",
+      "field_label": "Bewertungsentscheidung des BfArM",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Bewertungsentscheidung des BfArM",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Es wurden keine Patientinnen und Patienten über 65 Jahre in die Studie eingeschlossen, weshalb die endgültige Aufnahme auf „Erwachsene zwischen 18 und 65 Jahren“ beschränkt wird."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Bewertungsentscheidung des BfArM",
+      "field_label": "Bewertungsentscheidung des BfArM",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Bewertungsentscheidung des BfArM",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Entsprechend bewertet das BfArM die in § 139e des Fünften Buches Sozialgesetzbuch (SGB V) sowie in der DiGAV festgelegten Voraussetzungen zur endgültigen Aufnahme in das Verzeichnis nach § 139e Absatz 1 SGB V für Erwachsene zwischen 18 und 65 Jahren in Bezug auf den positiven Versorgungseffekt „Verbesserung des Gesundheitszustands“ als erfüllt."
+    },
+    {
+      "content_type": "heading",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Angaben zum Medizinprodukt",
+      "field_label": "Angaben zum Medizinprodukt",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Angaben zum Medizinprodukt",
+      "subsection_title": "",
+      "tag": "h3",
+      "text": "Angaben zum Medizinprodukt"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Angaben zum Medizinprodukt",
+      "field_label": "Angaben zum Medizinprodukt",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Angaben zum Medizinprodukt",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Da als DiGA nur bereits CE-gekennzeichnete Medizinprodukte der Risikoklassen I, IIa und IIb in Frage kommen, sind im Folgenden wichtige Angaben zum Medizinprodukt aufgeführt."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Angaben zum Medizinprodukt",
+      "field_label": "Angaben zum Medizinprodukt",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Angaben zum Medizinprodukt",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Invirto - Die Therapie gegen Angst ist ein Medizinproduktesystem, das eine Softwareanwendung und eine VR-Brille umfasst. Das Medizinproduktesystem bietet Patient:innen psychotherapeutische Informationen und Strategien an und ermöglicht ihnen eine Behandlung psychischer Störungen (z. B. Angststörungen) zuhause. Invirto kann dabei unterstützen, die Symptome der Erkrankung zu reduzieren."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Angaben zum Medizinprodukt",
+      "field_label": "Angaben zum Medizinprodukt",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Angaben zum Medizinprodukt",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Risikoklasse I nach MDR"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Angaben zum Medizinprodukt",
+      "field_label": "Angaben zum Medizinprodukt",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Angaben zum Medizinprodukt",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "DE-MF-000019383"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Angaben zum Medizinprodukt",
+      "field_label": "Angaben zum Medizinprodukt",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Angaben zum Medizinprodukt",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Trifft nicht zu"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Angaben zum Medizinprodukt",
+      "field_label": "Angaben zum Medizinprodukt",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Angaben zum Medizinprodukt",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "PP12332I.T.A.74"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Angaben zum Medizinprodukt",
+      "field_label": "Angaben zum Medizinprodukt",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Angaben zum Medizinprodukt",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "1312332I.T.A.002023"
+    },
+    {
+      "content_type": "heading",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Weitere Informationen zur DiGA",
+      "field_label": "Weitere Informationen zur DiGA",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Weitere Informationen zur DiGA",
+      "subsection_title": "",
+      "tag": "h3",
+      "text": "Weitere Informationen zur DiGA"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Weitere Informationen zur DiGA",
+      "field_label": "Weitere Informationen zur DiGA",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Weitere Informationen zur DiGA",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "In dieser Rubrik wird u.a. erläutert, wie die DiGA wirkt, welche Funktionen sie umfasst und welche medizinischen Einrichtungen an ihrer Entwicklung beteiligt waren."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Weitere Informationen zur DiGA",
+      "field_label": "Weitere Informationen zur DiGA",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Weitere Informationen zur DiGA",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "++ Was ist Invirto und kann es bei meiner Angst helfen? Invirto ist eine Therapie gegen Angst, die dir eine professionelle Behandlung einer Angststörung zu Hause ermöglicht. Mit Invirto kannst du also sofort beginnen, etwas gegen deine Angst zu tun. In der App wird dir gezeigt, wie du deine Ängste bewältigen kannst und welche Techniken dir für einen angstfreien Alltag helfen können. Invirto besteht aus der Invirto-App und der Invirto-VR-Brille. Invirto basiert vollständig auf wissenschaftlich für die Angstbehandlung anerkannten Inhalten und stellt eine Therapie gegen Angststörung für zu Hause dar. - ++ Wie funktioniert Invirto? Die Wirksamkeit der sogenannten Verhaltenstherapie mit Expositionstraining gehört gemäß der medizinischen S3-Leitlinie \"Behandlung von Angststörungen\" zu den am besten erforschten Therapien. Mit Invirto bringen wir dir diese leitlinienbasierte Angsttherapie nach Hause. Wir geben dir in Audiolektionen, Therapeutenvideos und Übungen hilfreiche Informationen und Strategien an die Hand, um dir eine Bewältigung deiner Angst zu ermöglichen. Außerdem wirst du mit Hilfe von Simulationen in der virtuellen Realität auf deinem Smartphone neue Erfahrungen mit deiner Angst machen können. - ++ Inhalte von Invirto Die Invirto App bietet dir Inhalte und Zielsetzung für die Behandlung deiner Angststörung wie eine klassische Psychotherapie. Du absolvierst in der App nacheinander Kurseinheiten, die dir die als wissenschaftlich wirksam erwiesene Inhalte von verschiedenen Expertinnen und Experten für die Behandlung von Angststörungen vermitteln. In Lektionen erhältst du in der App Informationen von einer Psychotherapeutin zu deiner Erkrankung, zu Faktoren, die auf die Angst wirken und zu Strategien, wie du gegen die Angst vorgehen kannst. Je mehr du über deine Angststörung weißt, desto besser! Zu jeder Lektion gibt es mindestens ein Experiment, in dem Behandlungsexperten für dich die effektivsten Strategien gegen eine Angststörung zusammengestellt haben. Eine Psychotherapeutin erklärt dir dort, wie du diese Strategien in deinem Alltag anwendest. Mit Invirto soll sich nachhaltig etwas an deiner Angststörung verändern. Deshalb sind diese Experimente besonders wichtig. Sie erlauben es dir, nicht nur theoretisch über deine Angst zu lernen, sondern auch Übungen zur Angstbewältigung in den Alltag zu übertragen. - ++ Wie starte ich mit Invirto? Du startest mit Invirto nach einer Diagnostik durch Ärztinnen oder Psychotherapeutinnen. Falls du bereits eine Diagnostik absolviert oder Fragen zu Invirto hast, kannst du uns eine E-Mail an kontakt@invirto.de schicken."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Weitere Informationen zur DiGA",
+      "field_label": "Weitere Informationen zur DiGA",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Weitere Informationen zur DiGA",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "1. Digitale Verhaltenstherapie mit Expositionstraining für Angststörungen. 2. Auswahlmöglichkeit einer Therapeutin / eines Therapeuten für die begleitenden Lernvideos. 3. Kursprogramm als Video- und Audiolektionen (mehr als 14 Stunden Material). 4. Informationstool, um therapeutische Inhalte und Techniken zu vermitteln. 5. Individuelles Kursprogramm für die Angststörung. 6. Expositionsübungen in der virtuellen Realität, um zu Hause zu üben."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Weitere Informationen zur DiGA",
+      "field_label": "Weitere Informationen zur DiGA",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Weitere Informationen zur DiGA",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Universitätsklinikum Schleswig-Holstein Zentrum für integrative Psychiatrie Ratzeburger Allee 160 23538 Lübeck"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Weitere Informationen zur DiGA",
+      "field_label": "Weitere Informationen zur DiGA",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Weitere Informationen zur DiGA",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "1. Bandelow B, Wiltink J, Alpers GW, Benecke C, Deckert J, Eckhardt-Henn A, et al. Deutsche S3-Leitlinie Behandlung von Angststörungen. 2014 - 2. Bennett-Levy JE, Butler GE, Fennell ME, Hackman AE, Mueller ME, Westbrook DE. Oxford guide to behavioural experiments in cognitive therapy. Oxford University Press; 2004 - 3. Hagena S, Gebauer M. Angststörungen. 2014 - 4. Helbig-Lang S. Psychotherapeutische Hausaufgaben: Techniken der Verhaltenstherapie: mit E-book inside und Arbeitsmaterial. Beltz Verlag; 2015 - 5. Lang T, Helbig-Lang S, Westphal D, Gloster AT, Wittchen H-U. Expositionsbasierte Therapie der Panikstörung mit Agoraphobie. Hogrefe Verlag; 2018 - 6. Neudeck P. Expositionsverfahren: Techniken der Verhaltenstherapie: mit E-Book inside und Arbeitsmaterial. Beltz; 2015 - 7. Schweiger U. Metakognitive Therapie bei Angststörungen und Depression. 2012 - 8. Stangier U, Heidenreich T, Peitz M. Soziale Phobien. 2008"
+    },
+    {
+      "content_type": "heading",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Beteiligung vom medizinischen Fachpersonal",
+      "field_label": "Beteiligung vom medizinischen Fachpersonal",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Beteiligung vom medizinischen Fachpersonal",
+      "subsection_title": "",
+      "tag": "h3",
+      "text": "Beteiligung vom medizinischen Fachpersonal"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Beteiligung vom medizinischen Fachpersonal",
+      "field_label": "Beteiligung vom medizinischen Fachpersonal",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Beteiligung vom medizinischen Fachpersonal",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Im Folgenden erhalten Sie Information, wie medizinisches Fachpersonal Sie bei der Nutzung der DiGA unterstützt."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Beteiligung vom medizinischen Fachpersonal",
+      "field_label": "Beteiligung vom medizinischen Fachpersonal",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Beteiligung vom medizinischen Fachpersonal",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Als Arzt oder als Ärztin können Sie Invirto verschreiben. Die primären Nutzer von Invirto sind Ihre Patientinnen. - ++ Der Ablauf der Verschreibung - Invirto wird nach einer Diagnostik einer der folgenden Angststörungen von Psychotherapeutinnen oder Ärztinnen verschrieben: Agoraphobie mit oder ohne Panikstörung (F40.00, F40.01), Panikstörung (F41.0) und soziale Phobie (F40.1). Zusätzlich werden die Kontraindikationen konsiliarisch oder durch die behandelnde ÄrztIn selbst ausgeschlossen. - ++ Der Ablauf der Therapie und Inhalte der Versorgung - Nach einer Verschreibung können PatientInnen selbständig mit der Therapie starten. Die PatientInnen sind der hauptsächliche Nutzer der digitalen Gesundheitsanwendung. PatientInnen können während der Nutzung der Applikation Gespräche von PsychotherapeutInnen, PsychiaterInnen oder ÄrztInnen erhalten."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Beteiligung vom medizinischen Fachpersonal",
+      "field_label": "Beteiligung vom medizinischen Fachpersonal",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Beteiligung vom medizinischen Fachpersonal",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Als Psychotherapeut/Psychotherapeutin können Sie Invirto sowohl verschreiben als auch in der eigenen Therapie anbieten. Falls der Verschreibungsprozess neu für Sie ist, kontaktieren Sie uns gerne unter therapie@invirto.de und wir unterstützen Sie gerne. - ++ Der Ablauf der Verschreibung - Invirto wird nach einer Psychodiagnostik einer der folgenden Angststörungen von Psychotherapeutinnen oder Ärztinnen verschrieben: Agoraphobie ohne oder mit Panikstörung (F40.00, F40.01), Panikstörung (F41.0) und soziale Phobie (F40.1). Zusätzlich werden die Kontraindikationen ausgeschlossen. - ++ Der Ablauf der Therapie und Inhalte der Versorgung - Nach einer Verschreibung können PatientInnen selbständig mit der Therapie starten. Die PatientInnen sind der hauptsächliche Nutzer der digitalen Gesundheitsanwendung. PatientInnen können während der Nutzung der Applikation Gespräche von PsychotherapeutInnen, PsychiaterInnen oder ÄrztInnen erhalten."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Beteiligung vom medizinischen Fachpersonal",
+      "field_label": "Beteiligung vom medizinischen Fachpersonal",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Beteiligung vom medizinischen Fachpersonal",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Ja"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Beteiligung vom medizinischen Fachpersonal",
+      "field_label": "Beteiligung vom medizinischen Fachpersonal",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Beteiligung vom medizinischen Fachpersonal",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Trifft nicht zu"
+    },
+    {
+      "content_type": "heading",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Anwendungshinweise",
+      "field_label": "Anwendungshinweise",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Anwendungshinweise",
+      "subsection_title": "",
+      "tag": "h3",
+      "text": "Anwendungshinweise"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Anwendungshinweise",
+      "field_label": "Anwendungshinweise",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Anwendungshinweise",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Die folgenden Hinweise sind wichtig für die sichere Anwendung der DiGA. Sie beschreiben z.B., was bei der Anwendung zu beachten ist, in welchen Fällen die DiGA nicht angewendet werden darf und welche Anwendungsdauer vom Hersteller empfohlen wird."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Anwendungshinweise",
+      "field_label": "Anwendungshinweise",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Anwendungshinweise",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Qualitätsmerkmale der Invirto-Therapie: - - Kostenloses Einführungstraining und Gesprächsleitfäden für neue Behandelnde - Wiederholte Erhebung von Verlaufsdiagnostik - Vorbereitung auf die Übungsphase und Expositionsübung - Abschlussgespräch zur DiGA"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Anwendungshinweise",
+      "field_label": "Anwendungshinweise",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Anwendungshinweise",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Eine Behandlung mit Invirto ist nach einer Einzelfallprüfung der folgenden relativen Kontraindikationen durch den behandelnden Arzt oder die behandelnde Ärztin möglich: - • I10-I15: Hypertonie (muss ärztlich eingestellt sein) • G40-G47: Episodische und paroxysmale Krankheiten des Nervensystems (muss stabil eingestellt und vom Neurologen freigegeben sein) • F06.3: Organische affektive Störungen • F06.4: Organische Angststörung • F10.1: Psychische und Verhaltensstörungen durch Alkohol: Schädlicher Gebrauch • F12.1: Psychische und Verhaltensstörungen durch Cannabinoide: Schädlicher Gebrauch • F33.2 Rezidivierende depressive Störung, gegenwärtig schwere Episode ohne psychotische Symptome • F43 Reaktion auf schwere Belastungen und Anpassungsstörungen • F44: Dissoziative Störungen • H90: Hörverlust durch Schallleitungs- oder Schallempfindungsstörung (nach Freigabe durch HNO-Arztes) • Bei allen Herz-, Kreislauferkrankungen (I00-I99), die nicht in den absoluten Kontraindikationen genannt werden sollte eine Abklärung und Freigabe durch den behandelnden Arzt bzw. durch eine Kardiologin erfolgen. • J40-J47: Chronischen Krankheiten der unteren Atemwege • Bestehende oder vermutete Schwangerschaft • Bei akuter Eigengefährdung oder deutlich selbstverletzenden Tendenzen • Bei Rauschzuständen (unter dem Einfluss psychotroper Substanzen) • Bei nicht vorhandener Absprachefähigkeit, Realitätsverlust, Wahn oder Halluzinationen • Bei starken und unkontrollierten dissoziativen Zuständen, bzw. nur bei Vorhandensein antidissoziativer Skills und Fähigkeiten im Umgang mit den Symptomen"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Anwendungshinweise",
+      "field_label": "Anwendungshinweise",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Anwendungshinweise",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Es sollten alle Inhalte der Invirto App absolviert werden. Die Verschreibung von 90 Tagen gibt den Nutzerinnen und Nutzern eine zeitliche Flexibilität für die Module."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Anwendungshinweise",
+      "field_label": "Anwendungshinweise",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Anwendungshinweise",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Es besteht keine feste Höchstdauer der Nutzung. Diese richtet sich nach der Verordnung und der geplanten Therapiedauer."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Anwendungshinweise",
+      "field_label": "Anwendungshinweise",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Anwendungshinweise",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Invirto ist ein medizinproduktrechtliches System, bestehend aus der Invirto-App und der Invirto-VR-Brille. Für die Nutzung werden ein eigenes Smartphone und eigene Kopfhörer benötigt. Es ist für Smartphones mit den folgenden Voraussetzungen geeignet: - Betriebssysteme: Android (mindestens Version 8.1) oder iOS (mindestens Version 15.0). - Hardware: Gyroskop muss im Smartphone vorhanden sein. Hinweis: Gyroskope existieren in den meisten gängigen Smartphones. - Freier Speicherplatz: Mindestens 1 GB. - Eigene Kopfhörer müssen mit dem Smartphone (per Kabel oder Bluetooth) verbunden werden können."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Anwendungshinweise",
+      "field_label": "Anwendungshinweise",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Anwendungshinweise",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Gemäß § 20 DSGVO haben Nutzerinnen das Recht Ihre personenbezogenen Daten in einem strukturierten, gängigen und maschinenlesbaren Format zu erhalten und zu portieren. Nutzerinnen und Nutzer schicken hierfür eine entsprechende Anfrage an dataprotection@invirto.de und bekommen innerhalb von 10 Werktagen eine Antwort. Link zur Datenschutzerklärung: https://invirto.de/appdatenschutz.html Der Link zur Datenschutzerklärung ist auch in der DiGA hinterlegt."
+    },
+    {
+      "content_type": "heading",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Angaben zum Preis",
+      "field_label": "Angaben zum Preis",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Angaben zum Preis",
+      "subsection_title": "",
+      "tag": "h3",
+      "text": "Angaben zum Preis"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Angaben zum Preis",
+      "field_label": "Angaben zum Preis",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Angaben zum Preis",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Die Anwendung der DiGA ist mit Kosten verbunden, denen unterschiedliche Preismodelle zugrunde liegen können. Nachfolgend sehen Sie eine Übersicht der Kosten, die durch die gesetzliche Krankenversicherung übernommen werden. Außerdem ggfs. weitere, durch Sie selbst aufzubringende Kosten, sofern Sie bestimmte zusätzlich angebotene und von der Verschreibung nicht abgedeckte Leistungen in Anspruch nehmen möchten."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Angaben zum Preis",
+      "field_label": "Angaben zum Preis",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Angaben zum Preis",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Kosten (z. B. Starterpaket) mit Hardware für 90 Tage"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Angaben zum Preis",
+      "field_label": "Angaben zum Preis",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Angaben zum Preis",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "220,00 €"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Angaben zum Preis",
+      "field_label": "Angaben zum Preis",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Angaben zum Preis",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Gemäß der CE-Zertifizierung der digitalen Gesundheitsanwendung Invirto sind neben der Invirto-App auch die Invirto-VR-Brille Zubehör und damit Teil der System- und Behandlungseinheit. Diese stellt der Hersteller den Nutzern der digitalen Gesundheitsanwendung zur Verfügung. Invirto ist als System und Behandlungseinheit vollständig erstattungsfähig."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Angaben zum Preis",
+      "field_label": "Angaben zum Preis",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Angaben zum Preis",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Trifft nicht zu"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen zur digitalen Gesundheitsanwendung > Angaben zum Preis",
+      "field_label": "Angaben zum Preis",
+      "main_section": "Weitere Informationen zur digitalen Gesundheitsanwendung",
+      "section_title": "Angaben zum Preis",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Es fallen keine Mehrkosten für den Patienten an."
+    },
+    {
+      "content_type": "heading",
+      "display_path": "Informationen zum positiven Versorgungseffekt",
+      "field_label": "Informationen zum positiven Versorgungseffekt",
+      "main_section": "Informationen zum positiven Versorgungseffekt",
+      "section_title": "",
+      "subsection_title": "",
+      "tag": "h2",
+      "text": "Informationen zum positiven Versorgungseffekt"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zum positiven Versorgungseffekt",
+      "field_label": "Informationen zum positiven Versorgungseffekt",
+      "main_section": "Informationen zum positiven Versorgungseffekt",
+      "section_title": "",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Um in dieses Verzeichnis aufgenommen und damit durch die gesetzliche Krankenversicherung bezahlt zu werden, muss der Antragsteller u.a. angeben, zu welchem „positiven Versorgungseffekt“ die Anwendung seiner DiGA führt. Solche direkten Verbesserungen für Patienten können entweder medizinischer Art sein (z.B. Verringerung von Schmerzen, Beitrag zur Heilung der Erkrankung) oder den Erkennungs- und Behandlungsprozess direkt unterstützen und erleichtern (z.B. Informationen zur individuellen Erkrankungssituation, Unterstützung bei der Einhaltung der zwischen Patient und Arzt gemeinsam vereinbarten therapeutischen Maßnahmen)."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zum positiven Versorgungseffekt",
+      "field_label": "Informationen zum positiven Versorgungseffekt",
+      "main_section": "Informationen zum positiven Versorgungseffekt",
+      "section_title": "",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Im Folgenden finden Sie Informationen zu dem/den vom Hersteller angegebenen positiven Versorgungseffekt/en aus diesen Bereichen (medizinischer Nutzen bzw. patientenrelevante Struktur- und Verfahrensverbesserung) sowie dazu, auf welche Weise dies ggfs. bereits wissenschaftlich nachgewiesen wurde."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zum positiven Versorgungseffekt",
+      "field_label": "Informationen zum positiven Versorgungseffekt",
+      "main_section": "Informationen zum positiven Versorgungseffekt",
+      "section_title": "",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Falls der positive Versorgungseffekt noch nicht abschließend nachgewiesen aber bereits so plausibel dargelegt wurde, dass die DiGA befristet zur entsprechenden Erprobung aufgenommen wurde, wird angegeben, für welchen Zeitraum dies erfolgt ist."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zum positiven Versorgungseffekt",
+      "field_label": "Informationen zum positiven Versorgungseffekt",
+      "main_section": "Informationen zum positiven Versorgungseffekt",
+      "section_title": "",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Sofern (auch) ein Nachweis zum Erhalt der Erwerbsfähigkeit für die DiGA erbracht wurde oder eine Nachweisführung geplant ist, finden Sie hier eine Beschreibung und nähere Angaben zum Nachweis sowie zum Studiendesign."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zum positiven Versorgungseffekt",
+      "field_label": "Informationen zum positiven Versorgungseffekt",
+      "main_section": "Informationen zum positiven Versorgungseffekt",
+      "section_title": "",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Sofern die DiGA (auch) ein diagnostisches Instrument darstellt, also mindestens in Teilen dazu vorgesehen ist, Informationen z.B. für die Erkennung oder Diagnose von Krankheitszuständen zu liefern, hat der Hersteller dies benannt und beschrieben sowie Sensitivität und Spezifität als wichtige Bewertungsgrößen angegeben."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zum positiven Versorgungseffekt",
+      "field_label": "Informationen zum positiven Versorgungseffekt",
+      "main_section": "Informationen zum positiven Versorgungseffekt",
+      "section_title": "",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Medizinischer Nutzen"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zum positiven Versorgungseffekt",
+      "field_label": "Informationen zum positiven Versorgungseffekt",
+      "main_section": "Informationen zum positiven Versorgungseffekt",
+      "section_title": "",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Verbesserung des Gesundheitszustands"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zum positiven Versorgungseffekt",
+      "field_label": "Informationen zum positiven Versorgungseffekt",
+      "main_section": "Informationen zum positiven Versorgungseffekt",
+      "section_title": "",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Invirto hilft Patientinnen und Patienten mit einer Agoraphobie, Panikstörung oder sozialen Phobie dabei, ihre Angstsymptome zu reduzieren. - Angstpatientinnen und Angstpatienten leiden unter körperlichen und psychischen Angstsymptomen und vermeiden aufgrund ihrer Angst viele Orte und Situationen. Das schränkt ihr Leben stark ein. - Invirto setzt genau an dieser Stelle an und hilft Patientinnen und Patienten dabei, ihre Angst zu verstehen, die Vermeidung abzubauen und die angstbesetzten Orte und Situationen wieder aufzusuchen."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zum positiven Versorgungseffekt",
+      "field_label": "Informationen zum positiven Versorgungseffekt",
+      "main_section": "Informationen zum positiven Versorgungseffekt",
+      "section_title": "",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Patient/Population: Patientinnen und Patienten zwischen 18 und 65 Jahren mit Agoraphobie (mit und ohne Panikstörung), Panikstörung oder sozialer Phobie - Intervention: „Invirto“ Behandlung digitale störungsspezifische Verhaltenstherapie mit Expositionstraining - Control: Vergleich gegen aktive Kontrollgruppe (Wartezeit mit bis zu 6 Stunden therapeutischen Kontakten) - Outcomes: Reduktion der Angstsymptomatik; Verbesserung des Funktionsniveaus im Alltag (psychische, soziale und berufliche Funktion); Verbesserung allgemeiner Gesundheitszustand und Lebensqualität nach 6 Monaten"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zum positiven Versorgungseffekt",
+      "field_label": "Informationen zum positiven Versorgungseffekt",
+      "main_section": "Informationen zum positiven Versorgungseffekt",
+      "section_title": "",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Die Wirksamkeit der Invirto Therapie wurde im Rahmen einer klinischen Studie, die durch ein Universitätsklinikum durchgeführt wurde, untersucht. Zur Beurteilung der Wirksamkeit wurden Patientinnen und Patienten mit Angststörungen, die die Invirto Therapie nutzten, mit einer aktiven Kontrollgruppe, welche die Invirto Therapie nicht nutzte, verglichen. - Vorgehen: Die Teilnehmerinnen und Teilnehmer der Studie wurden zufällig einer von zwei Gruppen zugeordnet. Die erste Gruppe erhielt sofort die Invirto Therapie. Die zweite Gruppe erhielt die Invirto Therapie nach einer Wartezeit von 6 Monaten. Während dieser Wartezeit erhielt die zweite Gruppe regelmäßige Gespräche mit einer Psychotherapeutin bzw. einem Psychotherapeuten. Alle Teilnehmerinnen und Teilnehmer beantworteten zu Studienbeginn, nach 2 Monaten sowie nach 6 Monaten Fragebögen. Diese Fragebögen erfassen folgende Endpunkte: - Reduktion der allgemeinen Angstsymptomatik - Reduktion der spezifischen Angstsymptomatik - Reduktion der Depressionssymptomatik - Verbesserung des Funktionsniveaus - Verbesserung der Lebensqualität - Patientinnen und Patienten: Insgesamt nahmen 297 Patientinnen und Patienten an der Studie teil, die an einer Agoraphobie mit/ohne Panikstörung (n=103), einer Panikstörung (n=84) oder einer Sozialen Phobie (n=110) litten und mindestens 18 Jahre alt waren. - Intervention: Die Invirto Therapie besteht aus einer digitalen störungsspezifischen Verhaltenstherapie mit Expositionstraining. - Hauptergebnis (primärer Endpunkt): Die klinische Studie zeigt, dass die Invirto Therapie nach 6 Monaten zu einer signifikanten Reduktion der allgemeinen Angstsymptomatik führt. - Weitere Ergebnisse (sekundäre Endpunkte): Die klinische Studie zeigt außerdem, dass die Invirto Therapie zu einer signifikanten Reduktion der spezifischen Angstsymptome bzw. des Schweregrads von Agoraphobie und Panikstörungen sowie des Schweregrads der Sozialen Phobie nach 6 Monaten führt. Auch begleitende depressive Symptome reduziert die Invirto Therapie signifikant. - Insgesamt zeigt die Studie, dass die Invirto Therapie wirksam bei Angststörungen und begleitender Depression ist.Die Studie wurde im internationalen Studienregister Clinical Trials unter der folgenden Nummer registriert: NCT05510804."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zum positiven Versorgungseffekt",
+      "field_label": "Informationen zum positiven Versorgungseffekt",
+      "main_section": "Informationen zum positiven Versorgungseffekt",
+      "section_title": "",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Für mehr Informationen zu den Ergebnissen siehe Abschnitt “Bewertungsentscheidung des BfArM”."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zum positiven Versorgungseffekt",
+      "field_label": "Informationen zum positiven Versorgungseffekt",
+      "main_section": "Informationen zum positiven Versorgungseffekt",
+      "section_title": "",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Efficacy of an App-based CBT Featuring Virtual Reality for Anxiety Disorders (ALISA), Universitätsklinikum Schleswig-Holstein, Zentrum für integrative Psychiatrie, Campus Lübeck."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zum positiven Versorgungseffekt",
+      "field_label": "Informationen zum positiven Versorgungseffekt",
+      "main_section": "Informationen zum positiven Versorgungseffekt",
+      "section_title": "",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Universitätsklinikum Schleswig-Holstein (UKSH): Das Zentrum für integrative Psychiatrie hat als spezialisiertes Behandlungszentrum für die Behandlung von Angststörungen langjährige Erfahrung in deren Diagnostik, Behandlung und klinische Forschung. In einem durch die UKSH Förderstiftung 2017 geförderten, gemeinsamen Vorläuferprojekt sammelte das Klinikzentrum unter anderem Erfahrung in der Behandlung von Phobien mit Virtual Reality."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zum positiven Versorgungseffekt",
+      "field_label": "Informationen zum positiven Versorgungseffekt",
+      "main_section": "Informationen zum positiven Versorgungseffekt",
+      "section_title": "",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Nein"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zum positiven Versorgungseffekt",
+      "field_label": "Informationen zum positiven Versorgungseffekt",
+      "main_section": "Informationen zum positiven Versorgungseffekt",
+      "section_title": "",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "24 Monate (12 Monate initial, 12 Monate Verlängerung)"
+    },
+    {
+      "content_type": "heading",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit",
+      "field_label": "Informationen zu Datenschutz und Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "",
+      "subsection_title": "",
+      "tag": "h2",
+      "text": "Informationen zu Datenschutz und Datensicherheit"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit",
+      "field_label": "Informationen zu Datenschutz und Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Hier finden Sie nähere Informationen zu den Angaben des Herstellers zu den wichtigen Anforderungen an Datenschutz und Datensicherheit der DiGA. Dazu hat der Gesetzgeber für den Bereich Datenschutz eine Checkliste der wichtigsten Fragen vorgesehen, die im Folgenden zusammen mit den Antworten des DiGA-Herstellers wiedergegeben wird. Die Anforderungen an die Datensicherheit werden durch Vorlage eines Zertifikats gemäß § 139e Absatz 10 Fünftes Buch Sozialgesetzbuch nachgewiesen. Detaillierte Informationen zu den einzelnen Anforderungen können Sie auf der Webseite des Bundesamts für Sicherheit in der Informationstechnik unter der Technischen Richtlinie \"BSI TR-03161\" finden: https://www.bsi.bund.de/dok/TR-03161 Bis zur Vorlage des Zertifikats gelten für den Bereich Datensicherheit die Anforderungen der nachfolgend dargestellten Checkliste."
+    },
+    {
+      "content_type": "heading",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "h3",
+      "text": "Datenschutz"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Trifft nicht zu"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Die Nutzung ist ausschließlich auf privaten, registrierten Geräten zulässig. Bei der Registrierung eines neuen Geräts wird eine E-Mail an die Patientin versandt, mit der diese die Registrierung des neuen Geräts bestätigt. So wird sichergestellt, dass nur von Patienten autorisierte Geräte die Gesundheitsanwendung nutzen können."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datenschutz",
+      "field_label": "Datenschutz",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datenschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "heading",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "h3",
+      "text": "Datensicherheit"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Trifft nicht zu"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Die digitale Gesundheitsanwendung sieht keine unterschiedlichen Nutzerrollen vor."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Trifft nicht zu"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Die digitale Gesundheitsanwendung erlaubt keinen Upload von Dateien."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Trifft nicht zu"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Die digitale Gesundheitsanwendung tauscht keine Daten mit externer Hardware aus."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Informationen zu Datenschutz und Datensicherheit > Datensicherheit",
+      "field_label": "Datensicherheit",
+      "main_section": "Informationen zu Datenschutz und Datensicherheit",
+      "section_title": "Datensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Nein"
+    },
+    {
+      "content_type": "heading",
+      "display_path": "Weitere Informationen",
+      "field_label": "Weitere Informationen",
+      "main_section": "Weitere Informationen",
+      "section_title": "",
+      "subsection_title": "",
+      "tag": "h2",
+      "text": "Weitere Informationen"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen",
+      "field_label": "Weitere Informationen",
+      "main_section": "Weitere Informationen",
+      "section_title": "",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Hier finden Sie nähere Informationen zu den besonderen Anforderungen an Interoperabilität, Robustheit, Verbraucherschutz, Nutzerfreundlichkeit und Barrierefreiheit sowie an die Unterstützung der Leistungserbringenden, die Qualität der medizinischen Inhalte und die Gewährleistung der Patientensicherheit."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen",
+      "field_label": "Weitere Informationen",
+      "main_section": "Weitere Informationen",
+      "section_title": "",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Dazu hat der Gesetzgeber eine Checkliste der wichtigsten Fragen vorgesehen, die im Folgenden zusammen mit den Antworten des DiGA-Herstellers wiedergegeben wird."
+    },
+    {
+      "content_type": "heading",
+      "display_path": "Weitere Informationen > Angaben zur Interoperabilität",
+      "field_label": "Angaben zur Interoperabilität",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zur Interoperabilität",
+      "subsection_title": "",
+      "tag": "h3",
+      "text": "Angaben zur Interoperabilität"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Angaben zur Interoperabilität",
+      "field_label": "Angaben zur Interoperabilität",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zur Interoperabilität",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Angaben zur Interoperabilität",
+      "field_label": "Angaben zur Interoperabilität",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zur Interoperabilität",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Angaben zur Interoperabilität",
+      "field_label": "Angaben zur Interoperabilität",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zur Interoperabilität",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Trifft nicht zu"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Angaben zur Interoperabilität",
+      "field_label": "Angaben zur Interoperabilität",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zur Interoperabilität",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Im Rahmen der bestimmungsgemäßen Nutzung der digitalen Gesundheitsanwendung ist nicht vorgesehen, dass die digitale Gesundheitsanwendung Daten mit vom Versicherten genutzten Medizingeräten oder mit vom Versicherten getragenen Sensoren zur Messung und Übertragung von Vitalwerten (Wearables) austauscht."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Angaben zur Interoperabilität",
+      "field_label": "Angaben zur Interoperabilität",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zur Interoperabilität",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "heading",
+      "display_path": "Weitere Informationen > Angaben zur Robustheit",
+      "field_label": "Angaben zur Robustheit",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zur Robustheit",
+      "subsection_title": "",
+      "tag": "h3",
+      "text": "Angaben zur Robustheit"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Angaben zur Robustheit",
+      "field_label": "Angaben zur Robustheit",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zur Robustheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Angaben zur Robustheit",
+      "field_label": "Angaben zur Robustheit",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zur Robustheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Angaben zur Robustheit",
+      "field_label": "Angaben zur Robustheit",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zur Robustheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Trifft nicht zu"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Angaben zur Robustheit",
+      "field_label": "Angaben zur Robustheit",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zur Robustheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Die digitale Gesundheitsanwendung ist nicht in der Lage, Daten aus Medizingeräten oder Sensoren oder aus anderen externen Quellen zu erfassen und sieht auch keine Eingabe von Daten vor."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Angaben zur Robustheit",
+      "field_label": "Angaben zur Robustheit",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zur Robustheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Trifft nicht zu"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Angaben zur Robustheit",
+      "field_label": "Angaben zur Robustheit",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zur Robustheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Die digitale Gesundheitsanwendung ist nicht in der Lage, Daten aus Medizingeräten oder Sensoren zu erfassen."
+    },
+    {
+      "content_type": "heading",
+      "display_path": "Weitere Informationen > Angaben zum Verbraucherschutz",
+      "field_label": "Angaben zum Verbraucherschutz",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zum Verbraucherschutz",
+      "subsection_title": "",
+      "tag": "h3",
+      "text": "Angaben zum Verbraucherschutz"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Angaben zum Verbraucherschutz",
+      "field_label": "Angaben zum Verbraucherschutz",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zum Verbraucherschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Angaben zum Verbraucherschutz",
+      "field_label": "Angaben zum Verbraucherschutz",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zum Verbraucherschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Angaben zum Verbraucherschutz",
+      "field_label": "Angaben zum Verbraucherschutz",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zum Verbraucherschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Angaben zum Verbraucherschutz",
+      "field_label": "Angaben zum Verbraucherschutz",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zum Verbraucherschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Angaben zum Verbraucherschutz",
+      "field_label": "Angaben zum Verbraucherschutz",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zum Verbraucherschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Angaben zum Verbraucherschutz",
+      "field_label": "Angaben zum Verbraucherschutz",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zum Verbraucherschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Angaben zum Verbraucherschutz",
+      "field_label": "Angaben zum Verbraucherschutz",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zum Verbraucherschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Angaben zum Verbraucherschutz",
+      "field_label": "Angaben zum Verbraucherschutz",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zum Verbraucherschutz",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "heading",
+      "display_path": "Weitere Informationen > Angaben zu Nutzerfreundlichkeit und Barrierefreiheit",
+      "field_label": "Angaben zu Nutzerfreundlichkeit und Barrierefreiheit",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zu Nutzerfreundlichkeit und Barrierefreiheit",
+      "subsection_title": "",
+      "tag": "h3",
+      "text": "Angaben zu Nutzerfreundlichkeit und Barrierefreiheit"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Angaben zu Nutzerfreundlichkeit und Barrierefreiheit",
+      "field_label": "Angaben zu Nutzerfreundlichkeit und Barrierefreiheit",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zu Nutzerfreundlichkeit und Barrierefreiheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Angaben zu Nutzerfreundlichkeit und Barrierefreiheit",
+      "field_label": "Angaben zu Nutzerfreundlichkeit und Barrierefreiheit",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zu Nutzerfreundlichkeit und Barrierefreiheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Angaben zu Nutzerfreundlichkeit und Barrierefreiheit",
+      "field_label": "Angaben zu Nutzerfreundlichkeit und Barrierefreiheit",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zu Nutzerfreundlichkeit und Barrierefreiheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "heading",
+      "display_path": "Weitere Informationen > Unterstützung der Leistungserbringende",
+      "field_label": "Unterstützung der Leistungserbringende",
+      "main_section": "Weitere Informationen",
+      "section_title": "Unterstützung der Leistungserbringende",
+      "subsection_title": "",
+      "tag": "h3",
+      "text": "Unterstützung der Leistungserbringende"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Unterstützung der Leistungserbringende",
+      "field_label": "Unterstützung der Leistungserbringende",
+      "main_section": "Weitere Informationen",
+      "section_title": "Unterstützung der Leistungserbringende",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Unterstützung der Leistungserbringende",
+      "field_label": "Unterstützung der Leistungserbringende",
+      "main_section": "Weitere Informationen",
+      "section_title": "Unterstützung der Leistungserbringende",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Unterstützung der Leistungserbringende",
+      "field_label": "Unterstützung der Leistungserbringende",
+      "main_section": "Weitere Informationen",
+      "section_title": "Unterstützung der Leistungserbringende",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "heading",
+      "display_path": "Weitere Informationen > Angaben zur Qualität der medizinischen Inhalte",
+      "field_label": "Angaben zur Qualität der medizinischen Inhalte",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zur Qualität der medizinischen Inhalte",
+      "subsection_title": "",
+      "tag": "h3",
+      "text": "Angaben zur Qualität der medizinischen Inhalte"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Angaben zur Qualität der medizinischen Inhalte",
+      "field_label": "Angaben zur Qualität der medizinischen Inhalte",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zur Qualität der medizinischen Inhalte",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Angaben zur Qualität der medizinischen Inhalte",
+      "field_label": "Angaben zur Qualität der medizinischen Inhalte",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zur Qualität der medizinischen Inhalte",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Angaben zur Qualität der medizinischen Inhalte",
+      "field_label": "Angaben zur Qualität der medizinischen Inhalte",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zur Qualität der medizinischen Inhalte",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Angaben zur Qualität der medizinischen Inhalte",
+      "field_label": "Angaben zur Qualität der medizinischen Inhalte",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zur Qualität der medizinischen Inhalte",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Angaben zur Qualität der medizinischen Inhalte",
+      "field_label": "Angaben zur Qualität der medizinischen Inhalte",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zur Qualität der medizinischen Inhalte",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Angaben zur Qualität der medizinischen Inhalte",
+      "field_label": "Angaben zur Qualität der medizinischen Inhalte",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zur Qualität der medizinischen Inhalte",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Angaben zur Qualität der medizinischen Inhalte",
+      "field_label": "Angaben zur Qualität der medizinischen Inhalte",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zur Qualität der medizinischen Inhalte",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Angaben zur Qualität der medizinischen Inhalte",
+      "field_label": "Angaben zur Qualität der medizinischen Inhalte",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zur Qualität der medizinischen Inhalte",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Angaben zur Qualität der medizinischen Inhalte",
+      "field_label": "Angaben zur Qualität der medizinischen Inhalte",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zur Qualität der medizinischen Inhalte",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Angaben zur Qualität der medizinischen Inhalte",
+      "field_label": "Angaben zur Qualität der medizinischen Inhalte",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zur Qualität der medizinischen Inhalte",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "heading",
+      "display_path": "Weitere Informationen > Angaben zur Patientensicherheit",
+      "field_label": "Angaben zur Patientensicherheit",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zur Patientensicherheit",
+      "subsection_title": "",
+      "tag": "h3",
+      "text": "Angaben zur Patientensicherheit"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Angaben zur Patientensicherheit",
+      "field_label": "Angaben zur Patientensicherheit",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zur Patientensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Angaben zur Patientensicherheit",
+      "field_label": "Angaben zur Patientensicherheit",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zur Patientensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Angaben zur Patientensicherheit",
+      "field_label": "Angaben zur Patientensicherheit",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zur Patientensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Angaben zur Patientensicherheit",
+      "field_label": "Angaben zur Patientensicherheit",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zur Patientensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Angaben zur Patientensicherheit",
+      "field_label": "Angaben zur Patientensicherheit",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zur Patientensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Weitere Informationen > Angaben zur Patientensicherheit",
+      "field_label": "Angaben zur Patientensicherheit",
+      "main_section": "Weitere Informationen",
+      "section_title": "Angaben zur Patientensicherheit",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zutreffend"
+    },
+    {
+      "content_type": "heading",
+      "display_path": "Änderungshistorie",
+      "field_label": "Änderungshistorie",
+      "main_section": "Änderungshistorie",
+      "section_title": "",
+      "subsection_title": "",
+      "tag": "h2",
+      "text": "Änderungshistorie"
+    },
+    {
+      "content_type": "heading",
+      "display_path": "Änderungshistorie > 29.12.2026 Preisänderung",
+      "field_label": "29.12.2026 Preisänderung",
+      "main_section": "Änderungshistorie",
+      "section_title": "29.12.2026 Preisänderung",
+      "subsection_title": "",
+      "tag": "h3",
+      "text": "29.12.2026 Preisänderung"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Änderungshistorie > 29.12.2026 Preisänderung",
+      "field_label": "29.12.2026 Preisänderung",
+      "main_section": "Änderungshistorie",
+      "section_title": "29.12.2026 Preisänderung",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Der Preis der Verordnungseinheiten Invirto Agoraphobie 001, Invirto Panikstörung 003 und Invirto Soziale Phobie 002 hat sich jeweils zum 01.01.2027 von 220,00 € zu 253,01 € geändert."
+    },
+    {
+      "content_type": "heading",
+      "display_path": "Änderungshistorie > 02.12.2022 Status der Listung ist „Dauerhaft aufgenommen“",
+      "field_label": "02.12.2022 Status der Listung ist „Dauerhaft aufgenommen“",
+      "main_section": "Änderungshistorie",
+      "section_title": "02.12.2022 Status der Listung ist „Dauerhaft aufgenommen“",
+      "subsection_title": "",
+      "tag": "h3",
+      "text": "02.12.2022 Status der Listung ist „Dauerhaft aufgenommen“"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Änderungshistorie > 02.12.2022 Status der Listung ist „Dauerhaft aufgenommen“",
+      "field_label": "02.12.2022 Status der Listung ist „Dauerhaft aufgenommen“",
+      "main_section": "Änderungshistorie",
+      "section_title": "02.12.2022 Status der Listung ist „Dauerhaft aufgenommen“",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Das BfArM bewertet die Ergebnisse der Erprobungsstudie als ausreichenden Nachweis für den positiven Versorgungseffekt „Verbesserung des Gesundheitszustands“ (siehe Bewertungsentscheidung des BfArM)."
+    },
+    {
+      "content_type": "text",
+      "display_path": "Änderungshistorie > 02.12.2022 Status der Listung ist „Dauerhaft aufgenommen“",
+      "field_label": "02.12.2022 Status der Listung ist „Dauerhaft aufgenommen“",
+      "main_section": "Änderungshistorie",
+      "section_title": "02.12.2022 Status der Listung ist „Dauerhaft aufgenommen“",
+      "subsection_title": "",
+      "tag": "p",
+      "text": "Zuletzt aktualisiert am 29.12.2026 um 10:29 Wiedergabe der vom Hersteller übermittelten Angaben"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Änderungshistorie > 02.12.2022 Status der Listung ist „Dauerhaft aufgenommen“",
+      "field_label": "02.12.2022 Status der Listung ist „Dauerhaft aufgenommen“",
+      "main_section": "Änderungshistorie",
+      "section_title": "02.12.2022 Status der Listung ist „Dauerhaft aufgenommen“",
+      "subsection_title": "",
+      "tag": "li",
+      "text": "Kontakt"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Änderungshistorie > 02.12.2022 Status der Listung ist „Dauerhaft aufgenommen“",
+      "field_label": "02.12.2022 Status der Listung ist „Dauerhaft aufgenommen“",
+      "main_section": "Änderungshistorie",
+      "section_title": "02.12.2022 Status der Listung ist „Dauerhaft aufgenommen“",
+      "subsection_title": "",
+      "tag": "li",
+      "text": "Datenschutzerklärung"
+    },
+    {
+      "content_type": "text",
+      "display_path": "Änderungshistorie > 02.12.2022 Status der Listung ist „Dauerhaft aufgenommen“",
+      "field_label": "02.12.2022 Status der Listung ist „Dauerhaft aufgenommen“",
+      "main_section": "Änderungshistorie",
+      "section_title": "02.12.2022 Status der Listung ist „Dauerhaft aufgenommen“",
+      "subsection_title": "",
+      "tag": "li",
+      "text": "Impressum"
+    }
+  ]
 }
